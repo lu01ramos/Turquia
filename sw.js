@@ -1,5 +1,5 @@
 // Guarda o guia inteiro no celular para funcionar sem internet.
-var VERSAO = "turquia-8d7695efbd";
+var VERSAO = "turquia-134313c1ec";
 var ARQUIVOS = [
 "./",
 "app.css",
@@ -14,6 +14,7 @@ var ARQUIVOS = [
 "fonts/Poppins-Medium.ttf",
 "fonts/Poppins-Regular.ttf",
 "fotos/istambul-chegada.jpg",
+"fotos/mesquita-azul.jpg",
 "fotos/santa-sofia.jpg",
 "icons/apple-touch-icon.png",
 "icons/icon-192.png",
