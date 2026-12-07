@@ -175,7 +175,10 @@ for i, d in enumerate(DAYS):
             pb = (f'<div class="wrap"><div class="kickrow"><div class="kick">Dia {d["n"]} · {e(d["date"])} · {e(hora)}</div></div>'
                   f'<h2 class="h">{e(it["n"])}</h2>')
             busca = (it.get("m") or it["n"]).split(",")[0]
-            pb += ext(gimg(busca + " " + ("Istanbul" if i < 4 else "Turkey")), "<span>Ver fotos ›</span>", "nophoto")
+            if it.get("foto"):
+                pb += f'<figure><img class="hero" src="fotos/{it["foto"]}" alt="{e(it["n"])}"></figure>'
+            else:
+                pb += ext(gimg(busca + " " + ("Istanbul" if i < 4 else "Turkey")), "<span>Ver fotos ›</span>", "nophoto")
             pb += '<div class="btn2">'
             pb += ext(maps(it["m"]), "Como chegar", "btn") if it.get("m") else ""
             if it.get("l"): pb += ext(it["l"][0][1], e(it["l"][0][0]), "btn line")
@@ -190,8 +193,6 @@ for i, d in enumerate(DAYS):
             b += f'<li class="it">{ext(maps(it["m"]), core + "<span class=legin>Mapa ›</span>", "row")}</li>'
         else:
             b += f'<li class="it"><div class="row">{core}</div></li>'
-        if it.get("foto"):
-            b = b[:-5] + f'<figure style="margin:8px 0 4px"><img class="hero" src="fotos/{it["foto"]}" alt="{e(it["n"])}" loading="lazy"></figure></li>'
     b += "</ol>"
     if d.get("walk"): b += f'<p class="small muted" style="margin-top:14px"><i>{e(d["walk"])}</i></p>'
     prev = DAYS[i - 1] if i else None
