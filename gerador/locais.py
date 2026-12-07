@@ -40,7 +40,7 @@ LOCAIS = {
   ingresso="Pago, com preço diferente para estrangeiros; a sessão noturna costuma ser mais cara. Compra no site oficial (yerebatan.com) ou no local. " + CONF,
   dica="O piso é úmido e escuro em alguns trechos: sapato com sola de borracha."),
  "museus-arqueologicos": dict(
-  nome="Museus Arqueológicos de Istambul", mapa="Istanbul Archaeological Museums",
+  nome="Museus Arqueológicos de Istambul", mapa="Istanbul Archaeological Museums", foto="museus-arqueologicos.jpg",
   sobre="Um conjunto de três museus no antigo jardim do Topkapı, fundado em 1891 por Osman Hamdi Bey, pintor, arqueólogo e o primeiro diretor de museus do Império Otomano. Foi ele quem escavou, em 1887, a necrópole real de Sidon, no atual Líbano, de onde vieram os sarcófagos que são o coração da coleção. O prédio principal, neoclássico, foi desenhado para recebê-los.",
   destaques="O Sarcófago de Alexandre, do fim do século IV a.C., com cenas de batalha e de caça em que Alexandre aparece com a pele de leão de Héracles; os relevos ainda guardam restos da pintura original. O Sarcófago das Mulheres Enlutadas, com dezoito figuras em luto entre colunas, como um pequeno templo. O de Tabnit, rei de Sidon, que foi primeiro um sarcófago egípcio e traz duas inscrições, uma egípcia e uma fenícia. No Museu do Antigo Oriente, se estiver aberto, está o Tratado de Kadesh, o mais antigo tratado de paz conhecido, entre egípcios e hititas.",
   alerta="Depois de longas obras, os três prédios estavam abertos em setembro de 2026. Confirmar na entrada se alguma sala fechou.",
