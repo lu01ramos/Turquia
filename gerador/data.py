@@ -160,9 +160,9 @@ DAYS = [
    dict(t="18h15", n="Hotel e réveillon", m=HOTEL_Q, p=[
     "Evite a İstiklal e Taksim depois das 17h, por causa da lotação e dos bloqueios. Os fogos principais são vistos do Bósforo, em Ortaköy. O jantar de réveillon precisa estar reservado: quase todos os restaurantes têm menu fechado e lotam."]),
   ]),
- dict(id="dia5", n=5, wd="Sexta", date="1/1", long="1 de janeiro", place="Istambul → Troia → Assos",
+ dict(id="dia5", n=5, wd="Sexta", date="1/1", long="1 de janeiro", place="Istambul → Troia → Ayvalık",
   title="Troia", short="Troia",
-  route=route([HOTEL_Q, "Troy Ancient City", "Troy Museum, Tevfikiye", "Behramkale, Assos"], "driving"),
+  route=route([HOTEL_Q, "Troy Ancient City", "Troy Museum, Tevfikiye", "Cunda Island, Ayvalık"], "driving"),
   intro=["O 1º de janeiro é feriado civil, e a saída de Istambul costuma estar vazia. O Museu de Troia confirmou por e-mail que museu e sítio abrem em 1/1, das 8h30 às 20h."],
   items=[
    dict(t="8h30", n="Saída de Istambul de van", k="move", m="1915 Çanakkale Bridge", p=[
@@ -173,15 +173,18 @@ DAYS = [
     "Começar pelo sítio, com a luz do dia: o sol se põe por volta das 16h55. Reservar duas horas para o percurso entre as nove camadas da cidade, as muralhas e o cavalo de madeira da entrada. Comprar na bilheteria o ingresso combinado de sítio e museu, cerca de €30 por pessoa."]),
    dict(t="15h45–17h", n="Museu de Troia", m="Troy Museum, Tevfikiye", p=[
     "O museu fica a cerca de 1 km da entrada do sítio, uns 3 minutos de van. Reserve uma hora e quinze minutos; como fica aberto até as 20h em 1/1 (confirmado pelo museu), a visita pode ser feita já no fim da tarde, sem depender da luz. Vale o ingresso combinado (cerca de €30) ou o Museum Pass Türkiye."]),
-   dict(t="17h15", n="Saída para Assos", k="move", m="Temple of Athena, Behramkale Assos", p=[
-    "São 65 km, cerca de 1 hora; a chegada, por volta das 18h15, será no escuro. Confirme o hotel com antecedência: muitos hotéis do porto de Assos fecham no inverno."]),
+   dict(t="17h15–19h15", n="Estrada até Ayvalık", k="move", m="Cunda Island, Ayvalık", p=[
+    "Cerca de 150 km e 2 horas, no escuro, por Ezine, Ayvacık e pela costa do golfo de Edremit. Ayvalık e a ilha de Cunda, ligada por uma ponte, ficam animadas também no inverno, com hotéis e restaurantes abertos, ao contrário de Assos."]),
+   dict(t="19h30", n="Jantar e noite em Cunda (Ayvalık)", m="Cunda Island, Ayvalık", l=[("Hotéis em Cunda", "https://www.booking.com/district/tr/ayvalik/cunda-island.html")], p=[
+    "Jantar de frutos do mar e meze do Egeu em Cunda. O Bay Nihat abre de sexta a domingo no inverno, e 1/1 é sexta; outras opções são o Cunda Luna, conhecido pelo polvo, e o Taş Kahve, à beira-mar. Confirmar o horário de janeiro e reservar para 7.",
+    "Para dormir, o Cunda Despot Evi, um casarão de pedra com vista para o mar, ou outro hotel de Cunda ou do centro de Ayvalık; perguntar sobre o aquecimento dos quartos."]),
   ]),
- dict(id="dia6", n=6, wd="Sábado", date="2/1", long="2 de janeiro", place="Assos → Pérgamo → Selçuk",
+ dict(id="dia6", n=6, wd="Sábado", date="2/1", long="2 de janeiro", place="Ayvalık → Pérgamo → Selçuk",
   title="Pérgamo", short="Pérgamo",
-  route=route(["Behramkale, Assos", "Pergamon Acropolis, Bergama", "Red Basilica, Bergama", "Asclepieion of Pergamon", "Bergama Archaeological Museum", "Selçuk, İzmir"], "driving"),
-  intro=["Pérgamo reúne arquitetura monumental, religião antiga e um grande santuário de cura. A cidade atual chama-se Bergama, e as visitas se distribuem por quatro lugares. Saindo às 8h, dá para ver tudo antes de os sítios fecharem, por volta das 17h."],
+  route=route(["Cunda Island, Ayvalık", "Pergamon Acropolis, Bergama", "Red Basilica, Bergama", "Asclepieion of Pergamon", "Bergama Archaeological Museum", "Selçuk, İzmir"], "driving"),
+  intro=["Pérgamo reúne arquitetura monumental, religião antiga e um grande santuário de cura. A cidade atual chama-se Bergama, e as visitas se distribuem por quatro lugares. Saindo de Ayvalık às 9h30, a menos de uma hora, dá para ver tudo antes de os sítios fecharem, por volta das 17h."],
   items=[
-   dict(t="8h", n="Saída de Assos", k="move", p=["Cerca de 2h30 pela costa, via Edremit e Ayvalık."]),
+   dict(t="9h30", n="Saída de Ayvalık", k="move", m="Pergamon Acropolis, Bergama", p=["Cerca de 55 km, uns 50 minutos até a acrópole de Bergama. Manhã sem pressa, com café da manhã em Cunda."]),
    dict(t="10h30–12h45", n="A Acrópole", m="Pergamon Acropolis, Bergama", p=[
     "A cidade antiga no alto da colina, com templos, palácios e espaços públicos em terraços. Os destaques são o teatro helenístico, com arquibancadas muito íngremes e uma vista impressionante; o Templo de Trajano, com parte das colunas de mármore reerguidas; os vestígios do santuário de Atena e da biblioteca, importante centro de conhecimento da Antiguidade; e as fundações do Grande Altar de Pérgamo, o Altar de Zeus, cuja reconstrução e relevos estão em Berlim.",
     "Suba de teleférico se estiver funcionando; ele para com vento forte, e nesse caso a van sobe até o estacionamento do alto. No inverno venta muito lá em cima: casaco corta-vento e gorro."]),
@@ -245,7 +248,7 @@ RESERVAR = [
  ("31/12", "Ingressos de Dolmabahçe (Selamlık, Harém e Museu de Pintura) no site millisaraylar.gov.tr, cerca de €36 por pessoa. O e-ticket vale por 90 dias.", "dia4"),
  ("31/12", "Jantar de réveillon para 7: escolher entre Seven Hills (WhatsApp +90 536 662 03 25, preço sob consulta) e Pino Gare (€200 por pessoa, WhatsApp +90 546 950 36 36, cancelamento grátis até 24/12).", "dia4"),
  ("31/12–4/1", "Van retirada no aeroporto de Istambul em 31/12 à tarde, por volta das 15h45, e devolvida em Izmir em 4/1: confirmar com a locadora o aeroporto e o horário de retirada e a taxa de devolução em Izmir.", "dia4"),
- ("1/1", "Hotel em Assos para a noite de 1/1 (muitos do porto fecham no inverno).", "dia5"),
+ ("1/1", "Hotel em Cunda ou Ayvalık para a noite de 1/1 (perguntar sobre aquecimento) e jantar para 7 (Bay Nihat, Cunda Luna ou Taş Kahve).", "dia5"),
  ("2–3/1", "Hotel em Selçuk para as noites de 2 e 3/1.", "dia6"),
  ("3/1", "Guia para Éfeso (Santa Sofia já tem audioguia).", "dia7"),
  ("4/1", "Voos de 4/1 saindo de Izmir.", "dia8"),
