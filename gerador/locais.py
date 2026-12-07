@@ -23,7 +23,7 @@ LOCAIS = {
    ("Mesquita, museu e mesquita", "Os otomanos cobriram os mosaicos com reboco, sem destruí-los, o que permitiu sua redescoberta no século XIX e no XX. A restauração dos irmãos Fossati, em 1847–1849, pendurou os grandes medalhões caligráficos que se veem até hoje. Museu desde 1934, voltou ao culto islâmico em 2020."),
   ])]),
  "mesquita-azul": dict(
-  nome="Mesquita Azul (Sultan Ahmed)", mapa="Sultan Ahmed Mosque, Istanbul",
+  nome="Mesquita Azul (Sultan Ahmed)", mapa="Sultan Ahmed Mosque, Istanbul", foto="mesquita-azul.jpg",
   sobre="Construída entre 1609 e 1616 para o sultão Ahmed I, ainda adolescente, pelo arquiteto Sedefkâr Mehmed Ağa, aluno de Sinan. Foi pensada para rivalizar com Santa Sofia, bem em frente, e tem seis minaretes, o que na época causou polêmica, porque só a mesquita de Meca tinha seis. O nome popular vem dos mais de 20 mil azulejos de İznik do interior, com tulipas, cravos, ciprestes e motivos vegetais em azul e verde.",
   destaques="Repare na cascata de semicúpulas que sobe até a cúpula central, apoiada em quatro enormes colunas chamadas de \"pés de elefante\". Os azulejos mais finos ficam nas galerias altas. No pátio, a fonte das abluções e a vista das cúpulas são bonitas para fotos.",
   alerta="Fecha para turistas cerca de uma hora e meia em cada oração. Entrada pela porta dos visitantes, com sapatos na mão (dão sacos plásticos) e cabelo coberto para as mulheres.",
