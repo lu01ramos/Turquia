@@ -54,7 +54,7 @@ DAYS = [
   title="Sultanahmet, arqueologia e Torre de Gálata", short="Sultanahmet e Gálata",
   route=route(["Hagia Sophia, Istanbul", "Blue Mosque, Istanbul", "Basilica Cistern, Istanbul",
                "Istanbul Archaeological Museums", "Galata Tower, Istanbul", "Istiklal Avenue, Istanbul"], "walking"),
-  intro=["Percurso: Santa Sofia → Mesquita Azul → Cisterna da Basílica → almoço → Museus Arqueológicos → Gálata → Galip Dede e İstiklal. Os museus ficam antes da travessia do Corno de Ouro. Topkapı permanece na quarta-feira, pois fecha às terças."],
+  intro=["Percurso: Santa Sofia → Mesquita Azul → Cisterna da Basílica → almoço → Museus Arqueológicos → Gálata → passeio pela İstiklal. Os museus ficam antes da travessia do Corno de Ouro. Topkapı permanece na quarta-feira, pois fecha às terças."],
   walk="Caminhada estimada do dia: 5–7 km incluindo parte dos percursos internos e as lojas, usando o T1 na travessia. Fazer todo o trecho museus → torre a pé acrescentaria esforço: são aproximadamente 2,5–3 km, com subida ao final.",
   items=[
    dict(t="8h35", n="Saída do hotel a pé", k="move", m="Hagia Sophia, Istanbul", p=[
@@ -82,8 +82,9 @@ DAYS = [
     "Bonde T1: caminhar até a parada Gülhane, ao lado da saída do parque, tomar o T1 no sentido Kabataş e descer em Karaköy (3 paradas, cerca de 10 minutos). De lá, subir a pé até a torre: aproximadamente 600–800 m, 15–20 minutos em ladeira. Reservar 40–45 minutos para o conjunto, incluindo espera. Para poupar a subida, usar transporte até uma rua acessível próxima à torre; o tempo dependerá do trânsito. Não há visita à Estação Sirkeci."]),
    dict(t="17h–18h", n="Torre de Gálata", m="Galata Tower, Istanbul", l=[("Site oficial", "https://galatakulesi.gov.tr/ziyaret")], p=[
     "Subir à torre para observar o Corno de Ouro, a península histórica e o Bósforo na transição para a noite. O bloco inclui uma margem inicial de fila; se a espera aumentar, reduzir o passeio seguinte. A vista depende do clima. Ingressos comprados no local, a €30 por pessoa (€210 para as 7). A torre fica aberta até as 22h, com última entrada às 21h, então há folga se o dia atrasar."]),
-   dict(t="18h15–19h15", n="Café, Galip Dede e Rua İstiklal", m="Galip Dede Caddesi, Istanbul", p=[
-    "Subir pela Galip Dede Caddesi em direção a Tünel e ao início da İstiklal: aproximadamente 500–700 m, 10–15 minutos, sem contar paradas. Tempo para café e lojas; a caminhada pode chegar a 1–1,5 km conforme o trecho de İstiklal escolhido. As compras previstas na chegada passam para este momento."]),
+   dict(t="18h–19h30", n="Passeio pela Rua İstiklal", m="Tünel Square, Beyoğlu, Istanbul", p=[
+    "Da torre, subir a pé pela Galip Dede Caddesi até a praça de Tünel, onde começa a İstiklal. São cerca de 500 m, 10 minutos, em subida leve.",
+    "Depois, passear pela İstiklal no ritmo do grupo, de Tünel em direção à Igreja de Santo Antônio de Pádua (uns 600 m), olhando vitrines e as passagens laterais. Voltar pela mesma rua até Tünel, onde ficam o jantar e o funicular da volta."]),
    dict(t="19h30–20h30", n="Jantar em Beyoğlu", m="restaurantes Tünel Beyoğlu Istanbul", p=[
     "Jantar na região de Tünel/İstiklal, perto de onde o passeio terminar."]),
    dict(t="20h30–21h10", n="Volta ao hotel de funicular e bonde", k="move", m="Tünel, Beyoğlu, Istanbul", p=[
