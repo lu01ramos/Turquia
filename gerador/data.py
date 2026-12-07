@@ -39,10 +39,10 @@ DAYS = [
   route=route(["Istanbul Airport", HOTEL_Q], "driving"),
   intro=[],
   items=[
-   dict(t="17h", n="Pouso em Istambul", m="Istanbul Airport IST", foto="istambul-chegada.jpg", p=[
+   dict(t="17h", n="Pouso em Istambul", m="Istanbul Airport IST", p=[
     "Considerando que 17h seja o horário de chegada indicado na passagem, já se trata do horário turco. Não acrescentar novamente as duas horas de diferença em relação a Roma. Reservar cerca de 1h–1h30 para desembarque, imigração e retirada das malas."]),
-   dict(t="18h–19h30/20h30", n="Van do hotel e chegada", m=HOTEL_Q, p=[
-    "Transfer na van do próprio hotel, reservada antes por e-mail: o motorista espera no desembarque com uma placa com o nome do grupo e leva direto à porta do hotel. Informar ao hotel o número do voo, o aeroporto (IST ou SAW), o horário de chegada, 6 pessoas e o número de malas, e confirmar preço, forma de pagamento e o ponto de encontro. Hotel: Sura Luxury Milion Hotel & Spa, Alemdar Mah. Yerebatan Cad. No: 13, Sultanahmet, Fatih. IST → Sultanahmet: aproximadamente 45–50 km, com 1h–1h30 de carro; SAW → Sultanahmet: aproximadamente 45–55 km, com 1h15–2h, conforme trânsito e rota. A chegada ao hotel tende a ficar entre 19h e 20h30. Usar 19h30 como referência, com flexibilidade."]),
+   dict(t="18h–19h30/20h30", n="Van do hotel e chegada", m=HOTEL_Q, foto="istambul-chegada.jpg", p=[
+    "Transfer na van do próprio hotel, reservada antes por e-mail. O motorista espera no desembarque com uma placa com o nome do grupo e leva direto à porta do hotel. Informar ao hotel o número do voo, o aeroporto (IST ou SAW), o horário de chegada, 6 pessoas e o número de malas, e confirmar preço, forma de pagamento e o ponto de encontro. Hotel: Sura Luxury Milion Hotel & Spa, Alemdar Mah. Yerebatan Cad. No: 13, Sultanahmet, Fatih. IST → Sultanahmet: aproximadamente 45–50 km, com 1h–1h30 de carro; SAW → Sultanahmet: aproximadamente 45–55 km, com 1h15–2h, conforme trânsito e rota. A chegada ao hotel tende a ficar entre 19h e 20h30. Usar 19h30 como referência, com flexibilidade."]),
    dict(t="20h–21h30", n="Jantar perto do hotel", m="restaurantes Sultanahmet Istanbul", p=[
     "Depois do check-in, jantar em Sultanahmet, preferencialmente a 5–10 minutos a pé do hotel. Se o transfer atrasar, jantar mais tarde ou no próprio hotel. Noite de descanso, sem visitas nem deslocamento para Gálata."]),
   ]),
