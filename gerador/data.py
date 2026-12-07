@@ -176,7 +176,14 @@ DAYS = [
    dict(t="17h15–19h15", n="Estrada até Ayvalık", k="move", m="Cunda Island, Ayvalık", p=[
     "Cerca de 150 km e 2 horas, no escuro, por Ezine, Ayvacık e pela costa do golfo de Edremit. Ayvalık e a ilha de Cunda, ligada por uma ponte, ficam animadas também no inverno, com hotéis e restaurantes abertos, ao contrário de Assos."]),
    dict(t="19h30", n="Jantar e noite em Cunda (Ayvalık)", m="Cunda Island, Ayvalık", l=[("Hotéis em Cunda", "https://www.booking.com/district/tr/ayvalik/cunda-island.html")], p=[
-    "Jantar de frutos do mar e meze do Egeu em Cunda. O Bay Nihat abre de sexta a domingo no inverno, e 1/1 é sexta; outras opções são o Cunda Luna, conhecido pelo polvo, e o Taş Kahve, à beira-mar. Confirmar o horário de janeiro e reservar para 7.",
+    "Cunda é famosa pelos meze do Egeu (ervas, azeite, frutos do mar) e pela culinária herdada dos gregos que viveram na ilha até 1922. No inverno, várias casas reduzem os dias de funcionamento: ligar antes e reservar mesa para 7. Em 1/1, sexta, as opções abaixo têm mais chance de estar abertas no fim de semana.",
+    "Bay Nihat: o mais conhecido da ilha, com meze do Egeu e frutos do mar; peçam o polvo com almécega (damla sakızlı ahtapot) e o choco ao açafrão. No inverno abre de sexta a domingo. Cumhuriyet Cad. 12, telefone +90 266 327 10 63.",
+    "Lal Girit Mutfağı: cozinha cretense, com alcachofras recheadas e berinjela com nozes. Serviço sem pressa; reservar. Telefone +90 266 327 28 34.",
+    "Yakamoz Avlu: meyhane num casarão grego de 1882, com pátio; sardinha marinada e fígado à albanesa. Telefone +90 266 327 19 19.",
+    "Deniz Restoran: peixe grelhado e meze de ervas do Egeu, mais simples. Telefone +90 266 327 16 85.",
+    "Ayna Cunda: o mais refinado, com robalo e caçarola de frutos do mar. Telefone +90 266 327 27 25.",
+    "Papaz'ın Evi (Tria): na antiga casa do padre, com jardim e música grega; bom para uma ocasião especial. Telefone +90 544 815 19 88.",
+    "Mais simples e barato: Adamis, de comida caseira no azeite, boa para vegetarianos (telefone +90 266 327 10 64). Para o café da manhã de 2/1, o Taş Kahve, de 150 anos, à beira-mar, com café turco e tostada de Ayvalık (telefone +90 266 327 11 66).",
     "Para dormir, o Cunda Despot Evi, um casarão de pedra com vista para o mar, ou outro hotel de Cunda ou do centro de Ayvalık; perguntar sobre o aquecimento dos quartos."]),
   ]),
  dict(id="dia6", n=6, wd="Sábado", date="2/1", long="2 de janeiro", place="Ayvalık → Pérgamo → Selçuk",
