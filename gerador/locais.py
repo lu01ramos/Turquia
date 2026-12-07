@@ -82,9 +82,9 @@ LOCAIS = {
   sobre="Mehmed II mandou construir o palácio logo depois da conquista, entre 1459 e 1478, na ponta da península, onde ficava a acrópole da antiga Bizâncio. Por quase quatro séculos foi residência dos sultões e centro do governo: ali funcionavam o conselho imperial, o tesouro, a escola dos pajens e o harém. Em 1856 a corte se mudou para Dolmabahçe, e em 1924 o Topkapı virou museu. O palácio é uma sequência de pátios: quanto mais para dentro, mais restrito o acesso.",
   destaques="O Harém, com o Pátio das Concubinas, os aposentos da Valide Sultan e o Quarto Privado de Murad III, revestido de azulejos de İznik. O Tesouro, com o Diamante do Fazedor de Colheres e o punhal de esmeraldas. O Pavilhão das Relíquias Sagradas, com objetos atribuídos a Maomé e a profetas como Moisés e Davi, onde o Alcorão é recitado sem parar. Os terraços do quarto pátio, com vista para o Bósforo.",
   alerta="Fecha às terças, por isso está no dia 30. O Harém tem ingresso próprio ou combinado. Nas Relíquias Sagradas não se fotografa.",
-  endereco="Cankurtaran, 34122 Fatih, Istambul",
+  endereco="Cankurtaran Mah., Babıhümayun Cad., 34122 Fatih/İstanbul. Entrada pelo Portão Imperial, atrás de Santa Sofia.",
   horario="No inverno, geralmente das 9h às 16h45 ou 17h; fechado às terças. " + CONF,
-  ingresso="Ingresso combinado com Harém e Santa Irene; incluído no Museum Pass Istanbul. " + CONF,
+  ingresso="Compra na bilheteria, na hora, com cartão: o combinado com Palácio, Harém e Santa Irene custa cerca de 2.750 liras, uns €50 por pessoa (preço conferido em novembro de 2026). Não há venda online oficial; a GetYourGuide vende entrada com horário por €67–69. Também vale o Museum Pass Istanbul.",
   dica="Comece pelo Harém, como está no roteiro, porque a fila cresce depois das 10h. Há audioguia oficial."),
  "santa-irene": dict(
   nome="Santa Irene", mapa="Hagia Irene, Istanbul",
@@ -158,9 +158,9 @@ LOCAIS = {
   sobre="Construído entre 1843 e 1856 pelo sultão Abdülmecid I, com projeto da família de arquitetos armênios Balyan, no lugar de um antigo porto aterrado (é o que significa \"Dolmabahçe\", jardim aterrado). Mistura barroco, rococó e neoclássico europeus com a planta tradicional otomana, e marcou a ocidentalização da corte. Foi residência dos últimos sultões e, depois, de Atatürk em Istambul. Ele morreu ali em 10 de novembro de 1938, às 9h05, e os relógios do palácio ainda marcam essa hora.",
   destaques="A Escadaria de Cristal, com balaústres de cristal Baccarat. O Salão de Cerimônias, com o enorme lustre de cerca de 4,5 toneladas. O quarto de Atatürk. A fachada de 600 metros ao longo do Bósforo e o Portão do Tesouro.",
   alerta="Fecha às segundas. A visita é guiada em grupos e não se pode fotografar no interior. O ingresso não entra no Museum Pass.",
-  endereco="Vişnezade, Dolmabahçe Caddesi, Beşiktaş, Istambul",
+  endereco="Vişnezade Mah., Dolmabahçe Cad., 34357 Beşiktaş/İstanbul.",
   horario="Geralmente das 9h às 16h ou 17h, com bilheteria fechando antes; fechado às segundas. " + CONF,
-  ingresso="Selamlık e Harém, pagos à parte ou combinados, no site millisaraylar.gov.tr. " + CONF,
+  ingresso="Comprar antes no site oficial millisaraylar.gov.tr: cerca de 2.000 liras, uns €36 por pessoa, com Selamlık, Harém e Museu de Pintura. O e-ticket vale por 90 dias. Comprar antes evita a fila da bilheteria, não a da segurança.",
   dica="Reserve as duas partes, Selamlık e Harém, como está no roteiro; o barco sai bem ao lado, em Beşiktaş."),
  "bosforo": dict(
   nome="Barco privado pelo Bósforo", mapa="Beşiktaş pier, Istanbul",

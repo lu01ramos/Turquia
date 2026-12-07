@@ -103,7 +103,8 @@ DAYS = [
     "Do hotel até o Portão Imperial do Topkapı, atrás de Santa Sofia: cerca de 500 m, e mais uns 300 m pelo primeiro pátio até a bilheteria. Uns 15 minutos a pé. O dia inteiro é feito a pé, com o bonde só na volta."]),
    dict(t="8h40", n="Chegada ao Palácio Topkapı", m="Topkapi Palace, Istanbul",
     l=[("Milli Saraylar", "https://www.millisaraylar.gov.tr/Lokasyon/2/Topkapi-Sarayi?culture=en")], p=[
-    "Chegue antes da abertura, às 9h, com ingresso que inclua o Harém e Santa Irene. O Topkapı foi residência dos sultões e centro do governo otomano por quase quatro séculos."]),
+    "Ingresso comprado na bilheteria, na hora, com cartão. O combinado com Palácio, Harém e Santa Irene custa cerca de 2.750 liras, uns €50 por pessoa; não há venda online oficial. Endereço: Cankurtaran Mah., Babıhümayun Cad., 34122 Fatih/İstanbul (Portão Imperial, atrás de Santa Sofia).",
+    "Chegue antes da abertura, às 9h, para pegar a bilheteria vazia; em dias cheios, a segurança pode levar de 20 a 40 minutos. O Topkapı foi residência dos sultões e centro do governo otomano por quase quatro séculos."]),
    dict(t="9h–12h30", n="Topkapı com Harém", m="Topkapi Palace Harem, Istanbul", p=[
     "Comece pelo Harém e siga pelas salas do governo, pelo Tesouro, pelas Relíquias Sagradas e pelos pátios e terraços. Vale dar atenção à organização do poder dentro do palácio: quem podia atravessar cada portão, como funcionavam as audiências e como a vida da família imperial se relacionava com a sucessão dinástica. Nas Relíquias Sagradas, observe a ligação entre autoridade política e legitimidade religiosa."]),
    dict(t="12h30", n="Santa Irene", m="Hagia Irene, Istanbul", p=[
@@ -146,7 +147,8 @@ DAYS = [
     "Bonde T5 da parada Fener, à beira do Corno de Ouro, até Eminönü (cerca de 10 minutos). Em Eminönü, caminhar uns 5 minutos até a parada do T1 e seguir no sentido Kabataş até o fim da linha (cerca de 15 minutos). De Kabataş ao portão do Dolmabahçe são uns 600 m, 8 minutos a pé. Total: 45–50 minutos. De táxi, 25–40 minutos, conforme o trânsito."]),
    dict(t="14h–16h", n="Palácio Dolmabahçe", m="Dolmabahçe Palace, Istanbul",
     l=[("Ingressos (Milli Saraylar)", "https://www.millisaraylar.gov.tr")], p=[
-    "O palácio do século XIX para onde a corte se mudou ao deixar o Topkapı. A visita tem duas partes, o Selamlık e o Harém, e pede pelo menos duas horas. Compre o ingresso no site oficial (millisaraylar.gov.tr); ele não entra no Museum Pass. A bilheteria fecha às 17h."]),
+    "O palácio do século XIX para onde a corte se mudou ao deixar o Topkapı. A visita tem duas partes, o Selamlık e o Harém, e pede pelo menos duas horas. A bilheteria fecha às 17h.",
+    "Ingresso comprado com antecedência no site oficial millisaraylar.gov.tr: cerca de 2.000 liras, uns €36 por pessoa, com Selamlık, Harém e Museu de Pintura. O e-ticket vale por 90 dias. Não entra no Museum Pass. Comprar antes evita a fila da bilheteria, não a da segurança. Endereço: Vişnezade Mah., Dolmabahçe Cad., 34357 Beşiktaş/İstanbul."]),
    dict(t="16h15–17h30", n="Barco privado pelo Bósforo", m="Beşiktaş pier, Istanbul", p=[
     "Um barco privado para o grupo sai de Beşiktaş, ao lado do palácio, sobe o Bósforo passando por Beylerbey, Ortaköy e a Fortaleza de Rumeli, e volta com o pôr do sol, desembarcando em Karaköy. É a hora em que o estreito mostra melhor como a cidade se organiza entre duas margens e dois continentes."]),
    dict(t="17h30–18h", n="Volta ao hotel de bonde", k="move", m="Karaköy tram station, Istanbul", p=[
@@ -234,9 +236,8 @@ DAYS = [
 
 RESERVAR = [
  ("28/12", "Van do hotel Sura Luxury Milion para buscar no aeroporto em 28/12 (pedir por e-mail ao hotel, com número do voo e quantidade de malas).", "dia1"),
- ("29–30/12", "Ingressos do Topkapı com Harém (Santa Sofia já comprada pela GYG, com audioguia).", "dia2"),
  ("30/12", "Jantar no Hamdi em 30/12, às 19h (ou manter 19h30 se já reservado). A Torre de Gálata não precisa de reserva: ingresso no local.", "dia2"),
- ("31/12", "Ingressos de Dolmabahçe (Selamlık e Harém) para 31/12, às 14h.", "dia4"),
+ ("31/12", "Ingressos de Dolmabahçe (Selamlık, Harém e Museu de Pintura) no site millisaraylar.gov.tr, cerca de €36 por pessoa. O e-ticket vale por 90 dias.", "dia4"),
  ("31/12", "Barco privado em 31/12, das 16h15 às 17h30, de Beşiktaş a Karaköy.", "dia4"),
  ("31/12", "Jantar de réveillon.", "dia4"),
  ("1–4/1", "Van de 1 a 4/1: com motorista ou não, e taxa de devolução em Izmir.", "dia5"),
