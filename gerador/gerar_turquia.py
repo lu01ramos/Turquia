@@ -69,11 +69,26 @@ home = f'''
   <h2 class="h">Sumário</h2>
   <p class="muted small">Toque em um dia para abrir a programação.</p>
   <nav class="days">{"".join(rows)}</nav>
+  <div class="band">Hotel em Istambul · 28/12 a 1/1</div>
+  {go("hotel", f'<div class="rtt">{e(HOTEL["nome"])}</div><div class="muted small">{e(HOTEL["endereco"])}</div><span class="chev">›</span>', "res")}
   <div class="btn3">{go("checklist", "Antes de ir", "btn")}{go("reservas", "Reservas", "btn gold")}{go("dicas", "Dicas", "btn line")}</div>
   <p id="instalar" class="tip" hidden></p>
 </div>
 <script>window.DATAS = {json.dumps(datas)};</script>'''
 page("inicio", home, "Turquia", "home")
+
+# ------------------------------------------------------------- hotel em Istambul
+hb = '<div class="wrap">' + simple_head("Hospedagem · Istambul", HOTEL["nome"], HOTEL["noites"])
+hb += '<div class="btn2">' + ext(maps(HOTEL["mapa"]), "Como chegar", "btn") + ext(gimg(HOTEL["nome"] + " Istanbul"), "Fotos", "btn line") + "</div>"
+hb += f'<div class="band">Endereço</div><p class="serif"><b>{e(HOTEL["endereco"])}</b></p>'
+hb += '<p class="small muted">Mostre este endereço ao motorista do táxi ou da van. Em turco: Yerebatan Caddesi No: 13, Alemdar Mahallesi, Sultanahmet.</p>'
+hb += ('<div class="band">Onde fica</div><p class="serif">Na Rua Yerebatan, ao lado da Cisterna da Basílica e a poucos minutos a pé '
+       'de Santa Sofia, da Mesquita Azul e do bonde T1 (parada Sultanahmet). É o ponto de partida dos dias 29, 30 e 31/12 '
+       'e da van para Troia em 1/1.</p>'
+       '<p class="serif">O nome lembra o Milion, o marco zero de Constantinopla: dele se contavam as distâncias para todo o Império Bizantino. '
+       'O que restou do monumento, um pedaço de pilar, fica na esquina da Rua Yerebatan com a Divanyolu, a poucos passos do hotel.</p>')
+hb += '<div class="backdays">' + "".join(go(f"dia{n}", f"‹ Dia {dt}", "chip") for n, dt in ((1, "28/12"), (2, "29/12"), (3, "30/12"), (4, "31/12"), (5, "1/1"))) + "</div></div>"
+page("hotel", hb, "Hotel")
 
 # ------------------------------------------------------------- antes de ir (lista para marcar)
 def chk_items(lst, pref):
@@ -117,6 +132,8 @@ for i, d in enumerate(DAYS):
          f'<div class="kick muted">{e(d["place"])}</div>')
     for p in d["intro"]: b += f'<p class="lead">{e(p)}</p>'
     b += ext(d["route"], "Mapa do percurso do dia", "btn wide")
+    if d["n"] <= 4:
+        b += go("hotel", f'<div class="rtt">Hotel: {e(HOTEL["nome"])}</div><div class="muted small">Yerebatan Cad. 13, Sultanahmet</div><span class="chev">›</span>', "res")
     b += '<ol class="tl">'
     for k, it in enumerate(d["items"]):
         mv = it.get("k") == "move"

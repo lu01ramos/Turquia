@@ -15,6 +15,14 @@ def route(points, mode):
         u += "&waypoints=" + quote_plus("|".join(w))
     return u + "&travelmode=" + mode
 
+HOTEL = dict(
+    nome="Sura Luxury Milion Hotel & Spa",
+    endereco="Alemdar Mah. Yerebatan Cad. No: 13, Sultanahmet, 34122 Fatih/İstanbul, Türkiye",
+    mapa="Sura Luxury Milion Hotel & Spa, Yerebatan Cad. 13, Sultanahmet, Istanbul",
+    noites="4 noites: check-in 28/12, check-out 1/1",
+)
+HOTEL_Q = HOTEL["mapa"]
+
 TITLE = "Turquia"
 SUBTITLE = "Roteiro histórico e arqueológico"
 DATES = "28 de dezembro de 2026 a 4 de janeiro de 2027"
@@ -22,19 +30,19 @@ GROUP = "6 pessoas · Istambul e costa do Egeu"
 
 INTRO = [
     "28 de dezembro de 2026 a 4 de janeiro de 2027. Quatro dias em Istambul e quatro na costa do Egeu, de van, com volta por Izmir.",
-    "Todos os horários abaixo são locais da Turquia. Distâncias e tempos de deslocamento são estimativas de planejamento, não medições de navegação em tempo real. A base considerada em Istambul é Sultanahmet; o endereço do hotel, o trânsito, as filas e as pausas podem alterar os percursos. Reconfirmar os horários das atrações perto da viagem.",
+    "Todos os horários abaixo são locais da Turquia. Distâncias e tempos de deslocamento são estimativas de planejamento, não medições de navegação em tempo real. A base em Istambul é o hotel Sura Luxury Milion, na Rua Yerebatan, em Sultanahmet, ao lado da Cisterna da Basílica; o trânsito, as filas e as pausas podem alterar os percursos. Reconfirmar os horários das atrações perto da viagem.",
 ]
 
 DAYS = [
  dict(id="dia1", n=1, wd="Segunda", date="28/12", long="28 de dezembro", place="Roma → Istambul",
   title="Chegada, hotel e jantar", short="Chegada",
-  route=route(["Istanbul Airport", "Sultanahmet, Istanbul"], "driving"),
+  route=route(["Istanbul Airport", HOTEL_Q], "driving"),
   intro=[],
   items=[
    dict(t="17h", n="Pouso em Istambul", m="Istanbul Airport IST", p=[
     "Considerando que 17h seja o horário de chegada indicado na passagem, já se trata do horário turco. Não acrescentar novamente as duas horas de diferença em relação a Roma. Reservar cerca de 1h–1h30 para desembarque, imigração e retirada das malas."]),
-   dict(t="18h–19h30/20h30", n="Transfer e chegada ao hotel", m="Sultanahmet, Istanbul", p=[
-    "Para seis pessoas com bagagem, reservar van. IST → Sultanahmet: aproximadamente 45–50 km, com 1h–1h30 de carro; SAW → Sultanahmet: aproximadamente 45–55 km, com 1h15–2h, conforme trânsito e rota. A chegada ao hotel tende a ficar entre 19h e 20h30. Usar 19h30 como referência, com flexibilidade."]),
+   dict(t="18h–19h30/20h30", n="Transfer e chegada ao hotel", m=HOTEL_Q, p=[
+    "Hotel: Sura Luxury Milion Hotel & Spa, Alemdar Mah. Yerebatan Cad. No: 13, Sultanahmet, Fatih. Para seis pessoas com bagagem, reservar van. IST → Sultanahmet: aproximadamente 45–50 km, com 1h–1h30 de carro; SAW → Sultanahmet: aproximadamente 45–55 km, com 1h15–2h, conforme trânsito e rota. A chegada ao hotel tende a ficar entre 19h e 20h30. Usar 19h30 como referência, com flexibilidade."]),
    dict(t="20h–21h30", n="Jantar perto do hotel", m="restaurantes Sultanahmet Istanbul", p=[
     "Depois do check-in, jantar em Sultanahmet, preferencialmente a 5–10 minutos a pé do hotel. Se o transfer atrasar, jantar mais tarde ou no próprio hotel. Noite de descanso, sem visitas nem deslocamento para Gálata."]),
   ]),
@@ -121,16 +129,16 @@ DAYS = [
     "O palácio do século XIX para onde a corte se mudou ao deixar o Topkapı. A visita tem duas partes, o Selamlık e o Harém, e pede pelo menos duas horas. Compre o ingresso no site oficial (millisaraylar.gov.tr); ele não entra no Museum Pass. A bilheteria fecha às 17h."]),
    dict(t="16h15–17h30", n="Barco privado pelo Bósforo", m="Beşiktaş pier, Istanbul", p=[
     "Um barco privado para o grupo sai de Beşiktaş, ao lado do palácio, sobe o Bósforo passando por Beylerbey, Ortaköy e a Fortaleza de Rumeli, e volta com o pôr do sol, desembarcando em Karaköy. É a hora em que o estreito mostra melhor como a cidade se organiza entre duas margens e dois continentes."]),
-   dict(t="18h", n="Volta ao hotel e réveillon", p=[
+   dict(t="18h", n="Volta ao hotel e réveillon", m=HOTEL_Q, p=[
     "Evite a İstiklal e Taksim depois das 17h, por causa da lotação e dos bloqueios. Os fogos principais são vistos do Bósforo, em Ortaköy. O jantar de réveillon precisa estar reservado: quase todos os restaurantes têm menu fechado e lotam."]),
   ]),
  dict(id="dia5", n=5, wd="Sexta", date="1/1", long="1 de janeiro", place="Istambul → Troia → Assos",
   title="Troia", short="Troia",
-  route=route(["Sultanahmet, Istanbul", "Troy Museum, Tevfikiye", "Troy Ancient City", "Behramkale, Assos"], "driving"),
+  route=route([HOTEL_Q, "Troy Museum, Tevfikiye", "Troy Ancient City", "Behramkale, Assos"], "driving"),
   intro=["O 1º de janeiro é feriado civil, e a saída de Istambul costuma estar vazia. Confirme antes que Troia abre nesse dia."],
   items=[
    dict(t="9h", n="Saída de Istambul de van", k="move", m="1915 Çanakkale Bridge", p=[
-    "Cerca de 300 km pela ponte Çanakkale 1915, com pedágios na rodovia e na ponte. Com uma parada, são de 4h a 4h30 de estrada."]),
+    "Check-out do Sura Luxury Milion antes da saída. Cerca de 300 km pela ponte Çanakkale 1915, com pedágios na rodovia e na ponte. Com uma parada, são de 4h a 4h30 de estrada."]),
    dict(t="13h30", n="Chegada em Troia e almoço rápido", m="Tevfikiye, Çanakkale", p=[]),
    dict(t="14h", n="Museu de Troia", m="Troy Museum, Tevfikiye", p=[
     "O museu fica a cerca de 1 km da entrada do sítio. Reserve uma hora e quinze minutos."]),
@@ -203,7 +211,7 @@ DAYS = [
 ]
 
 RESERVAR = [
- ("28/12", "Transfer do aeroporto de Istambul em 28/12.", "dia1"),
+ ("28/12", "Transfer do aeroporto de Istambul em 28/12, até o hotel Sura Luxury Milion (Yerebatan Cad. 13).", "dia1"),
  ("29–30/12", "Ingressos de Santa Sofia, Cisterna da Basílica e Topkapı com Harém.", "dia2"),
  ("29–30/12", "Torre de Gálata em 29/12, por volta das 17h, e jantar no Hamdi em 30/12, às 19h (ou manter 19h30 se já reservado).", "dia2"),
  ("31/12", "Ingressos de Dolmabahçe (Selamlık e Harém) para 31/12, às 14h.", "dia4"),
