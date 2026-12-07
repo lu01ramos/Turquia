@@ -7,7 +7,7 @@ CONF = "Reconfirmar no site oficial perto da viagem."
 
 LOCAIS = {
  "santa-sofia": dict(
-  nome="Santa Sofia", mapa="Hagia Sophia, Istanbul",
+  nome="Santa Sofia", mapa="Hagia Sophia, Istanbul", foto="santa-sofia.jpg",
   sobre="A igreja atual foi erguida em apenas cinco anos, entre 532 e 537, por ordem de Justiniano, depois que a basílica anterior queimou na Revolta de Nika. Os arquitetos foram dois matemáticos, Antêmio de Trales e Isidoro de Mileto, e a cúpula, com cerca de 31 metros de diâmetro e 55 de altura, parece flutuar sobre a coroa de janelas da base. Por quase mil anos foi a maior igreja da cristandade e a catedral do Patriarca de Constantinopla, palco das coroações imperiais.\nEm 1453, Mehmed II entrou na cidade e fez da igreja uma mesquita: vieram o mihrab voltado para Meca, os minaretes e, mais tarde, os grandes medalhões caligráficos com os nomes de Alá, Maomé e dos primeiros califas. Em 1934 Atatürk a transformou em museu, e em 2020 ela voltou a ser mesquita, condição em que a visita de turistas hoje se faz pelas galerias superiores.",
   destaques="Nas galerias, procure a Deesis, com Cristo entre Maria e João Batista, considerada o ponto alto do mosaico bizantino tardio (por volta de 1261), e os painéis imperiais com a imperatriz Zoé e com João II Comneno diante de Cristo e da Virgem. No parapeito, há inscrições rúnicas deixadas por um guarda viking. Olhe para a abside: a Virgem com o Menino, de 867, foi o primeiro mosaico figurativo após o fim da iconoclastia.",
   alerta="O interior é uma mesquita ativa: a visita turística é interrompida nos horários de oração e às sextas ao meio-dia. Mulheres cobrem o cabelo; todos com ombros e joelhos cobertos.",
