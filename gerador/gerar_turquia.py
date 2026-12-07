@@ -71,7 +71,7 @@ home = f'''
   <nav class="days">{"".join(rows)}</nav>
   <div class="band">Hotel em Istambul · 28/12 a 1/1</div>
   {go("hotel", f'<div class="rtt">{e(HOTEL["nome"])}</div><div class="muted small">{e(HOTEL["endereco"])}</div><span class="chev">›</span>', "res")}
-  <div class="btn3">{go("checklist", "Antes de ir", "btn")}{go("reservas", "Reservas", "btn gold")}{go("dicas", "Dicas", "btn line")}</div>
+  <div class="btn3">{go("checklist", "Antes de ir", "btn")}{go("reservas", "Reservas", "btn gold")}{go("dicas", "Dicas e bonde", "btn line")}</div>
   <p id="instalar" class="tip" hidden></p>
 </div>
 <script>window.DATAS = {json.dumps(datas)};</script>'''
@@ -116,6 +116,7 @@ page("reservas", '<div class="wrap">' + simple_head("Reservas e ingressos", "Res
 
 # ------------------------------------------------------------- dicas e fontes
 b = '<div class="wrap">' + simple_head("Lembretes", "Dicas da viagem")
+b += '<div class="band">Transporte em Istambul</div>' + "".join(f'<p class="serif">{e(p)}</p>' for p in TRANSPORTE)
 b += f'<div class="band">Clima e roupa</div><p class="serif">{e(LEMBRETES)}</p>'
 b += '<div class="band">Sobre os horários</div>' + "".join(f'<p class="serif">{e(p)}</p>' for p in INTRO)
 b += f'<div class="band">Fontes para reconfirmação</div><p class="small muted">{e(FONTES_NOTA)}</p>'

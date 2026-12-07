@@ -53,6 +53,8 @@ DAYS = [
   intro=["Percurso: Santa Sofia → Mesquita Azul → Cisterna da Basílica → almoço → Museus Arqueológicos → Gálata → Galip Dede e İstiklal. Os museus ficam antes da travessia do Corno de Ouro. Topkapı permanece na quarta-feira, pois fecha às terças."],
   walk="Caminhada estimada do dia: 5–7 km incluindo parte dos percursos internos e as lojas, usando o T1 na travessia. Fazer todo o trecho museus → torre a pé acrescentaria esforço: são aproximadamente 2,5–3 km, com subida ao final.",
   items=[
+   dict(t="8h40", n="Saída do hotel a pé", k="move", m="Hagia Sophia, Istanbul", p=[
+    "Do hotel até a entrada de Santa Sofia: cerca de 300 m, 5 minutos a pé. Todo o trecho da manhã, até os museus, é feito a pé."]),
    dict(t="9h–10h15", n="Santa Sofia", m="Hagia Sophia, Istanbul", p=[
     "Chegar por volta das 8h45 para segurança e fila. A visita turística percorre as galerias; reservar 1h15 no interior, ajustando a saída se houver espera. Verificar o ingresso e as condições de acesso antes da viagem.",
     "Observe a grande cúpula, os revestimentos de mármore e os mosaicos acessíveis nas galerias. O mais interessante é perceber as camadas do edifício: a igreja imperial de Justiniano, sua transformação em mesquita e as intervenções que continuam a modificar a experiência de visita."]),
@@ -63,19 +65,21 @@ DAYS = [
    dict(t="11h25–12h20", n="Cisterna da Basílica", m="Basilica Cistern, Istanbul", l=[("Site oficial", "https://yerebatan.com")], p=[
     "A visita leva cerca de cinquenta minutos, incluindo o percurso entre as colunas e as duas cabeças de Medusa. Interessa observar a reutilização de elementos antigos na infraestrutura da cidade bizantina; as razões exatas da disposição das Medusas ainda são discutidas."]),
    dict(t="12h30–13h30", n="Almoço na região da Rua Yerebatan", m="restaurantes Yerebatan Caddesi Alemdar Istanbul", p=[
-    "Almoço com calma perto da cisterna. Escolher um restaurante no eixo Yerebatan–Alemdar para continuar em direção aos museus. Deslocamento para o restaurante: aproximadamente 100–300 m, 3–5 minutos a pé."]),
+    "Almoço com calma perto da cisterna, na própria rua do hotel: dá para passar no quarto antes de seguir. Escolher um restaurante no eixo Yerebatan–Alemdar para continuar em direção aos museus. Deslocamento para o restaurante: aproximadamente 100–300 m, 3–5 minutos a pé."]),
    dict(k="move", p=["Restaurante → Museus Arqueológicos: aproximadamente 700–900 m, 15 minutos a pé, com subida na chegada."]),
    dict(t="13h45–16h15", n="Museus Arqueológicos de Istambul", m="Istanbul Archaeological Museums",
     l=[("Turkish Museums", "https://www.turkishmuseums.com/museum/detail/2066-istanbul-arkeoloji-muzeleri/2066/4")], p=[
     "Reservar 2h30. Começar pelos sarcófagos da necrópole real de Sidon: o chamado Sarcófago de Alexandre, o das Mulheres Enlutadas e o de Tabnit. Depois, percorrer as demais coleções no seu ritmo. Confirmar quais alas estarão acessíveis, especialmente o Museu do Antigo Oriente e o Pavilhão Azulejado."]),
    dict(t="16h15–17h", n="Deslocamento para Gálata", k="move", m="Karaköy tram station, Istanbul", p=[
-    "Caminhar até a parada Gülhane, tomar o bonde T1 no sentido Kabataş e descer em Karaköy. De lá, subir a pé até a torre: aproximadamente 600–800 m, 15–20 minutos em ladeira. Reservar 40–45 minutos para o conjunto, incluindo espera. Para poupar a subida, usar transporte até uma rua acessível próxima à torre; o tempo dependerá do trânsito. Não há visita à Estação Sirkeci."]),
+    "Bonde T1: caminhar até a parada Gülhane, ao lado da saída do parque, tomar o T1 no sentido Kabataş e descer em Karaköy (3 paradas, cerca de 10 minutos). De lá, subir a pé até a torre: aproximadamente 600–800 m, 15–20 minutos em ladeira. Reservar 40–45 minutos para o conjunto, incluindo espera. Para poupar a subida, usar transporte até uma rua acessível próxima à torre; o tempo dependerá do trânsito. Não há visita à Estação Sirkeci."]),
    dict(t="17h–18h", n="Torre de Gálata", m="Galata Tower, Istanbul", l=[("Site oficial", "https://galatakulesi.gov.tr/ziyaret")], p=[
     "Subir à torre para observar o Corno de Ouro, a península histórica e o Bósforo na transição para a noite. O bloco inclui uma margem inicial de fila; se a espera aumentar, reduzir o passeio seguinte. A vista depende do clima. O horário atualmente divulgado permite visita noturna, mas deve ser reconfirmado para 29/12."]),
    dict(t="18h15–19h15", n="Café, Galip Dede e Rua İstiklal", m="Galip Dede Caddesi, Istanbul", p=[
     "Subir pela Galip Dede Caddesi em direção a Tünel e ao início da İstiklal: aproximadamente 500–700 m, 10–15 minutos, sem contar paradas. Tempo para café e lojas; a caminhada pode chegar a 1–1,5 km conforme o trecho de İstiklal escolhido. As compras previstas na chegada passam para este momento."]),
    dict(t="19h30–20h30", n="Jantar em Beyoğlu", m="restaurantes Tünel Beyoğlu Istanbul", p=[
-    "Jantar na região de Tünel/İstiklal, perto de onde o passeio terminar. Depois, voltar ao hotel em Sultanahmet: aproximadamente 5–7 km de carro, 20–45 minutos conforme trânsito. Para seis pessoas, combinar van ou dois táxis."]),
+    "Jantar na região de Tünel/İstiklal, perto de onde o passeio terminar."]),
+   dict(t="20h30–21h10", n="Volta ao hotel de funicular e bonde", k="move", m="Tünel, Beyoğlu, Istanbul", p=[
+    "Funicular histórico Tünel, na ponta da İstiklal, desce até Karaköy em cerca de 2 minutos. Em Karaköy, bonde T1 no sentido Bağcılar até a parada Sultanahmet (5 paradas, 15 minutos) e mais 3 minutos a pé até o hotel. Total: 30–40 minutos. Táxi só se o grupo estiver cansado: são cerca de 4 km, 20–40 minutos conforme o trânsito."]),
   ]),
  dict(id="dia3", n=3, wd="Quarta", date="30/12", long="30 de dezembro", place="Istambul",
   title="Topkapı, Sinan e a cidade dos comerciantes", short="Topkapı e bazares",
@@ -84,6 +88,8 @@ DAYS = [
   intro=["Percurso: Topkapı e Santa Irene → almoço em Sultanahmet → Grande Bazar → Süleymaniye → Bazar das Especiarias → jantar no Hamdi. O caminho avança para oeste e depois desce para Eminönü."],
   walk="Caminhada estimada: 7–9 km no dia, incluindo Topkapı e o interior dos bazares. O trecho urbano entre o complexo do palácio e Eminönü soma aproximadamente 3,5–4 km; a circulação dentro das atrações varia bastante.",
   items=[
+   dict(t="8h25", n="Saída do hotel a pé", k="move", m="Topkapi Palace Imperial Gate, Istanbul", p=[
+    "Do hotel até o Portão Imperial do Topkapı, atrás de Santa Sofia: cerca de 500 m, e mais uns 300 m pelo primeiro pátio até a bilheteria. Uns 15 minutos a pé. O dia inteiro é feito a pé, com o bonde só na volta."]),
    dict(t="8h40", n="Chegada ao Palácio Topkapı", m="Topkapi Palace, Istanbul",
     l=[("Milli Saraylar", "https://www.millisaraylar.gov.tr/Lokasyon/2/Topkapi-Sarayi?culture=en")], p=[
     "Chegue antes da abertura, às 9h, com ingresso que inclua o Harém e Santa Irene. O Topkapı foi residência dos sultões e centro do governo otomano por quase quatro séculos."]),
@@ -105,7 +111,9 @@ DAYS = [
    dict(t="17h–18h45", n="Bazar das Especiarias e ruas de Eminönü", m="Spice Bazaar, Istanbul", p=[
     "Tempo para compras, ruas comerciais e uma pausa para café. Confirmar o fechamento do bazar para a data; se houver atraso na mesquita, usar parte deste bloco para absorvê-lo."]),
    dict(t="19h–20h15", n="Jantar no Hamdi de Eminönü", m="Hamdi Restaurant Eminönü, Istanbul", p=[
-    "Reservar a unidade ao lado do bazar e pedir mesa com vista. Caminhada de aproximadamente 100–200 m, 3–5 minutos. Se já houver reserva às 19h30, mantê-la e prolongar a pausa para café. Retorno a Sultanahmet: cerca de 2–3 km; reservar 15–30 minutos com transporte, conforme trânsito ou espera do T1."]),
+    "Reservar a unidade ao lado do bazar e pedir mesa com vista. Caminhada de aproximadamente 100–200 m, 3–5 minutos. Se já houver reserva às 19h30, mantê-la e prolongar a pausa para café."]),
+   dict(t="20h15–20h40", n="Volta ao hotel de bonde", k="move", m="Eminönü tram station, Istanbul", p=[
+    "Bonde T1 da parada Eminönü, em frente ao Bazar das Especiarias, no sentido Bağcılar, até Sultanahmet: 3 paradas, cerca de 10 minutos, e mais 3 minutos a pé até o hotel."]),
   ]),
  dict(id="dia4", n=4, wd="Quinta", date="31/12", long="31 de dezembro", place="Istambul",
   title="Chora, Balat, Fener, Dolmabahçe e o Bósforo", short="Chora e Bósforo",
@@ -114,7 +122,7 @@ DAYS = [
   intro=["A manhã fica na Constantinopla cristã e a tarde no Bósforo, com volta ao hotel às 18h, a tempo do réveillon. Beylerbey é visto do barco: é um palácio do século XIX do mesmo estilo de Dolmabahçe."],
   items=[
    dict(t="8h30", n="Táxi até Chora", k="move", m="Chora Church Kariye Mosque, Istanbul", p=[
-    "Comece pelo ponto mais afastado do roteiro: Chora, hoje Kariye Camii, na região de Edirnekapı."]),
+    "Comece pelo ponto mais afastado do roteiro: Chora, hoje Kariye Camii, na região de Edirnekapı. Este é o único trecho em que o táxi vale mais que o bonde: são cerca de 6 km, 20–30 minutos, e Chora fica no alto, longe dos trilhos. Para seis pessoas, dois táxis ou uma van pedida pelo hotel. De bonde seria preciso sair às 8h: T1 até Eminönü, T5 até Ayvansaray e uns 15 minutos de subida a pé."]),
    dict(t="9h–10h15", n="Chora", m="Chora Church Kariye Mosque, Istanbul", p=[
     "Observe os mosaicos e afrescos acessíveis, especialmente os ciclos da vida de Maria e de Cristo e a Anástasis, com Cristo retirando Adão e Eva dos túmulos. Vale relacionar as imagens às narrativas religiosas, inclusive às tradições apócrifas que influenciaram a representação da infância de Maria, como o Proto-Evangelho de Tiago. Alguns mosaicos da área de culto ficam cobertos. Chora fecha para turistas às sextas; o dia 31 é quinta."]),
    dict(t="10h15–11h30", n="Descida a pé por Balat", m="Balat, Istanbul", p=[
@@ -123,13 +131,16 @@ DAYS = [
     l=[("Patriarcado", "https://ec-patr.org")], p=[
     "A continuidade viva do cristianismo ortodoxo na antiga Constantinopla. Visite a Igreja de São Jorge conforme o acesso do dia, respeitando eventuais celebrações."]),
    dict(t="12h15", n="Almoço em Fener", m="restaurantes Fener Istanbul", p=[]),
-   dict(t="13h15", n="Táxi até Dolmabahçe", k="move", m="Dolmabahçe Palace, Istanbul", p=[]),
+   dict(t="13h10–14h", n="Bonde até Dolmabahçe", k="move", m="Fener tram station, Istanbul", p=[
+    "Bonde T5 da parada Fener, à beira do Corno de Ouro, até Eminönü (cerca de 10 minutos). Em Eminönü, caminhar uns 5 minutos até a parada do T1 e seguir no sentido Kabataş até o fim da linha (cerca de 15 minutos). De Kabataş ao portão do Dolmabahçe são uns 600 m, 8 minutos a pé. Total: 45–50 minutos. De táxi, 25–40 minutos, conforme o trânsito."]),
    dict(t="14h–16h", n="Palácio Dolmabahçe", m="Dolmabahçe Palace, Istanbul",
     l=[("Ingressos (Milli Saraylar)", "https://www.millisaraylar.gov.tr")], p=[
     "O palácio do século XIX para onde a corte se mudou ao deixar o Topkapı. A visita tem duas partes, o Selamlık e o Harém, e pede pelo menos duas horas. Compre o ingresso no site oficial (millisaraylar.gov.tr); ele não entra no Museum Pass. A bilheteria fecha às 17h."]),
    dict(t="16h15–17h30", n="Barco privado pelo Bósforo", m="Beşiktaş pier, Istanbul", p=[
     "Um barco privado para o grupo sai de Beşiktaş, ao lado do palácio, sobe o Bósforo passando por Beylerbey, Ortaköy e a Fortaleza de Rumeli, e volta com o pôr do sol, desembarcando em Karaköy. É a hora em que o estreito mostra melhor como a cidade se organiza entre duas margens e dois continentes."]),
-   dict(t="18h", n="Volta ao hotel e réveillon", m=HOTEL_Q, p=[
+   dict(t="17h30–18h", n="Volta ao hotel de bonde", k="move", m="Karaköy tram station, Istanbul", p=[
+    "Do píer de Karaköy, caminhar uns 3 minutos até a parada do T1 e seguir no sentido Bağcılar até Sultanahmet (5 paradas, 15 minutos). No réveillon, o bonde é bem mais seguro que o táxi, que fica caro e difícil de achar."]),
+   dict(t="18h", n="Hotel e réveillon", m=HOTEL_Q, p=[
     "Evite a İstiklal e Taksim depois das 17h, por causa da lotação e dos bloqueios. Os fogos principais são vistos do Bósforo, em Ortaköy. O jantar de réveillon precisa estar reservado: quase todos os restaurantes têm menu fechado e lotam."]),
   ]),
  dict(id="dia5", n=5, wd="Sexta", date="1/1", long="1 de janeiro", place="Istambul → Troia → Assos",
@@ -138,7 +149,7 @@ DAYS = [
   intro=["O 1º de janeiro é feriado civil, e a saída de Istambul costuma estar vazia. Confirme antes que Troia abre nesse dia."],
   items=[
    dict(t="9h", n="Saída de Istambul de van", k="move", m="1915 Çanakkale Bridge", p=[
-    "Check-out do Sura Luxury Milion antes da saída. Cerca de 300 km pela ponte Çanakkale 1915, com pedágios na rodovia e na ponte. Com uma parada, são de 4h a 4h30 de estrada."]),
+    "Check-out do Sura Luxury Milion antes da saída. Combinar com a locadora o ponto de embarque, porque as ruas em volta do hotel são estreitas e têm trilho de bonde. Cerca de 300 km pela ponte Çanakkale 1915, com pedágios na rodovia e na ponte. Com uma parada, são de 4h a 4h30 de estrada."]),
    dict(t="13h30", n="Chegada em Troia e almoço rápido", m="Tevfikiye, Çanakkale", p=[]),
    dict(t="14h", n="Museu de Troia", m="Troy Museum, Tevfikiye", p=[
     "O museu fica a cerca de 1 km da entrada do sítio. Reserve uma hora e quinze minutos."]),
@@ -231,6 +242,12 @@ CONFIRMAR = [
  ("3/1", "Abertura da Casa da Virgem Maria às 8h, horário de inverno do Museu de Éfeso e restaurante em Şirince para 3/1.", "dia7"),
  ("—", "Museum Pass Türkiye: o que cobre e o preço atual.", None),
 ]
+TRANSPORTE = [
+ "Em Istambul, o grupo anda a pé ou de bonde. O T1 passa a 3 minutos do hotel (parada Sultanahmet) e liga Gülhane, Sirkeci, Eminönü, Karaköy e Kabataş, ao lado do Dolmabahçe. O T5 sai de Eminönü pela margem do Corno de Ouro, com paradas em Fener e Balat. O funicular Tünel liga a ponta da İstiklal a Karaköy.",
+ "Para pagar, compre um Istanbulkart nas máquinas das paradas ou nos quiosques e carregue com liras. Um cartão serve para várias pessoas: passa uma vez por pessoa na catraca.",
+ "Táxi só para Chora, na manhã de 31/12, e quando o grupo estiver cansado à noite. Use o aplicativo BiTaksi ou peça ao hotel, combinando antes que o taxímetro fique ligado.",
+]
+
 LEMBRETES = "Em Istambul faz de 5 a 12 °C, e no Egeu de 7 a 14 °C, com chuva frequente. Levem calçado impermeável com sola de borracha, capa de chuva e roupas em camadas. Nas mesquitas, lenço para o cabelo e calçado fácil de tirar. Os horários das orações mudam um pouco a cada dia; confira num app como o Namaz Vakti."
 
 FONTES_NOTA = "Consulta em 9 de novembro de 2026. Os horários futuros podem mudar. As distâncias deste roteiro são aproximações por localização e percurso, com margens de planejamento."
