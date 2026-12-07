@@ -69,7 +69,7 @@ LOCAIS = {
   ingresso="Comprado na bilheteria, no próprio local: €30 por pessoa (€210 para as 7). Não precisa reservar.",
   dica="Suba pelo elevador e desça pela escada, olhando as exposições sobre a história do bairro."),
  "istiklal": dict(
-  nome="Galip Dede e Rua İstiklal", mapa="Galip Dede Caddesi, Istanbul",
+  nome="Rua İstiklal", mapa="Tünel Square, Beyoğlu, Istanbul",
   sobre="A İstiklal era a Grande Rue de Péra, eixo do bairro europeu da cidade no século XIX, com embaixadas, igrejas, teatros e lojas. Ganhou o nome atual, \"Independência\", com a República, em 1923. A Galip Dede Caddesi, que sobe da torre até Tünel, leva o nome de um poeta sufi e é a rua das lojas de instrumentos musicais. Em Tünel fica a estação do funicular de 1875, o segundo metrô subterrâneo mais antigo do mundo, depois do de Londres.",
   destaques="Na Galip Dede, o Galata Mevlevihanesi, antigo convento dos dervixes mevlevis, do século XV, hoje museu (confirmar horário). Na İstiklal, a Igreja de Santo Antônio de Pádua, a maior igreja católica de Istambul, onde o futuro papa João XXIII pregou quando foi delegado apostólico na Turquia. O bonde vermelho histórico corre pelo meio da rua.",
   alerta="Rua muito cheia à noite: atenção a bolsas e celulares. No réveillon a região fica bloqueada, por isso o passeio está no dia 29.",
@@ -293,7 +293,7 @@ ITEM_LOCAL = {
  ("dia2", "Cisterna da Basílica"): "cisterna",
  ("dia2", "Museus Arqueológicos de Istambul"): "museus-arqueologicos",
  ("dia2", "Torre de Gálata"): "torre-galata",
- ("dia2", "Café, Galip Dede e Rua İstiklal"): "istiklal",
+ ("dia2", "Passeio pela Rua İstiklal"): "istiklal",
  ("dia3", "Chegada ao Palácio Topkapı"): "topkapi",
  ("dia3", "Topkapı com Harém"): "topkapi",
  ("dia3", "Santa Irene"): "santa-irene",
