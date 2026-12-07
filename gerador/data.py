@@ -163,15 +163,16 @@ DAYS = [
  dict(id="dia5", n=5, wd="Sexta", date="1/1", long="1 de janeiro", place="Istambul → Troia → Assos",
   title="Troia", short="Troia",
   route=route([HOTEL_Q, "Troy Museum, Tevfikiye", "Troy Ancient City", "Behramkale, Assos"], "driving"),
-  intro=["O 1º de janeiro é feriado civil, e a saída de Istambul costuma estar vazia. Confirme antes que Troia abre nesse dia."],
+  intro=["O 1º de janeiro é feriado civil, e a saída de Istambul costuma estar vazia. Nos museus e sítios do Ministério da Cultura, a regra em 1/1 é abrir mais tarde: os sítios ao ar livre por volta das 10h e os museus por volta das 13h. Por isso o Museu de Troia fica para as 14h. Confirmar na véspera."],
   items=[
    dict(t="9h", n="Saída de Istambul de van", k="move", m="1915 Çanakkale Bridge", p=[
-    "Check-out do Sura Luxury Milion antes da saída. Combinar com a locadora o ponto de embarque, porque as ruas em volta do hotel são estreitas e têm trilho de bonde. Cerca de 300 km pela ponte Çanakkale 1915, com pedágios na rodovia e na ponte. Com uma parada, são de 4h a 4h30 de estrada."]),
-   dict(t="13h30", n="Chegada em Troia e almoço rápido", m="Tevfikiye, Çanakkale", p=[]),
+    "Check-out do Sura Luxury Milion antes da saída; a van já está com o grupo desde a tarde de 31/12. Cerca de 300 km pela ponte Çanakkale 1915, com pedágios na rodovia e na ponte. Com uma parada, são de 4h a 4h30 de estrada."]),
+   dict(t="13h30", n="Chegada em Troia e almoço rápido", m="Tevfikiye, Çanakkale", p=[
+    "Em Tevfikiye, a vila ao lado do sítio, há poucas opções, e em 1/1 algumas podem estar fechadas. Por segurança, almoçar num posto ou restaurante de estrada antes da ponte, ou levar lanche."]),
    dict(t="14h", n="Museu de Troia", m="Troy Museum, Tevfikiye", p=[
-    "O museu fica a cerca de 1 km da entrada do sítio. Reserve uma hora e quinze minutos."]),
+    "O museu fica a cerca de 1 km da entrada do sítio. Reserve uma hora e quinze minutos. Ingresso na bilheteria: o combinado de museu e sítio sai por cerca de €30 por pessoa (o sítio sozinho, cerca de €27). Vale o Museum Pass Türkiye."]),
    dict(t="15h20", n="Sítio arqueológico de Troia", m="Troy Ancient City archaeological site", p=[
-    "Percorra o sítio com a luz baixa da tarde, até o fechamento."]),
+    "Percorra o sítio com a luz baixa da tarde. No inverno, o sítio fica aberto até as 17h30, com última entrada às 17h, e o sol se põe por volta das 16h55."]),
    dict(t="17h", n="Saída para Assos", k="move", m="Temple of Athena, Behramkale Assos", p=[
     "São 65 km, cerca de 1 hora; a chegada será no escuro. Confirme o hotel com antecedência: muitos hotéis do porto de Assos fecham no inverno. Se ainda houver luz, o Templo de Atena, no alto da vila de Behramkale, tem vista para a ilha de Lesbos."]),
   ]),
@@ -253,7 +254,7 @@ RESERVAR = [
 CONFIRMAR = [
  ("29/12", "Horário de inverno dos Museus Arqueológicos (ingresso na bilheteria, no dia).", "dia2"),
  ("28/12", "Cisterna da Basílica: ingresso na bilheteria no dia 29/12. Na chegada, olhar a fila e se a sessão noturna (19h30–22h) está funcionando.", "dia2"),
- ("1/1", "Troia aberta em 1/1.", "dia5"),
+ ("1/1", "Horário de Troia em 1/1 (museus do Ministério costumam abrir às 13h no Ano Novo; sítios às 10h).", "dia5"),
  ("2/1", "Teleférico de Pérgamo funcionando.", "dia6"),
  ("3/1", "Obras em Éfeso.", "dia7"),
  ("3/1", "Abertura da Casa da Virgem Maria às 8h, horário de inverno do Museu de Éfeso e restaurante em Şirince para 3/1.", "dia7"),
