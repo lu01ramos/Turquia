@@ -96,7 +96,7 @@ DAYS = [
   title="Topkapı, Sinan e a cidade dos comerciantes", short="Topkapı e bazares",
   route=route(["Topkapi Palace, Istanbul", "Hagia Irene, Istanbul", "Grand Bazaar Nuruosmaniye Gate, Istanbul",
                "Süleymaniye Mosque, Istanbul", "Spice Bazaar, Istanbul", "Hamdi Restaurant Eminönü"], "walking"),
-  intro=["Percurso: Topkapı e Santa Irene → almoço em Sultanahmet → Grande Bazar → Süleymaniye → Bazar das Especiarias → jantar no Hamdi. O caminho avança para oeste e depois desce para Eminönü."],
+  intro=["Percurso: Topkapı e Santa Irene → almoço em Sultanahmet → T1 até Çemberlitaş → Grande Bazar → Süleymaniye → Bazar das Especiarias → jantar no Hamdi. O caminho avança para oeste e depois desce para Eminönü."],
   walk="Caminhada estimada: 7–9 km no dia, incluindo Topkapı e o interior dos bazares. O trecho urbano entre o complexo do palácio e Eminönü soma aproximadamente 3,5–4 km; a circulação dentro das atrações varia bastante.",
   items=[
    dict(t="8h25", n="Saída do hotel a pé", k="move", m="Topkapi Palace Imperial Gate, Istanbul", p=[
@@ -111,9 +111,9 @@ DAYS = [
     "No primeiro pátio do complexo, uma igreja bizantina muito diferente da Santa Sofia. Na abside, a grande cruz sobre fundo dourado merece atenção pela relação com o período iconoclasta, quando o uso de imagens religiosas foi intensamente disputado."]),
    dict(t="13h–14h", n="Almoço em Sultanahmet", m="restaurantes Divanyolu Caddesi Istanbul", p=[
     "Sair pelo portão imperial e almoçar no eixo da Divanyolu. Prever cerca de 10 minutos a pé desde Santa Irene, conforme o restaurante, e uma pausa de aproximadamente 50 minutos."]),
-   dict(t="14h–14h30", n="Caminhada até o Grande Bazar", k="move", m="Column of Constantine Çemberlitaş, Istanbul", p=[
-    "Seguir pela Divanyolu até a entrada de Nuruosmaniye. Conforme o restaurante, são aproximadamente 1–1,3 km, 20–30 minutos. A via acompanha parte do antigo eixo cerimonial de Constantinopla e passa pela Coluna de Constantino."]),
-   dict(t="14h30–15h30", n="Grande Bazar", m="Grand Bazaar Nuruosmaniye Gate, Istanbul", p=[
+   dict(t="14h–14h15", n="Bonde até o Grande Bazar", k="move", m="Çemberlitaş tram station, Istanbul", p=[
+    "Bonde T1 da parada Sultanahmet, no sentido Bağcılar, até Çemberlitaş (1 parada, uns 3 minutos). A Coluna de Constantino fica ao lado da parada: vale um olhar, pois era o centro do Fórum de Constantino. Dali até a porta de Nuruosmaniye do Grande Bazar são uns 200 m, 3 minutos a pé. A pé pela Divanyolu seriam 1–1,3 km, 20–30 minutos."]),
+   dict(t="14h15–15h30", n="Grande Bazar", m="Grand Bazaar Nuruosmaniye Gate, Istanbul", p=[
     "Percorrer as galerias, escolhendo lojas de cerâmica, tecidos, joias ou antiguidades. Sair pelo lado de Beyazıt para seguir à Süleymaniye. O tempo dentro do bazar inclui compras e orientação entre as galerias."]),
    dict(k="move", p=["Beyazıt → Süleymaniye: aproximadamente 800 m–1 km, 15–20 minutos a pé."]),
    dict(t="15h50–16h40", n="Mesquita Süleymaniye", m="Süleymaniye Mosque, Istanbul", p=[
