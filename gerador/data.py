@@ -156,7 +156,7 @@ DAYS = [
    dict(t="15h45–16h45", n="Retirada da van no aeroporto", m="Istanbul Airport car rental", p=[
     "Reservar cerca de 1 hora para documentos, vistoria e caução. Levar passaporte, carteira de motorista (e a Permissão Internacional para Dirigir, recomendada) e cartão de crédito no nome de quem dirige. Fotografar a van por fora antes de sair e conferir o pedágio automático (HGS), usado na rodovia e na ponte Çanakkale 1915."]),
    dict(t="16h45–18h15", n="Volta ao hotel com a van", k="move", m=HOTEL_Q, p=[
-    "Cerca de 1h15–1h30 de estrada: na tarde de 31/12 o trânsito costuma ser pesado e há bloqueios perto de Taksim e do Bósforo, então evitar essas áreas. Combinar antes com o hotel onde deixar a van até a saída de 1/1, porque as ruas em volta são estreitas e têm trilho de bonde."]),
+    "Cerca de 1h15–1h30 de estrada: na tarde de 31/12 o trânsito costuma ser pesado e há bloqueios perto de Taksim e do Bósforo, então evitar essas áreas. Estacionamento: o hotel não tem garagem própria informada; os sites de reserva indicam um estacionamento pago a uns 50 m do hotel, por cerca de €25 por dia. Confirmar com o hotel (WhatsApp da rede Sura, +90 532 578 10 10) se há vaga para uma van e a altura máxima, porque as ruas em volta são estreitas e têm trilho de bonde."]),
    dict(t="18h15", n="Hotel e réveillon", m=HOTEL_Q, p=[
     "Evite a İstiklal e Taksim depois das 17h, por causa da lotação e dos bloqueios. Os fogos principais são vistos do Bósforo, em Ortaköy. O jantar de réveillon precisa estar reservado: quase todos os restaurantes têm menu fechado e lotam."]),
   ]),
