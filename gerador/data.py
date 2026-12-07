@@ -57,18 +57,18 @@ DAYS = [
   intro=["Percurso: Santa Sofia → Mesquita Azul → Cisterna da Basílica → almoço → Museus Arqueológicos → Gálata → Galip Dede e İstiklal. Os museus ficam antes da travessia do Corno de Ouro. Topkapı permanece na quarta-feira, pois fecha às terças."],
   walk="Caminhada estimada do dia: 5–7 km incluindo parte dos percursos internos e as lojas, usando o T1 na travessia. Fazer todo o trecho museus → torre a pé acrescentaria esforço: são aproximadamente 2,5–3 km, com subida ao final.",
   items=[
-   dict(t="8h40", n="Saída do hotel a pé", k="move", m="Hagia Sophia, Istanbul", p=[
+   dict(t="8h35", n="Saída do hotel a pé", k="move", m="Hagia Sophia, Istanbul", p=[
     "Do hotel até a entrada de Santa Sofia: cerca de 300 m, 5 minutos a pé. Todo o trecho da manhã, até os museus, é feito a pé."]),
-   dict(t="9h–10h15", n="Santa Sofia", m="Hagia Sophia, Istanbul", p=[
-    "Chegar por volta das 8h45 para segurança e fila. A visita turística percorre as galerias; reservar 1h15 no interior, ajustando a saída se houver espera. Verificar o ingresso e as condições de acesso antes da viagem.",
+   dict(t="9h–10h", n="Santa Sofia", m="Hagia Sophia, Istanbul", p=[
+    "Ingressos já comprados pela GetYourGuide (GYG), com audioguia. A abertura é às 9h: chegar às 8h45 para segurança e fila, com o voucher no celular e o audioguia baixado e fones na bolsa. A visita leva cerca de 1 hora pelas galerias; em seguida, Mesquita Azul.",
     "Observe a grande cúpula, os revestimentos de mármore e os mosaicos acessíveis nas galerias. O mais interessante é perceber as camadas do edifício: a igreja imperial de Justiniano, sua transformação em mesquita e as intervenções que continuam a modificar a experiência de visita."]),
    dict(k="move", p=["Até a Mesquita Azul: cerca de 400–600 m, 10–15 minutos a pé, conforme os portões de acesso."]),
-   dict(t="10h30–11h10", n="Mesquita Azul", m="Blue Mosque Sultan Ahmed Mosque, Istanbul", p=[
-    "Visita ao interior e ao pátio, observando os azulejos, a iluminação e o espaço de oração. Levar lenço para o cabelo e calçado fácil de tirar. O acesso turístico é interrompido durante as orações; ajustar a visita à sinalização do dia."]),
+   dict(t="10h15–11h", n="Mesquita Azul", m="Blue Mosque Sultan Ahmed Mosque, Istanbul", p=[
+    "Visita ao interior e ao pátio, observando os azulejos, a iluminação e o espaço de oração. Levar lenço para o cabelo e calçado fácil de tirar. O acesso turístico é interrompido durante as orações; em 29/12 a oração do meio-dia é por volta das 13h06, então a visita às 10h15 fica bem antes da pausa."]),
    dict(k="move", p=["Até a cisterna: cerca de 500–700 m, 10–15 minutos a pé."]),
-   dict(t="11h25–12h20", n="Cisterna da Basílica", m="Basilica Cistern, Istanbul", l=[("Site oficial", "https://yerebatan.com")], p=[
+   dict(t="11h15–12h10", n="Cisterna da Basílica", m="Basilica Cistern, Istanbul", l=[("Site oficial", "https://yerebatan.com")], p=[
     "A visita leva cerca de cinquenta minutos, incluindo o percurso entre as colunas e as duas cabeças de Medusa. Interessa observar a reutilização de elementos antigos na infraestrutura da cidade bizantina; as razões exatas da disposição das Medusas ainda são discutidas."]),
-   dict(t="12h30–13h30", n="Almoço na região da Rua Yerebatan", m="restaurantes Yerebatan Caddesi Alemdar Istanbul", p=[
+   dict(t="12h20–13h30", n="Almoço na região da Rua Yerebatan", m="restaurantes Yerebatan Caddesi Alemdar Istanbul", p=[
     "Almoço com calma perto da cisterna, na própria rua do hotel: dá para passar no quarto antes de seguir. Escolher um restaurante no eixo Yerebatan–Alemdar para continuar em direção aos museus. Deslocamento para o restaurante: aproximadamente 100–300 m, 3–5 minutos a pé."]),
    dict(k="move", p=["Restaurante → Museus Arqueológicos: aproximadamente 700–900 m, 15 minutos a pé, com subida na chegada."]),
    dict(t="13h45–16h15", n="Museus Arqueológicos de Istambul", m="Istanbul Archaeological Museums",
@@ -227,14 +227,14 @@ DAYS = [
 
 RESERVAR = [
  ("28/12", "Van do hotel Sura Luxury Milion para buscar no aeroporto em 28/12 (pedir por e-mail ao hotel, com número do voo e quantidade de malas).", "dia1"),
- ("29–30/12", "Ingressos de Santa Sofia, Cisterna da Basílica e Topkapı com Harém.", "dia2"),
+ ("29–30/12", "Ingressos da Cisterna da Basílica e do Topkapı com Harém (Santa Sofia já comprada pela GYG, com audioguia).", "dia2"),
  ("29–30/12", "Torre de Gálata em 29/12, por volta das 17h, e jantar no Hamdi em 30/12, às 19h (ou manter 19h30 se já reservado).", "dia2"),
  ("31/12", "Ingressos de Dolmabahçe (Selamlık e Harém) para 31/12, às 14h.", "dia4"),
  ("31/12", "Barco privado em 31/12, das 16h15 às 17h30, de Beşiktaş a Karaköy.", "dia4"),
  ("31/12", "Jantar de réveillon.", "dia4"),
  ("1–4/1", "Van de 1 a 4/1: com motorista ou não, e taxa de devolução em Izmir.", "dia5"),
  ("1/1", "Hotel em Assos aberto em janeiro.", "dia5"),
- ("29/12 · 31/12 · 3/1", "Guias para Santa Sofia e Chora, e para Éfeso.", "dia2"),
+ ("29/12 · 31/12 · 3/1", "Guias para Chora e para Éfeso (Santa Sofia já tem audioguia).", "dia2"),
  ("4/1", "Voos de 4/1 saindo de Izmir.", "dia8"),
 ]
 CONFIRMAR = [
