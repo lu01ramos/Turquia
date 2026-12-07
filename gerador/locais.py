@@ -32,7 +32,7 @@ LOCAIS = {
   ingresso="Gratuita. Doações são bem-vindas.",
   dica="Ao sair, o Hipódromo fica logo ao lado: o Obelisco de Teodósio e a Coluna Serpentina podem ser vistos de passagem a caminho da cisterna."),
  "cisterna": dict(
-  nome="Cisterna da Basílica", mapa="Basilica Cistern, Istanbul",
+  nome="Cisterna da Basílica", mapa="Basilica Cistern, Istanbul", foto="cisterna.jpg",
   sobre="O maior dos reservatórios subterrâneos de Constantinopla, construído no século VI, sob Justiniano, para guardar a água trazida pelos aquedutos. Tem cerca de 140 por 70 metros e 336 colunas de 9 metros, muitas reaproveitadas de templos e edifícios mais antigos, por isso há capitéis de estilos diferentes. O nome vem da Stoa Basílica, uma grande praça com pórticos que ficava em cima. Depois da conquista otomana, foi quase esquecida, até ser \"redescoberta\" no século XVI pelo viajante francês Pierre Gilles, que viu moradores pescando por buracos no chão de suas casas.",
   destaques="As duas cabeças de Medusa usadas como base de colunas, uma de lado e outra de cabeça para baixo, no fundo à esquerda. A \"coluna que chora\", decorada com olhos de pavão e lágrimas, sempre úmida. Desde a restauração de 2022, há instalações de arte contemporânea e iluminação cênica.",
   endereco="Alemdar, Yerebatan Caddesi 1/3, Fatih, Istambul",
