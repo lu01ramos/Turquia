@@ -68,9 +68,13 @@ DAYS = [
    dict(k="move", p=["Até a cisterna: cerca de 500–700 m, 10–15 minutos a pé."]),
    dict(t="11h–11h55", n="Cisterna da Basílica", m="Basilica Cistern, Istanbul", l=[("Site oficial", "https://yerebatan.com")], p=[
     "A visita leva cerca de cinquenta minutos, incluindo o percurso entre as colunas e as duas cabeças de Medusa. Interessa observar a reutilização de elementos antigos na infraestrutura da cidade bizantina; as razões exatas da disposição das Medusas ainda são discutidas."]),
-   dict(t="12h05–13h30", n="Almoço na região da Rua Yerebatan", m="restaurantes Yerebatan Caddesi Alemdar Istanbul", p=[
-    "Almoço com calma perto da cisterna, na própria rua do hotel: dá para passar no quarto antes de seguir. Escolher um restaurante no eixo Yerebatan–Alemdar para continuar em direção aos museus. Deslocamento para o restaurante: aproximadamente 100–300 m, 3–5 minutos a pé."]),
-   dict(k="move", p=["Restaurante → Museus Arqueológicos: aproximadamente 700–900 m, 15 minutos a pé, com subida na chegada."]),
+   dict(k="move", p=["Cisterna → Rua Hocapaşa, em Sirkeci: aproximadamente 700–800 m, 10 minutos a pé, em descida."]),
+   dict(t="12h05–13h25", n="Almoço na Rua Hocapaşa (Sirkeci)", m="Hocapaşa Pidecisi, Hocapaşa Sk., Sirkeci, Istanbul", p=[
+    "Almoço simples e rápido, já no caminho dos museus, sem voltar ao hotel. Duas opções na mesma rua:",
+    "1. Hocapaşa Pidecisi: pide (a \"pizza\" turca) saindo do forno a lenha. Cerca de ₺400–700 por pessoa (aproximadamente €8–14).",
+    "2. Lokantas da Rua Hocapaşa (esnaf lokantası): comida caseira turca de balcão, como ensopados, feijão com arroz e charutinho. Vocês escolhem entre os pratos já prontos, então é rápido. Cerca de ₺400–700 por pessoa (aproximadamente €8–14).",
+    "Para 7 pessoas, chegar logo depois do meio-dia ajuda a conseguir mesa junta. Preços aproximados, com câmbio de cerca de ₺50 por euro."]),
+   dict(k="move", p=["Rua Hocapaşa → Museus Arqueológicos: aproximadamente 500–700 m, 10–15 minutos a pé, entrando pelo Parque Gülhane, com subida na chegada."]),
    dict(t="13h45–16h15", n="Museus Arqueológicos de Istambul", m="Istanbul Archaeological Museums",
     l=[("Turkish Museums", "https://www.turkishmuseums.com/museum/detail/2066-istanbul-arkeoloji-muzeleri/2066/4")], p=[
     "Reservar 2h30. Começar pelos sarcófagos da necrópole real de Sidon: o chamado Sarcófago de Alexandre, o das Mulheres Enlutadas e o de Tabnit. Depois, percorrer as demais coleções no seu ritmo. Confirmar quais alas estarão acessíveis, especialmente o Museu do Antigo Oriente e o Pavilhão Azulejado."]),
