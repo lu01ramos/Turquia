@@ -162,19 +162,19 @@ DAYS = [
   ]),
  dict(id="dia5", n=5, wd="Sexta", date="1/1", long="1 de janeiro", place="Istambul → Troia → Assos",
   title="Troia", short="Troia",
-  route=route([HOTEL_Q, "Troy Museum, Tevfikiye", "Troy Ancient City", "Behramkale, Assos"], "driving"),
+  route=route([HOTEL_Q, "Troy Ancient City", "Troy Museum, Tevfikiye", "Behramkale, Assos"], "driving"),
   intro=["O 1º de janeiro é feriado civil, e a saída de Istambul costuma estar vazia. O Museu de Troia confirmou por e-mail que museu e sítio abrem em 1/1, das 8h30 às 20h."],
   items=[
-   dict(t="9h", n="Saída de Istambul de van", k="move", m="1915 Çanakkale Bridge", p=[
-    "Check-out do Sura Luxury Milion antes da saída; a van já está com o grupo desde a tarde de 31/12. Cerca de 300 km pela ponte Çanakkale 1915, com pedágios na rodovia e na ponte. Com uma parada, são de 4h a 4h30 de estrada."]),
-   dict(t="13h30", n="Chegada em Troia e almoço rápido", m="Tevfikiye, Çanakkale", p=[
+   dict(t="8h30", n="Saída de Istambul de van", k="move", m="1915 Çanakkale Bridge", p=[
+    "Check-out do Sura Luxury Milion antes da saída; a van já está com o grupo desde a tarde de 31/12. Cerca de 300 km pela ponte Çanakkale 1915, com pedágios na rodovia e na ponte. Com uma parada, são de 4h a 4h30 de estrada (o Google Maps dá 4 horas sem parar). Saindo às 8h30, o café da manhã precisa ser cedo: confirmar o horário com o hotel."]),
+   dict(t="13h–13h30", n="Chegada em Troia e almoço rápido", m="Tevfikiye, Çanakkale", p=[
     "Na entrada de Troia, a 3–5 minutos a pé das ruínas, ficam o Hisarlık Restaurant (comida caseira turca: köfte, kebab, güveç, menemen; e-mail info@troyhisarlik.com) e o Olea Restaurant Cafe. Não confirmamos se abrem em 1/1, então levar sanduíches como plano B: comprar em Istambul em 31/12 ou num posto de estrada na ida (os postos grandes da rodovia têm café e lanches)."]),
-   dict(t="14h", n="Museu de Troia", m="Troy Museum, Tevfikiye", p=[
-    "O museu fica a cerca de 1 km da entrada do sítio. Reserve uma hora e quinze minutos. Ingresso na bilheteria: o combinado de museu e sítio sai por cerca de €30 por pessoa (o sítio sozinho, cerca de €27). Vale o Museum Pass Türkiye."]),
-   dict(t="15h20", n="Sítio arqueológico de Troia", m="Troy Ancient City archaeological site", p=[
-    "Percorra o sítio com a luz baixa da tarde. Em 1/1 o sítio fica aberto até as 20h (confirmado pelo museu), mas o sol se põe por volta das 16h55: aproveitar a luz e sair por volta das 17h."]),
-   dict(t="17h", n="Saída para Assos", k="move", m="Temple of Athena, Behramkale Assos", p=[
-    "São 65 km, cerca de 1 hora; a chegada será no escuro. Confirme o hotel com antecedência: muitos hotéis do porto de Assos fecham no inverno. Se ainda houver luz, o Templo de Atena, no alto da vila de Behramkale, tem vista para a ilha de Lesbos."]),
+   dict(t="13h30–15h30", n="Sítio arqueológico de Troia", m="Troy Ancient City archaeological site", p=[
+    "Começar pelo sítio, com a luz do dia: o sol se põe por volta das 16h55. Reservar duas horas para o percurso entre as nove camadas da cidade, as muralhas e o cavalo de madeira da entrada. Comprar na bilheteria o ingresso combinado de sítio e museu, cerca de €30 por pessoa."]),
+   dict(t="15h45–17h", n="Museu de Troia", m="Troy Museum, Tevfikiye", p=[
+    "O museu fica a cerca de 1 km da entrada do sítio, uns 3 minutos de van. Reserve uma hora e quinze minutos; como fica aberto até as 20h em 1/1 (confirmado pelo museu), a visita pode ser feita já no fim da tarde, sem depender da luz. Vale o ingresso combinado (cerca de €30) ou o Museum Pass Türkiye."]),
+   dict(t="17h15", n="Saída para Assos", k="move", m="Temple of Athena, Behramkale Assos", p=[
+    "São 65 km, cerca de 1 hora; a chegada, por volta das 18h15, será no escuro. Confirme o hotel com antecedência: muitos hotéis do porto de Assos fecham no inverno."]),
   ]),
  dict(id="dia6", n=6, wd="Sábado", date="2/1", long="2 de janeiro", place="Assos → Pérgamo → Selçuk",
   title="Pérgamo", short="Pérgamo",
@@ -263,7 +263,7 @@ PERGUNTAR_HOTEL = [
  ("28/12", "Van do aeroporto para 7 pessoas: enviar o e-mail já preparado (em inglês) com aeroporto (IST ou SAW), número e horário do voo e quantidade de malas.", "dia1"),
  ("31/12", "Estacionamento para a van na noite de 31/12: se o estacionamento a uns 50 m (cerca de €25/dia) aceita van, altura máxima e se dá para reservar.", "dia4"),
  ("31/12", "Réveillon: se vendem só o jantar de gala (sem spa e transfer), preço por pessoa, onde e a que horas; se o pacote de €580 é para 1 ou 2 pessoas.", "dia4"),
- ("1/1", "Horário do café da manhã e do check-out em 1/1, para sair às 9h.", "dia5"),
+ ("1/1", "Café da manhã mais cedo em 1/1 (antes das 8h) e check-out, para sair às 8h30.", "dia5"),
  ("—", "Contato: WhatsApp da rede Sura +90 532 578 10 10. O e-mail do hotel ainda não foi confirmado (um site de reservas lista istanbul@voguehotelsupreme.com, nome antigo do prédio).", "hotel"),
 ]
 
