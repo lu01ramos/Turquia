@@ -207,6 +207,7 @@ def paras(t, cls=""):
     return "".join(f'<p class="{cls}">{e(p)}</p>' for p in str(t).split("\n") if p.strip())
 for key, p in LOCAIS.items():
     dias = DIAS_LOCAL.get(key, [])
+    if not dias: continue   # lugar que saiu do roteiro
     kick = "Atração" + ("".join(" · " + dd["date"] for dd in dias))
     wl, wu = WIKI[key]
     wk = ext(wu, e(wl) + " ›", "wiki")

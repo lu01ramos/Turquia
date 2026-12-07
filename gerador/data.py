@@ -134,23 +134,19 @@ DAYS = [
     "Bonde T1 da parada Eminönü, em frente ao Bazar das Especiarias, no sentido Bağcılar, até Sultanahmet: 3 paradas, cerca de 10 minutos, e mais 3 minutos a pé até o hotel."]),
   ]),
  dict(id="dia4", n=4, wd="Quinta", date="31/12", long="31 de dezembro", place="Istambul",
-  title="Chora, Balat, Fener, Dolmabahçe e o Bósforo", short="Chora e Bósforo",
-  route=route(["Chora Church Kariye Mosque, Istanbul", "Tekfur Palace, Istanbul", "Bulgarian St. Stephen Church, Istanbul",
-               "Ecumenical Patriarchate of Constantinople", "Dolmabahçe Palace, Istanbul"], "driving"),
-  intro=["A manhã fica na Constantinopla cristã e a tarde no Bósforo, com volta ao hotel às 18h, a tempo do réveillon. Beylerbey é visto do barco: é um palácio do século XIX do mesmo estilo de Dolmabahçe."],
+  title="Retirada da van, Dolmabahçe e o Bósforo", short="Van, Dolmabahçe e Bósforo",
+  route=route([HOTEL_Q, "Dolmabahçe Palace, Istanbul", "Beşiktaş pier, Istanbul", "Karaköy tram station, Istanbul", HOTEL_Q], "transit"),
+  intro=["Manhã livre para buscar a van no aeroporto, que será usada a partir de 1/1. À tarde, o Palácio Dolmabahçe e o barco privado pelo Bósforo, com volta ao hotel às 18h, a tempo do réveillon. Beylerbey é visto do barco: é um palácio do século XIX do mesmo estilo de Dolmabahçe."],
   items=[
-   dict(t="8h30", n="Táxi até Chora", k="move", m="Chora Church Kariye Mosque, Istanbul", p=[
-    "Comece pelo ponto mais afastado do roteiro: Chora, hoje Kariye Camii, na região de Edirnekapı. Este é o único trecho em que o táxi vale mais que o bonde: são cerca de 6 km, 20–30 minutos, e Chora fica no alto, longe dos trilhos. Para sete pessoas, dois táxis ou uma van pedida pelo hotel. De bonde seria preciso sair às 8h: T1 até Eminönü, T5 até Ayvansaray e uns 15 minutos de subida a pé."]),
-   dict(t="9h–10h15", n="Chora", m="Chora Church Kariye Mosque, Istanbul", p=[
-    "Observe os mosaicos e afrescos acessíveis, especialmente os ciclos da vida de Maria e de Cristo e a Anástasis, com Cristo retirando Adão e Eva dos túmulos. Vale relacionar as imagens às narrativas religiosas, inclusive às tradições apócrifas que influenciaram a representação da infância de Maria, como o Proto-Evangelho de Tiago. Alguns mosaicos da área de culto ficam cobertos. Chora fecha para turistas às sextas; o dia 31 é quinta."]),
-   dict(t="10h15–11h30", n="Descida a pé por Balat", m="Balat, Istanbul", p=[
-    "Desça em direção ao Corno de Ouro, passando pelo exterior de Tekfur Sarayı e das muralhas. Explore as ruas históricas, com casas coloridas, pequenos comércios e cafés, atentando para as marcas da história judaica e cristã do bairro. Termine na Igreja Búlgara de Santo Estêvão, a Igreja de Ferro, de estrutura metálica pré-fabricada; entre se estiver aberta."]),
-   dict(t="11h45", n="Patriarcado Ecumênico e Igreja de São Jorge", m="Ecumenical Patriarchate of Constantinople, Fener",
-    l=[("Patriarcado", "https://ec-patr.org")], p=[
-    "A continuidade viva do cristianismo ortodoxo na antiga Constantinopla. Visite a Igreja de São Jorge conforme o acesso do dia, respeitando eventuais celebrações."]),
-   dict(t="12h15", n="Almoço em Fener", m="restaurantes Fener Istanbul", p=[]),
-   dict(t="13h10–14h", n="Bonde até Dolmabahçe", k="move", m="Fener tram station, Istanbul", p=[
-    "Bonde T5 da parada Fener, à beira do Corno de Ouro, até Eminönü (cerca de 10 minutos). Em Eminönü, caminhar uns 5 minutos até a parada do T1 e seguir no sentido Kabataş até o fim da linha (cerca de 15 minutos). De Kabataş ao portão do Dolmabahçe são uns 600 m, 8 minutos a pé. Total: 45–50 minutos. De táxi, 25–40 minutos, conforme o trânsito."]),
+   dict(t="9h–10h", n="Ida ao aeroporto", k="move", m="Istanbul Airport IST", p=[
+    "Ida ao aeroporto para retirar a van: cerca de 45–50 km, 45–60 minutos de táxi ou com o transfer do hotel. Se for o aeroporto Sabiha Gökçen (SAW), o tempo é parecido. Basta ir quem for dirigir e mais uma pessoa; o restante do grupo pode ficar com a manhã livre em Sultanahmet."]),
+   dict(t="10h–11h", n="Retirada da van no aeroporto", m="Istanbul Airport car rental", p=[
+    "Reservar cerca de 1 hora para documentos, vistoria e caução. Levar passaporte, carteira de motorista (e a Permissão Internacional para Dirigir, recomendada) e cartão de crédito no nome de quem dirige. Fotografar a van por fora antes de sair e conferir o pedágio automático (HGS), usado na rodovia e na ponte Çanakkale 1915."]),
+   dict(t="11h–12h15", n="Volta ao hotel com a van", k="move", m=HOTEL_Q, p=[
+    "Cerca de 1h–1h15 de estrada, conforme o trânsito. Combinar antes com o hotel onde deixar a van até a saída de 1/1, porque as ruas em volta são estreitas e têm trilho de bonde."]),
+   dict(t="12h15–13h15", n="Almoço perto do hotel", m="restaurantes Divanyolu Caddesi Istanbul", p=[]),
+   dict(t="13h15–14h", n="Bonde até Dolmabahçe", k="move", m="Kabataş tram station, Istanbul", p=[
+    "Bonde T1 da parada Sultanahmet, no sentido Kabataş, até o fim da linha (cerca de 25 minutos). De Kabataş ao portão do Dolmabahçe são uns 600 m, 8 minutos a pé. A van fica no hotel."]),
    dict(t="14h–16h", n="Palácio Dolmabahçe", m="Dolmabahçe Palace, Istanbul",
     l=[("Ingressos (Milli Saraylar)", "https://www.millisaraylar.gov.tr")], p=[
     "O palácio do século XIX para onde a corte se mudou ao deixar o Topkapı. A visita tem duas partes, o Selamlık e o Harém, e pede pelo menos duas horas. A bilheteria fecha às 17h.",
@@ -247,9 +243,9 @@ RESERVAR = [
  ("31/12", "Ingressos de Dolmabahçe (Selamlık, Harém e Museu de Pintura) no site millisaraylar.gov.tr, cerca de €36 por pessoa. O e-ticket vale por 90 dias.", "dia4"),
  ("31/12", "Barco privado em 31/12, das 16h15 às 17h30, de Beşiktaş a Karaköy.", "dia4"),
  ("31/12", "Jantar de réveillon.", "dia4"),
- ("1–4/1", "Van de 1 a 4/1: com motorista ou não, e taxa de devolução em Izmir.", "dia5"),
+ ("31/12–4/1", "Van retirada no aeroporto de Istambul em 31/12 de manhã e devolvida em Izmir em 4/1: confirmar horário de retirada, taxa de devolução e onde estacionar perto do hotel na noite de 31/12.", "dia4"),
  ("1/1", "Hotel em Assos aberto em janeiro.", "dia5"),
- ("29/12 · 31/12 · 3/1", "Guias para Chora e para Éfeso (Santa Sofia já tem audioguia).", "dia2"),
+ ("3/1", "Guia para Éfeso (Santa Sofia já tem audioguia).", "dia7"),
  ("4/1", "Voos de 4/1 saindo de Izmir.", "dia8"),
 ]
 CONFIRMAR = [
@@ -264,7 +260,7 @@ CONFIRMAR = [
 TRANSPORTE = [
  "Em Istambul, o grupo anda a pé ou de bonde. O T1 passa a 3 minutos do hotel (parada Sultanahmet) e liga Gülhane, Sirkeci, Eminönü, Karaköy e Kabataş, ao lado do Dolmabahçe. O T5 sai de Eminönü pela margem do Corno de Ouro, com paradas em Fener e Balat. O funicular Tünel liga a ponta da İstiklal a Karaköy.",
  "Para pagar, compre um Istanbulkart nas máquinas das paradas ou nos quiosques e carregue com liras. Um cartão serve para várias pessoas: passa uma vez por pessoa na catraca.",
- "Táxi só para Chora, na manhã de 31/12, e quando o grupo estiver cansado à noite. Use o aplicativo BiTaksi ou peça ao hotel, combinando antes que o taxímetro fique ligado.",
+ "Táxi só para ir ao aeroporto buscar a van, na manhã de 31/12, e quando o grupo estiver cansado à noite. Use o aplicativo BiTaksi ou peça ao hotel, combinando antes que o taxímetro fique ligado.",
 ]
 
 LEMBRETES = "Em Istambul faz de 5 a 12 °C, e no Egeu de 7 a 14 °C, com chuva frequente. Levem calçado impermeável com sola de borracha, capa de chuva e roupas em camadas. Nas mesquitas, lenço para o cabelo e calçado fácil de tirar. Os horários das orações mudam um pouco a cada dia; confira num app como o Namaz Vakti."
