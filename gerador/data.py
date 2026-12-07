@@ -26,7 +26,7 @@ HOTEL_Q = HOTEL["mapa"]
 TITLE = "Turquia"
 SUBTITLE = "Roteiro histórico e arqueológico"
 DATES = "28 de dezembro de 2026 a 4 de janeiro de 2027"
-GROUP = "6 pessoas · Istambul e costa do Egeu"
+GROUP = "7 pessoas · Istambul e costa do Egeu"
 
 INTRO = [
     "28 de dezembro de 2026 a 4 de janeiro de 2027. Quatro dias em Istambul e quatro na costa do Egeu, de van, com volta por Izmir.",
@@ -42,11 +42,12 @@ DAYS = [
    dict(t="17h", n="Pouso em Istambul", m="Istanbul Airport IST", foto="istambul-chegada.jpg", p=[
     "Considerando que 17h seja o horário de chegada indicado na passagem, já se trata do horário turco. Não acrescentar novamente as duas horas de diferença em relação a Roma. Reservar cerca de 1h–1h30 para desembarque, imigração e retirada das malas."]),
    dict(t="18h–19h30/20h30", n="Van do hotel e chegada", m=HOTEL_Q, foto="istambul-chegada.jpg", p=[
-    "Transfer na van do próprio hotel, reservada antes por e-mail. O motorista espera no desembarque com uma placa com o nome do grupo e leva direto à porta do hotel. Informar ao hotel o número do voo, o aeroporto (IST ou SAW), o horário de chegada, 6 pessoas e o número de malas, e confirmar preço, forma de pagamento e o ponto de encontro. Hotel: Sura Luxury Milion Hotel & Spa, Alemdar Mah. Yerebatan Cad. No: 13, Sultanahmet, Fatih. IST → Sultanahmet: aproximadamente 45–50 km, com 1h–1h30 de carro; SAW → Sultanahmet: aproximadamente 45–55 km, com 1h15–2h, conforme trânsito e rota. A chegada ao hotel tende a ficar entre 19h e 20h30. Usar 19h30 como referência, com flexibilidade."]),
+    "Transfer na van do próprio hotel, reservada antes por e-mail. O motorista espera no desembarque com uma placa com o nome do grupo e leva direto à porta do hotel. Informar ao hotel o número do voo, o aeroporto (IST ou SAW), o horário de chegada, 7 pessoas e o número de malas, e confirmar preço, forma de pagamento e o ponto de encontro. Hotel: Sura Luxury Milion Hotel & Spa, Alemdar Mah. Yerebatan Cad. No: 13, Sultanahmet, Fatih. IST → Sultanahmet: aproximadamente 45–50 km, com 1h–1h30 de carro; SAW → Sultanahmet: aproximadamente 45–55 km, com 1h15–2h, conforme trânsito e rota. A chegada ao hotel tende a ficar entre 19h e 20h30. Usar 19h30 como referência, com flexibilidade."]),
    dict(t="20h30–21h30", n="Jantar rápido perto do hotel", m="Tarihi Sultanahmet Köftecisi Selim Usta, Divanyolu Cd. No:12, Istanbul", p=[
-    "Chegando por volta das 20h30 e cansados, a ideia é algo rápido, sem restaurante à la carte. Duas opções a poucos passos do hotel, na Divanyolu.",
+    "Chegando por volta das 20h30 e cansados, a ideia é algo rápido, sem restaurante à la carte. Três opções perto do hotel.",
     "1. Tarihi Sultanahmet Köftecisi Selim Usta (Divanyolu Cd. No:12, cerca de 4 minutos a pé). Cardápio curto: köfte (almôndegas grelhadas), piyaz (salada de feijão branco) e sopa; a comida chega em minutos. Costuma abrir até 22h–23h. Cerca de ₺500–800 por pessoa (aproximadamente €10–16).",
     "2. Casas de döner e dürüm da própria Divanyolu: abertas até tarde e com opção para viagem, para comer no hotel. Cerca de ₺250–400 por pessoa (aproximadamente €5–8).",
+    "3. Ortaklar Kebap (cerca de 10 minutos a pé): casa de kebabs e pides, com salão interno e aberta até tarde. Cerca de ₺660 por pessoa com prato principal e bebida (aproximadamente €13). Reservar mesa para 7 no salão interno: telefone +90 212 517 61 99, e-mail ortaklaryt1997@gmail.com.",
     "Preços aproximados, com câmbio de cerca de ₺50 por euro; conferir o câmbio perto da viagem. Noite de descanso, sem visitas nem deslocamento para Gálata."]),
   ]),
  dict(id="dia2", n=2, wd="Terça", date="29/12", long="29 de dezembro", place="Istambul",
@@ -125,7 +126,7 @@ DAYS = [
   intro=["A manhã fica na Constantinopla cristã e a tarde no Bósforo, com volta ao hotel às 18h, a tempo do réveillon. Beylerbey é visto do barco: é um palácio do século XIX do mesmo estilo de Dolmabahçe."],
   items=[
    dict(t="8h30", n="Táxi até Chora", k="move", m="Chora Church Kariye Mosque, Istanbul", p=[
-    "Comece pelo ponto mais afastado do roteiro: Chora, hoje Kariye Camii, na região de Edirnekapı. Este é o único trecho em que o táxi vale mais que o bonde: são cerca de 6 km, 20–30 minutos, e Chora fica no alto, longe dos trilhos. Para seis pessoas, dois táxis ou uma van pedida pelo hotel. De bonde seria preciso sair às 8h: T1 até Eminönü, T5 até Ayvansaray e uns 15 minutos de subida a pé."]),
+    "Comece pelo ponto mais afastado do roteiro: Chora, hoje Kariye Camii, na região de Edirnekapı. Este é o único trecho em que o táxi vale mais que o bonde: são cerca de 6 km, 20–30 minutos, e Chora fica no alto, longe dos trilhos. Para sete pessoas, dois táxis ou uma van pedida pelo hotel. De bonde seria preciso sair às 8h: T1 até Eminönü, T5 até Ayvansaray e uns 15 minutos de subida a pé."]),
    dict(t="9h–10h15", n="Chora", m="Chora Church Kariye Mosque, Istanbul", p=[
     "Observe os mosaicos e afrescos acessíveis, especialmente os ciclos da vida de Maria e de Cristo e a Anástasis, com Cristo retirando Adão e Eva dos túmulos. Vale relacionar as imagens às narrativas religiosas, inclusive às tradições apócrifas que influenciaram a representação da infância de Maria, como o Proto-Evangelho de Tiago. Alguns mosaicos da área de culto ficam cobertos. Chora fecha para turistas às sextas; o dia 31 é quinta."]),
    dict(t="10h15–11h30", n="Descida a pé por Balat", m="Balat, Istanbul", p=[
