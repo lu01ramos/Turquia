@@ -67,6 +67,7 @@ DAYS = [
     "Visita de no máximo 30 minutos ao interior e ao pátio, observando os azulejos, a iluminação e o espaço de oração. Levar lenço para o cabelo e calçado fácil de tirar. O acesso turístico é interrompido durante as orações; em 29/12 a oração do meio-dia é por volta das 13h06, então a visita às 10h15 fica bem antes da pausa."]),
    dict(k="move", p=["Até a cisterna: cerca de 500–700 m, 10–15 minutos a pé."]),
    dict(t="11h–11h55", n="Cisterna da Basílica", m="Basilica Cistern, Istanbul", p=[
+    "Ingresso comprado na bilheteria, na hora, com cartão. Custa cerca de 1.950 a 2.250 liras por pessoa (€35–41). Não há venda online oficial, e a revenda não evita a fila da segurança. Se às 11h a fila estiver grande, voltar depois do almoço, já que fica na rua do hotel.",
     "A visita leva cerca de cinquenta minutos, incluindo o percurso entre as colunas e as duas cabeças de Medusa. Interessa observar a reutilização de elementos antigos na infraestrutura da cidade bizantina; as razões exatas da disposição das Medusas ainda são discutidas."]),
    dict(k="move", p=["Cisterna → Rua Hocapaşa, em Sirkeci: aproximadamente 700–800 m, 10 minutos a pé, em descida."]),
    dict(t="12h05–13h05", n="Almoço na Rua Hocapaşa (Sirkeci)", m="Hocapaşa Pidecisi, Hocapaşa Sk., Sirkeci, Istanbul", p=[
@@ -232,7 +233,7 @@ DAYS = [
 
 RESERVAR = [
  ("28/12", "Van do hotel Sura Luxury Milion para buscar no aeroporto em 28/12 (pedir por e-mail ao hotel, com número do voo e quantidade de malas).", "dia1"),
- ("29–30/12", "Ingressos do Topkapı com Harém (Santa Sofia já comprada pela GYG, com audioguia). Cisterna da Basílica: compra na bilheteria, sem venda online oficial.", "dia2"),
+ ("29–30/12", "Ingressos do Topkapı com Harém (Santa Sofia já comprada pela GYG, com audioguia).", "dia2"),
  ("30/12", "Jantar no Hamdi em 30/12, às 19h (ou manter 19h30 se já reservado). A Torre de Gálata não precisa de reserva: ingresso no local.", "dia2"),
  ("31/12", "Ingressos de Dolmabahçe (Selamlık e Harém) para 31/12, às 14h.", "dia4"),
  ("31/12", "Barco privado em 31/12, das 16h15 às 17h30, de Beşiktaş a Karaköy.", "dia4"),
@@ -244,6 +245,7 @@ RESERVAR = [
 ]
 CONFIRMAR = [
  ("29/12", "Horário de inverno dos Museus Arqueológicos e situação do Museu do Antigo Oriente.", "dia2"),
+ ("28/12", "Cisterna da Basílica: ingresso na bilheteria no dia 29/12. Na chegada, olhar a fila e se a sessão noturna (19h30–22h) está funcionando.", "dia2"),
  ("1/1", "Troia aberta em 1/1.", "dia5"),
  ("2/1", "Teleférico de Pérgamo funcionando.", "dia6"),
  ("3/1", "Obras em Éfeso.", "dia7"),
