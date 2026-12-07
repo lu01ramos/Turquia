@@ -178,7 +178,7 @@ LOCAIS = {
   endereco="Tevfikiye, Çanakkale",
   horario="No inverno, geralmente das 8h30 às 17h30. Em 1/1, aberto das 8h30 às 20h (confirmado pelo museu por e-mail).",
   ingresso="Na bilheteria: combinado de museu e sítio por cerca de €30 por pessoa. Vale o Museum Pass Türkiye.",
-  dica="Visitar o museu antes do sítio, como está no roteiro, ajuda a entender as ruínas."),
+  dica="No roteiro, o museu vem depois do sítio: ele ajuda a reconstruir o que vocês viram nas ruínas. Roteiro sugerido: a rampa da entrada; no térreo, as cidades da Tróade, inclusive Assos, onde vocês dormem; no 1º andar, a Troia da Idade do Bronze e as joias de ouro (24 peças de cerca de 2400 a.C., devolvidas pelo Penn Museum dos EUA em 2012); no 2º andar, o sarcófago de Polixena e a Guerra de Troia na tradição grega; por fim, o terraço, se ainda houver luz."),
  "troia": dict(
   nome="Sítio arqueológico de Troia", mapa="Troy Ancient City archaeological site",
   sobre="A colina de Hisarlık guarda nove cidades sobrepostas, de cerca de 3000 a.C. até a época romana. Heinrich Schliemann escavou ali a partir de 1871, convencido de ter encontrado a Troia de Homero, e, com pressa de chegar às camadas mais antigas, destruiu parte das que interessavam. Hoje os arqueólogos associam a Troia da Ilíada às camadas VI e VIIa, do fim da Idade do Bronze, por volta de 1200 a.C. É Patrimônio Mundial da UNESCO desde 1998.",
