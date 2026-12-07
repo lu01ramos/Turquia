@@ -37,7 +37,7 @@ LOCAIS = {
   destaques="As duas cabeças de Medusa usadas como base de colunas, uma de lado e outra de cabeça para baixo, no fundo à esquerda. A \"coluna que chora\", decorada com olhos de pavão e lágrimas, sempre úmida. Desde a restauração de 2022, há instalações de arte contemporânea e iluminação cênica.",
   endereco="Alemdar, Yerebatan Caddesi 1/3, Fatih, Istambul",
   horario="Geralmente das 9h às 18h30 no período diurno, com sessões noturnas em alguns dias. " + CONF,
-  ingresso="Pago, com preço diferente para estrangeiros; a sessão noturna costuma ser mais cara. Compra no site oficial (yerebatan.com) ou no local. " + CONF,
+  ingresso="Compra na bilheteria da entrada, na Rua Yerebatan, com cartão. Em dezembro de 2026, os relatos de visitantes indicavam de 1.950 a 2.250 liras turcas por estrangeiro no horário diurno (9h às 18h30) e cerca de 3.000 liras na sessão noturna (19h30 às 22h). Desde junho de 2026 a cisterna é administrada pela Diretoria Geral de Fundações (Vakıflar), e não há venda online oficial confirmada: o antigo site yerebatan.com não vende mais ingressos. Sites de revenda cobram mais caro e só evitam a fila da bilheteria, não a da segurança. Não entra no Museum Pass. Como a cisterna fica na rua do hotel, dá para conferir o preço e a fila na véspera.",
   dica="O piso é úmido e escuro em alguns trechos: sapato com sola de borracha."),
  "museus-arqueologicos": dict(
   nome="Museus Arqueológicos de Istambul", mapa="Istanbul Archaeological Museums", foto="museus-arqueologicos.jpg",
