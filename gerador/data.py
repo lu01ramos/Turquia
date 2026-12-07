@@ -176,7 +176,7 @@ DAYS = [
    dict(t="17h15–19h15", n="Estrada até Ayvalık", k="move", m="Cunda Island, Ayvalık", p=[
     "Cerca de 150 km e 2 horas, no escuro, por Ezine, Ayvacık e pela costa do golfo de Edremit. Ayvalık e a ilha de Cunda, ligada por uma ponte, ficam animadas também no inverno, com hotéis e restaurantes abertos, ao contrário de Assos."]),
    dict(t="19h30", n="Jantar e noite em Cunda (Ayvalık)", m="Cunda Island, Ayvalık", l=[("Hotéis em Cunda", "https://www.booking.com/district/tr/ayvalik/cunda-island.html")], p=[
-    "Cunda é famosa pelos meze do Egeu (ervas, azeite, frutos do mar) e pela culinária herdada dos gregos que viveram na ilha até 1922. No inverno, várias casas reduzem os dias de funcionamento: ligar antes e reservar mesa para 7. Em 1/1, sexta, as opções abaixo têm mais chance de estar abertas no fim de semana.",
+    "Cunda é famosa pelos meze do Egeu (ervas, azeite, frutos do mar) e pela culinária herdada dos gregos que viveram na ilha até a troca de populações de 1923. No inverno, várias casas reduzem os dias de funcionamento: ligar antes e reservar mesa para 7. Em 1/1, sexta, as opções abaixo têm mais chance de estar abertas no fim de semana.",
     "Bay Nihat: o mais conhecido da ilha, com meze do Egeu e frutos do mar; peçam o polvo com almécega (damla sakızlı ahtapot) e o choco ao açafrão. No inverno abre de sexta a domingo. Cumhuriyet Cad. 12, telefone +90 266 327 10 63.",
     "Lal Girit Mutfağı: cozinha cretense, com alcachofras recheadas e berinjela com nozes. Serviço sem pressa; reservar. Telefone +90 266 327 28 34.",
     "Yakamoz Avlu: meyhane num casarão grego de 1882, com pátio; sardinha marinada e fígado à albanesa. Telefone +90 266 327 19 19.",
