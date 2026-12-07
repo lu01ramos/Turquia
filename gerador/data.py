@@ -45,10 +45,10 @@ DAYS = [
     "Transfer na van do próprio hotel, reservada antes por e-mail. O motorista espera no desembarque com uma placa com o nome do grupo e leva direto à porta do hotel. Informar ao hotel o número do voo, o aeroporto (IST ou SAW), o horário de chegada, 7 pessoas e o número de malas, e confirmar preço, forma de pagamento e o ponto de encontro. Hotel: Sura Luxury Milion Hotel & Spa, Alemdar Mah. Yerebatan Cad. No: 13, Sultanahmet, Fatih. IST → Sultanahmet: aproximadamente 45–50 km, com 1h–1h30 de carro; SAW → Sultanahmet: aproximadamente 45–55 km, com 1h15–2h, conforme trânsito e rota. A chegada ao hotel tende a ficar entre 19h e 20h30. Usar 19h30 como referência, com flexibilidade."]),
    dict(t="20h30–21h30", n="Jantar rápido perto do hotel", m="Tarihi Sultanahmet Köftecisi Selim Usta, Divanyolu Cd. No:12, Istanbul", p=[
     "Chegando por volta das 20h30 e cansados, a ideia é algo rápido, sem restaurante à la carte. Três opções perto do hotel.",
-    "1. Tarihi Sultanahmet Köftecisi Selim Usta (Divanyolu Cd. No:12, cerca de 4 minutos a pé). Cardápio curto: köfte (almôndegas grelhadas), piyaz (salada de feijão branco) e sopa; a comida chega em minutos. Costuma abrir até 22h–23h. Cerca de ₺500–800 por pessoa (aproximadamente €10–16).",
-    "2. Casas de döner e dürüm da própria Divanyolu: abertas até tarde e com opção para viagem, para comer no hotel. Cerca de ₺250–400 por pessoa (aproximadamente €5–8).",
-    "3. Ortaklar Kebap (cerca de 10 minutos a pé): casa de kebabs e pides, com salão interno e aberta até tarde. Cerca de ₺660 por pessoa com prato principal e bebida (aproximadamente €13). Reservar mesa para 7 no salão interno: telefone +90 212 517 61 99, e-mail ortaklaryt1997@gmail.com.",
-    "Preços aproximados, com câmbio de cerca de ₺50 por euro; conferir o câmbio perto da viagem. Noite de descanso, sem visitas nem deslocamento para Gálata."]),
+    "1. Tarihi Sultanahmet Köftecisi Selim Usta (Divanyolu Cd. No:12, cerca de 4 minutos a pé). Cardápio curto: köfte (almôndegas grelhadas), piyaz (salada de feijão branco) e sopa; a comida chega em minutos. Costuma abrir até 22h–23h. Cerca de ₺500–800 por pessoa (aproximadamente €9–14).",
+    "2. Casas de döner e dürüm da própria Divanyolu: abertas até tarde e com opção para viagem, para comer no hotel. Cerca de ₺250–400 por pessoa (aproximadamente €5–7).",
+    "3. Ortaklar Kebap (cerca de 10 minutos a pé): casa de kebabs e pides, com salão interno e aberta até tarde. Cerca de ₺660 por pessoa com prato principal e bebida (aproximadamente €12). Reservar mesa para 7 no salão interno: telefone +90 212 517 61 99, e-mail ortaklaryt1997@gmail.com.",
+    "Preços aproximados, com câmbio de cerca de ₺55 por euro (7/12/2026); conferir o câmbio perto da viagem. Noite de descanso, sem visitas nem deslocamento para Gálata."]),
   ]),
  dict(id="dia2", n=2, wd="Terça", date="29/12", long="29 de dezembro", place="Istambul",
   title="Sultanahmet, arqueologia e Torre de Gálata", short="Sultanahmet e Gálata",
@@ -71,9 +71,9 @@ DAYS = [
    dict(k="move", p=["Cisterna → Rua Hocapaşa, em Sirkeci: aproximadamente 700–800 m, 10 minutos a pé, em descida."]),
    dict(t="12h05–13h05", n="Almoço na Rua Hocapaşa (Sirkeci)", m="Hocapaşa Pidecisi, Hocapaşa Sk., Sirkeci, Istanbul", p=[
     "Almoço simples e rápido, já no caminho dos museus, sem voltar ao hotel. Duas opções na mesma rua:",
-    "1. Hocapaşa Pidecisi: pide (a \"pizza\" turca) saindo do forno a lenha. Cerca de ₺400–700 por pessoa (aproximadamente €8–14).",
-    "2. Lokantas da Rua Hocapaşa (esnaf lokantası): comida caseira turca de balcão, como ensopados, feijão com arroz e charutinho. Vocês escolhem entre os pratos já prontos, então é rápido. Cerca de ₺400–700 por pessoa (aproximadamente €8–14).",
-    "Para 7 pessoas, chegar logo depois do meio-dia ajuda a conseguir mesa junta. Preços aproximados, com câmbio de cerca de ₺50 por euro."]),
+    "1. Hocapaşa Pidecisi: pide (a \"pizza\" turca) saindo do forno a lenha. Cerca de ₺400–700 por pessoa (aproximadamente €7–13).",
+    "2. Lokantas da Rua Hocapaşa (esnaf lokantası): comida caseira turca de balcão, como ensopados, feijão com arroz e charutinho. Vocês escolhem entre os pratos já prontos, então é rápido. Cerca de ₺400–700 por pessoa (aproximadamente €7–13).",
+    "Para 7 pessoas, chegar logo depois do meio-dia ajuda a conseguir mesa junta. Preços aproximados, com câmbio de cerca de ₺55 por euro (7/12/2026)."]),
    dict(k="move", p=["Rua Hocapaşa → Museus Arqueológicos: aproximadamente 500–700 m, 10–15 minutos a pé, entrando pelo Parque Gülhane, com subida na chegada."]),
    dict(t="13h20–16h15", n="Museus Arqueológicos de Istambul", m="Istanbul Archaeological Museums",
     l=[("Turkish Museums", "https://www.turkishmuseums.com/museum/detail/2066-istanbul-arkeoloji-muzeleri/2066/4")], p=[
