@@ -103,12 +103,12 @@ def chk_items(lst, pref):
 page("checklist", '<div class="wrap">' + simple_head("Preparativos", "Antes de ir")
      + '<p class="muted small">Marque o que já foi feito: fica salvo neste celular.</p>'
      + '<div class="band">Reservar agora</div>' + chk_items(RESERVAR, "r")
-     + '<div class="band">Confirmar de 7 a 14 dias antes</div>' + chk_items(CONFIRMAR, "c")
+     + '<div class="band">Perguntar ao hotel Sura</div>' + chk_items(PERGUNTAR_HOTEL, "h") + '<div class="band">Confirmar de 7 a 14 dias antes</div>' + chk_items(CONFIRMAR, "c")
      + "</div>", "Antes de ir")
 
 # ------------------------------------------------------------- reservas (lista com situação)
 rs = []
-for lst, st in ((RESERVAR, ("wine", "A reservar")), (CONFIRMAR, ("gold", "A confirmar"))):
+for lst, st in ((RESERVAR, ("wine", "A reservar")), (PERGUNTAR_HOTEL, ("wine", "Perguntar ao hotel")), (CONFIRMAR, ("gold", "A confirmar"))):
     for dt, txt, did in lst:
         inner = (f'<div class="rtop"><span class="rdate">{e(dt)}</span><span class="pill {st[0]}">{st[1]}</span></div>'
                  f'<div class="rtt">{e(txt)}</div>')

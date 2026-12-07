@@ -242,12 +242,11 @@ DAYS = [
 RESERVAR = [
  ("28/12", "Van do hotel Sura Luxury Milion para buscar no aeroporto em 28/12 (pedir por e-mail ao hotel, com número do voo e quantidade de malas).", "dia1"),
  ("30/12", "Jantar no Hamdi em 30/12, às 19h, para 7 pessoas, com mesa com vista: OpenTable, telefone +90 212 528 03 90 ou WhatsApp +90 533 658 80 11.", "dia3-jantar-no-hamdi-de-eminonu"),
- ("29/12", "A Torre de Gálata não precisa de reserva: ingresso no local.", "dia2"),
  ("31/12", "Ingressos de Dolmabahçe (Selamlık, Harém e Museu de Pintura) no site millisaraylar.gov.tr, cerca de €36 por pessoa. O e-ticket vale por 90 dias.", "dia4"),
- ("31/12", "Passeio de barco pelo Bósforo: sem reserva, passagem comprada no píer de Kabataş (cerca de €5–6).", "dia4"),
- ("31/12", "Jantar de réveillon.", "dia4"),
- ("31/12–4/1", "Van retirada no aeroporto de Istambul em 31/12 à tarde, por volta das 15h45, e devolvida em Izmir em 4/1: confirmar horário de retirada, taxa de devolução e onde estacionar perto do hotel na noite de 31/12.", "dia4"),
- ("1/1", "Hotel em Assos aberto em janeiro.", "dia5"),
+ ("31/12", "Jantar de réveillon para 7: escolher entre Seven Hills (WhatsApp +90 536 662 03 25, preço sob consulta) e Pino Gare (€200 por pessoa, WhatsApp +90 546 950 36 36, cancelamento grátis até 24/12).", "dia4"),
+ ("31/12–4/1", "Van retirada no aeroporto de Istambul em 31/12 à tarde, por volta das 15h45, e devolvida em Izmir em 4/1: confirmar com a locadora o aeroporto e o horário de retirada e a taxa de devolução em Izmir.", "dia4"),
+ ("1/1", "Hotel em Assos para a noite de 1/1 (muitos do porto fecham no inverno).", "dia5"),
+ ("2–3/1", "Hotel em Selçuk para as noites de 2 e 3/1.", "dia6"),
  ("3/1", "Guia para Éfeso (Santa Sofia já tem audioguia).", "dia7"),
  ("4/1", "Voos de 4/1 saindo de Izmir.", "dia8"),
 ]
@@ -260,6 +259,14 @@ CONFIRMAR = [
  ("3/1", "Abertura da Casa da Virgem Maria às 8h, horário de inverno do Museu de Éfeso e restaurante em Şirince para 3/1.", "dia7"),
  ("—", "Museum Pass Türkiye: o que cobre e o preço atual.", None),
 ]
+PERGUNTAR_HOTEL = [
+ ("28/12", "Van do aeroporto para 7 pessoas: enviar o e-mail já preparado (em inglês) com aeroporto (IST ou SAW), número e horário do voo e quantidade de malas.", "dia1"),
+ ("31/12", "Estacionamento para a van na noite de 31/12: se o estacionamento a uns 50 m (cerca de €25/dia) aceita van, altura máxima e se dá para reservar.", "dia4"),
+ ("31/12", "Réveillon: se vendem só o jantar de gala (sem spa e transfer), preço por pessoa, onde e a que horas; se o pacote de €580 é para 1 ou 2 pessoas.", "dia4"),
+ ("1/1", "Horário do café da manhã e do check-out em 1/1, para sair às 9h.", "dia5"),
+ ("—", "Contato: WhatsApp da rede Sura +90 532 578 10 10. O e-mail do hotel ainda não foi confirmado (um site de reservas lista istanbul@voguehotelsupreme.com, nome antigo do prédio).", "hotel"),
+]
+
 TRANSPORTE = [
  "Em Istambul, o grupo anda a pé ou de bonde. O T1 passa a 3 minutos do hotel (parada Sultanahmet) e liga Gülhane, Sirkeci, Eminönü, Karaköy e Kabataş, ao lado do Dolmabahçe. O T5 sai de Eminönü pela margem do Corno de Ouro, com paradas em Fener e Balat. O funicular Tünel liga a ponta da İstiklal a Karaköy.",
  "Para pagar, compre um Istanbulkart nas máquinas das paradas ou nos quiosques e carregue com liras. Um cartão serve para várias pessoas: passa uma vez por pessoa na catraca.",
