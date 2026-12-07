@@ -69,15 +69,15 @@ DAYS = [
    dict(t="11h–11h55", n="Cisterna da Basílica", m="Basilica Cistern, Istanbul", l=[("Site oficial", "https://yerebatan.com")], p=[
     "A visita leva cerca de cinquenta minutos, incluindo o percurso entre as colunas e as duas cabeças de Medusa. Interessa observar a reutilização de elementos antigos na infraestrutura da cidade bizantina; as razões exatas da disposição das Medusas ainda são discutidas."]),
    dict(k="move", p=["Cisterna → Rua Hocapaşa, em Sirkeci: aproximadamente 700–800 m, 10 minutos a pé, em descida."]),
-   dict(t="12h05–13h25", n="Almoço na Rua Hocapaşa (Sirkeci)", m="Hocapaşa Pidecisi, Hocapaşa Sk., Sirkeci, Istanbul", p=[
+   dict(t="12h05–13h05", n="Almoço na Rua Hocapaşa (Sirkeci)", m="Hocapaşa Pidecisi, Hocapaşa Sk., Sirkeci, Istanbul", p=[
     "Almoço simples e rápido, já no caminho dos museus, sem voltar ao hotel. Duas opções na mesma rua:",
     "1. Hocapaşa Pidecisi: pide (a \"pizza\" turca) saindo do forno a lenha. Cerca de ₺400–700 por pessoa (aproximadamente €8–14).",
     "2. Lokantas da Rua Hocapaşa (esnaf lokantası): comida caseira turca de balcão, como ensopados, feijão com arroz e charutinho. Vocês escolhem entre os pratos já prontos, então é rápido. Cerca de ₺400–700 por pessoa (aproximadamente €8–14).",
     "Para 7 pessoas, chegar logo depois do meio-dia ajuda a conseguir mesa junta. Preços aproximados, com câmbio de cerca de ₺50 por euro."]),
    dict(k="move", p=["Rua Hocapaşa → Museus Arqueológicos: aproximadamente 500–700 m, 10–15 minutos a pé, entrando pelo Parque Gülhane, com subida na chegada."]),
-   dict(t="13h45–16h15", n="Museus Arqueológicos de Istambul", m="Istanbul Archaeological Museums",
+   dict(t="13h20–16h15", n="Museus Arqueológicos de Istambul", m="Istanbul Archaeological Museums",
     l=[("Turkish Museums", "https://www.turkishmuseums.com/museum/detail/2066-istanbul-arkeoloji-muzeleri/2066/4")], p=[
-    "Reservar 2h30. Começar pelos sarcófagos da necrópole real de Sidon: o chamado Sarcófago de Alexandre, o das Mulheres Enlutadas e o de Tabnit. Depois, percorrer as demais coleções no seu ritmo. Confirmar quais alas estarão acessíveis, especialmente o Museu do Antigo Oriente e o Pavilhão Azulejado."]),
+    "Reservar cerca de 3 horas. Começar pelos sarcófagos da necrópole real de Sidon: o chamado Sarcófago de Alexandre, o das Mulheres Enlutadas e o de Tabnit. Depois, percorrer as demais coleções no seu ritmo. Confirmar quais alas estarão acessíveis, especialmente o Museu do Antigo Oriente e o Pavilhão Azulejado."]),
    dict(t="16h15–17h", n="Deslocamento para Gálata", k="move", m="Karaköy tram station, Istanbul", p=[
     "Bonde T1: caminhar até a parada Gülhane, ao lado da saída do parque, tomar o T1 no sentido Kabataş e descer em Karaköy (3 paradas, cerca de 10 minutos). De lá, subir a pé até a torre: aproximadamente 600–800 m, 15–20 minutos em ladeira. Reservar 40–45 minutos para o conjunto, incluindo espera. Para poupar a subida, usar transporte até uma rua acessível próxima à torre; o tempo dependerá do trânsito. Não há visita à Estação Sirkeci."]),
    dict(t="17h–18h", n="Torre de Gálata", m="Galata Tower, Istanbul", l=[("Site oficial", "https://galatakulesi.gov.tr/ziyaret")], p=[
