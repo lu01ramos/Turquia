@@ -168,7 +168,7 @@ LOCAIS = {
   destaques="Na margem europeia: a fachada de Dolmabahçe, a Mesquita de Ortaköy, junto à ponte do Bósforo, e a Fortaleza de Rumeli. Na asiática: o Palácio de Beylerbeyi, de mármore branco, e os yalıs, as casas de madeira à beira d'água. Na volta, o pôr do sol atrás da península histórica.",
   alerta="Com vento forte, o passeio pode ser alterado. Leve casaco: no barco faz mais frio.",
   endereco="Saída do píer de Beşiktaş, ao lado de Dolmabahçe; desembarque em Karaköy.",
-  horario="31/12, das 16h15 às 17h30.",
+  horario="31/12, das 12h às 13h15.",
   ingresso="Barco privado a reservar para o grupo.",
   dica="Peça ao barqueiro para ir até a Fortaleza de Rumeli antes de voltar; é o ponto mais estreito do Bósforo."),
  "museu-troia": dict(

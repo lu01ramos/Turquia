@@ -134,27 +134,25 @@ DAYS = [
     "Bonde T1 da parada Eminönü, em frente ao Bazar das Especiarias, no sentido Bağcılar, até Sultanahmet: 3 paradas, cerca de 10 minutos, e mais 3 minutos a pé até o hotel."]),
   ]),
  dict(id="dia4", n=4, wd="Quinta", date="31/12", long="31 de dezembro", place="Istambul",
-  title="Retirada da van, Dolmabahçe e o Bósforo", short="Van, Dolmabahçe e Bósforo",
-  route=route([HOTEL_Q, "Dolmabahçe Palace, Istanbul", "Beşiktaş pier, Istanbul", "Karaköy tram station, Istanbul", HOTEL_Q], "transit"),
-  intro=["Manhã livre para buscar a van no aeroporto, que será usada a partir de 1/1. À tarde, o Palácio Dolmabahçe e o barco privado pelo Bósforo, com volta ao hotel às 18h, a tempo do réveillon. Beylerbey é visto do barco: é um palácio do século XIX do mesmo estilo de Dolmabahçe."],
+  title="Dolmabahçe, Bósforo e retirada da van", short="Dolmabahçe, Bósforo e van",
+  route=route([HOTEL_Q, "Dolmabahçe Palace, Istanbul", "Beşiktaş pier, Istanbul", "Karaköy, Istanbul", "Istanbul Airport", HOTEL_Q], "driving"),
+  intro=["De manhã, o Palácio Dolmabahçe e o barco privado pelo Bósforo. À tarde, a retirada da van no aeroporto, que será usada a partir de 1/1, com volta ao hotel no fim da tarde, a tempo do réveillon. Beylerbey é visto do barco: é um palácio do século XIX do mesmo estilo de Dolmabahçe."],
   items=[
-   dict(t="9h–10h", n="Ida ao aeroporto", k="move", m="Istanbul Airport IST", p=[
-    "Ida ao aeroporto para retirar a van: cerca de 45–50 km, 45–60 minutos de táxi ou com o transfer do hotel. Se for o aeroporto Sabiha Gökçen (SAW), o tempo é parecido. Basta ir quem for dirigir e mais uma pessoa; o restante do grupo pode ficar com a manhã livre em Sultanahmet."]),
-   dict(t="10h–11h", n="Retirada da van no aeroporto", m="Istanbul Airport car rental", p=[
-    "Reservar cerca de 1 hora para documentos, vistoria e caução. Levar passaporte, carteira de motorista (e a Permissão Internacional para Dirigir, recomendada) e cartão de crédito no nome de quem dirige. Fotografar a van por fora antes de sair e conferir o pedágio automático (HGS), usado na rodovia e na ponte Çanakkale 1915."]),
-   dict(t="11h–12h15", n="Volta ao hotel com a van", k="move", m=HOTEL_Q, p=[
-    "Cerca de 1h–1h15 de estrada, conforme o trânsito. Combinar antes com o hotel onde deixar a van até a saída de 1/1, porque as ruas em volta são estreitas e têm trilho de bonde."]),
-   dict(t="12h15–13h15", n="Almoço perto do hotel", m="restaurantes Divanyolu Caddesi Istanbul", p=[]),
-   dict(t="13h15–14h", n="Bonde até Dolmabahçe", k="move", m="Kabataş tram station, Istanbul", p=[
-    "Bonde T1 da parada Sultanahmet, no sentido Kabataş, até o fim da linha (cerca de 25 minutos). De Kabataş ao portão do Dolmabahçe são uns 600 m, 8 minutos a pé. A van fica no hotel."]),
-   dict(t="14h–16h", n="Palácio Dolmabahçe", m="Dolmabahçe Palace, Istanbul",
+   dict(t="9h–9h35", n="Bonde até Dolmabahçe", k="move", m="Kabataş tram station, Istanbul", p=[
+    "Saída do hotel às 9h. Bonde T1 da parada Sultanahmet, no sentido Kabataş, até o fim da linha (cerca de 25 minutos). De Kabataş ao portão do Dolmabahçe são uns 600 m, 8 minutos a pé. O palácio abre às 9h, então a chegada é logo no começo, com menos gente."]),
+   dict(t="9h40–11h45", n="Palácio Dolmabahçe", m="Dolmabahçe Palace, Istanbul",
     l=[("Ingressos (Milli Saraylar)", "https://www.millisaraylar.gov.tr")], p=[
     "O palácio do século XIX para onde a corte se mudou ao deixar o Topkapı. A visita tem duas partes, o Selamlık e o Harém, e pede pelo menos duas horas. A bilheteria fecha às 17h.",
     "Ingresso comprado com antecedência no site oficial millisaraylar.gov.tr: cerca de 2.000 liras, uns €36 por pessoa, com Selamlık, Harém e Museu de Pintura. O e-ticket vale por 90 dias. Não entra no Museum Pass. Comprar antes evita a fila da bilheteria, não a da segurança. Endereço: Vişnezade Mah., Dolmabahçe Cad., 34357 Beşiktaş/İstanbul."]),
-   dict(t="16h15–17h30", n="Barco privado pelo Bósforo", m="Beşiktaş pier, Istanbul", p=[
-    "Um barco privado para o grupo sai de Beşiktaş, ao lado do palácio, sobe o Bósforo passando por Beylerbey, Ortaköy e a Fortaleza de Rumeli, e volta com o pôr do sol, desembarcando em Karaköy. É a hora em que o estreito mostra melhor como a cidade se organiza entre duas margens e dois continentes."]),
-   dict(t="17h30–18h", n="Volta ao hotel de bonde", k="move", m="Karaköy tram station, Istanbul", p=[
-    "Do píer de Karaköy, caminhar uns 3 minutos até a parada do T1 e seguir no sentido Bağcılar até Sultanahmet (5 paradas, 15 minutos). No réveillon, o bonde é bem mais seguro que o táxi, que fica caro e difícil de achar."]),
+   dict(t="12h–13h15", n="Barco privado pelo Bósforo", m="Beşiktaş pier, Istanbul", p=[
+    "Um barco privado para o grupo sai de Beşiktaş, ao lado do palácio, sobe o Bósforo passando por Beylerbey, Ortaköy e a Fortaleza de Rumeli, e volta desembarcando em Karaköy. Com a luz do meio-dia, as duas margens ficam bem visíveis. Remarcar com a empresa do barco o horário de saída para as 12h."]),
+   dict(t="13h15–14h15", n="Almoço em Karaköy", m="restaurantes Karaköy Istanbul", p=[]),
+   dict(t="14h15–15h15", n="Ida ao aeroporto", k="move", m="Istanbul Airport IST", p=[
+    "De Karaköy ao aeroporto: cerca de 45–50 km, 45–60 minutos de táxi. Basta ir quem for dirigir e mais uma pessoa; o restante do grupo volta ao hotel de bonde T1, de Karaköy a Sultanahmet (5 paradas, 15 minutos). Se for o aeroporto Sabiha Gökçen (SAW), o tempo é parecido."]),
+   dict(t="15h15–16h15", n="Retirada da van no aeroporto", m="Istanbul Airport car rental", p=[
+    "Reservar cerca de 1 hora para documentos, vistoria e caução. Levar passaporte, carteira de motorista (e a Permissão Internacional para Dirigir, recomendada) e cartão de crédito no nome de quem dirige. Fotografar a van por fora antes de sair e conferir o pedágio automático (HGS), usado na rodovia e na ponte Çanakkale 1915."]),
+   dict(t="16h15–17h45", n="Volta ao hotel com a van", k="move", m=HOTEL_Q, p=[
+    "Cerca de 1h15–1h30 de estrada: na tarde de 31/12 o trânsito costuma ser pesado e há bloqueios perto de Taksim e do Bósforo, então evitar essas áreas. Combinar antes com o hotel onde deixar a van até a saída de 1/1, porque as ruas em volta são estreitas e têm trilho de bonde."]),
    dict(t="18h", n="Hotel e réveillon", m=HOTEL_Q, p=[
     "Evite a İstiklal e Taksim depois das 17h, por causa da lotação e dos bloqueios. Os fogos principais são vistos do Bósforo, em Ortaköy. O jantar de réveillon precisa estar reservado: quase todos os restaurantes têm menu fechado e lotam."]),
   ]),
@@ -241,9 +239,9 @@ RESERVAR = [
  ("30/12", "Jantar no Hamdi em 30/12, às 19h, para 7 pessoas, com mesa com vista: OpenTable, telefone +90 212 528 03 90 ou WhatsApp +90 533 658 80 11.", "dia3-jantar-no-hamdi-de-eminonu"),
  ("29/12", "A Torre de Gálata não precisa de reserva: ingresso no local.", "dia2"),
  ("31/12", "Ingressos de Dolmabahçe (Selamlık, Harém e Museu de Pintura) no site millisaraylar.gov.tr, cerca de €36 por pessoa. O e-ticket vale por 90 dias.", "dia4"),
- ("31/12", "Barco privado em 31/12, das 16h15 às 17h30, de Beşiktaş a Karaköy.", "dia4"),
+ ("31/12", "Barco privado em 31/12, das 12h às 13h15, de Beşiktaş a Karaköy (remarcar se já estava às 16h15).", "dia4"),
  ("31/12", "Jantar de réveillon.", "dia4"),
- ("31/12–4/1", "Van retirada no aeroporto de Istambul em 31/12 de manhã e devolvida em Izmir em 4/1: confirmar horário de retirada, taxa de devolução e onde estacionar perto do hotel na noite de 31/12.", "dia4"),
+ ("31/12–4/1", "Van retirada no aeroporto de Istambul em 31/12 à tarde, por volta das 15h15, e devolvida em Izmir em 4/1: confirmar horário de retirada, taxa de devolução e onde estacionar perto do hotel na noite de 31/12.", "dia4"),
  ("1/1", "Hotel em Assos aberto em janeiro.", "dia5"),
  ("3/1", "Guia para Éfeso (Santa Sofia já tem audioguia).", "dia7"),
  ("4/1", "Voos de 4/1 saindo de Izmir.", "dia8"),
@@ -260,7 +258,7 @@ CONFIRMAR = [
 TRANSPORTE = [
  "Em Istambul, o grupo anda a pé ou de bonde. O T1 passa a 3 minutos do hotel (parada Sultanahmet) e liga Gülhane, Sirkeci, Eminönü, Karaköy e Kabataş, ao lado do Dolmabahçe. O T5 sai de Eminönü pela margem do Corno de Ouro, com paradas em Fener e Balat. O funicular Tünel liga a ponta da İstiklal a Karaköy.",
  "Para pagar, compre um Istanbulkart nas máquinas das paradas ou nos quiosques e carregue com liras. Um cartão serve para várias pessoas: passa uma vez por pessoa na catraca.",
- "Táxi só para ir ao aeroporto buscar a van, na manhã de 31/12, e quando o grupo estiver cansado à noite. Use o aplicativo BiTaksi ou peça ao hotel, combinando antes que o taxímetro fique ligado.",
+ "Táxi só para ir ao aeroporto buscar a van, na tarde de 31/12, e quando o grupo estiver cansado à noite. Use o aplicativo BiTaksi ou peça ao hotel, combinando antes que o taxímetro fique ligado.",
 ]
 
 LEMBRETES = "Em Istambul faz de 5 a 12 °C, e no Egeu de 7 a 14 °C, com chuva frequente. Levem calçado impermeável com sola de borracha, capa de chuva e roupas em camadas. Nas mesquitas, lenço para o cabelo e calçado fácil de tirar. Os horários das orações mudam um pouco a cada dia; confira num app como o Namaz Vakti."
