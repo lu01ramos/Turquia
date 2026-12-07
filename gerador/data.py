@@ -63,12 +63,12 @@ DAYS = [
     "Ingressos já comprados pela GetYourGuide (GYG), com audioguia. A abertura é às 9h: chegar às 8h45 para segurança e fila, com o voucher no celular e o audioguia baixado e fones na bolsa. A visita leva cerca de 1 hora pelas galerias; em seguida, Mesquita Azul.",
     "Observe a grande cúpula, os revestimentos de mármore e os mosaicos acessíveis nas galerias. O mais interessante é perceber as camadas do edifício: a igreja imperial de Justiniano, sua transformação em mesquita e as intervenções que continuam a modificar a experiência de visita."]),
    dict(k="move", p=["Até a Mesquita Azul: cerca de 400–600 m, 10–15 minutos a pé, conforme os portões de acesso."]),
-   dict(t="10h15–11h", n="Mesquita Azul", m="Blue Mosque Sultan Ahmed Mosque, Istanbul", p=[
-    "Visita ao interior e ao pátio, observando os azulejos, a iluminação e o espaço de oração. Levar lenço para o cabelo e calçado fácil de tirar. O acesso turístico é interrompido durante as orações; em 29/12 a oração do meio-dia é por volta das 13h06, então a visita às 10h15 fica bem antes da pausa."]),
+   dict(t="10h15–10h45", n="Mesquita Azul", m="Blue Mosque Sultan Ahmed Mosque, Istanbul", p=[
+    "Visita de no máximo 30 minutos ao interior e ao pátio, observando os azulejos, a iluminação e o espaço de oração. Levar lenço para o cabelo e calçado fácil de tirar. O acesso turístico é interrompido durante as orações; em 29/12 a oração do meio-dia é por volta das 13h06, então a visita às 10h15 fica bem antes da pausa."]),
    dict(k="move", p=["Até a cisterna: cerca de 500–700 m, 10–15 minutos a pé."]),
-   dict(t="11h15–12h10", n="Cisterna da Basílica", m="Basilica Cistern, Istanbul", l=[("Site oficial", "https://yerebatan.com")], p=[
+   dict(t="11h–11h55", n="Cisterna da Basílica", m="Basilica Cistern, Istanbul", l=[("Site oficial", "https://yerebatan.com")], p=[
     "A visita leva cerca de cinquenta minutos, incluindo o percurso entre as colunas e as duas cabeças de Medusa. Interessa observar a reutilização de elementos antigos na infraestrutura da cidade bizantina; as razões exatas da disposição das Medusas ainda são discutidas."]),
-   dict(t="12h20–13h30", n="Almoço na região da Rua Yerebatan", m="restaurantes Yerebatan Caddesi Alemdar Istanbul", p=[
+   dict(t="12h05–13h30", n="Almoço na região da Rua Yerebatan", m="restaurantes Yerebatan Caddesi Alemdar Istanbul", p=[
     "Almoço com calma perto da cisterna, na própria rua do hotel: dá para passar no quarto antes de seguir. Escolher um restaurante no eixo Yerebatan–Alemdar para continuar em direção aos museus. Deslocamento para o restaurante: aproximadamente 100–300 m, 3–5 minutos a pé."]),
    dict(k="move", p=["Restaurante → Museus Arqueológicos: aproximadamente 700–900 m, 15 minutos a pé, com subida na chegada."]),
    dict(t="13h45–16h15", n="Museus Arqueológicos de Istambul", m="Istanbul Archaeological Museums",
