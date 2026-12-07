@@ -213,7 +213,8 @@ for key, p in LOCAIS.items():
     b = f'<div class="wrap"><div class="kickrow"><div class="kick">{e(kick)}</div>{wk}</div><h2 class="h">{e(p["nome"])}</h2>'
     cidade = "Istanbul" if dias and dias[0]["n"] <= 4 else "Turkey"
     busca = p["mapa"].split(",")[0] + " " + cidade
-    b += ext(gimg(busca), "<span>Ver fotos ›</span>", "nophoto")
+    b += (f'<figure><img class="hero" src="fotos/{p["foto"]}" alt="{e(p["nome"])}"></figure>' if p.get("foto")
+          else ext(gimg(busca), "<span>Ver fotos ›</span>", "nophoto"))
     b += '<div class="btn2">' + ext(maps(p["mapa"]), "Como chegar", "btn") + ext(gimg(busca), "Mais fotos", "btn line") + "</div>"
     for gi, g in enumerate(p.get("topicos", [])):
         b += go(f"{key}-extras-{gi}", e(g["botao"]) + " ›", "btn gold wide")
