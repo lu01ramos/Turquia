@@ -44,9 +44,9 @@ LOCAIS = {
   sobre="Um conjunto de três museus no antigo jardim do Topkapı, fundado em 1891 por Osman Hamdi Bey, pintor, arqueólogo e o primeiro diretor de museus do Império Otomano. Foi ele quem escavou, em 1887, a necrópole real de Sidon, no atual Líbano, de onde vieram os sarcófagos que são o coração da coleção. O prédio principal, neoclássico, foi desenhado para recebê-los.",
   destaques="O Sarcófago de Alexandre, do fim do século IV a.C., com cenas de batalha e de caça em que Alexandre aparece com a pele de leão de Héracles; os relevos ainda guardam restos da pintura original. O Sarcófago das Mulheres Enlutadas, com dezoito figuras em luto entre colunas, como um pequeno templo. O de Tabnit, rei de Sidon, que foi primeiro um sarcófago egípcio e traz duas inscrições, uma egípcia e uma fenícia. No Museu do Antigo Oriente, se estiver aberto, está o Tratado de Kadesh, o mais antigo tratado de paz conhecido, entre egípcios e hititas.",
   alerta="Depois de longas obras, os três prédios estavam abertos em setembro de 2026. Confirmar na entrada se alguma sala fechou.",
-  endereco="Cankurtaran, Osman Hamdi Bey Yokuşu Sokak, Gülhane, Fatih, Istambul",
+  endereco="Osman Hamdi Bey Yokuşu Sk. No: 1, Gülhane, 34122 Fatih/İstanbul. A entrada principal agora fica na Praça Gülhane, no novo centro de recepção.",
   horario="Geralmente das 9h às 16h30 ou 17h no inverno; última entrada uma hora antes. " + CONF,
-  ingresso="Pago; incluído no Museum Pass Istanbul. " + CONF,
+  ingresso="Compra na bilheteria, na hora, com cartão: cerca de €15–17 por pessoa, e quase nunca há fila. Também vale o Museum Pass Istanbul. Venda online oficial em muze.gov.tr, se quiserem garantir.",
   dica="Comece pelos sarcófagos de Sidon, como está no roteiro, e deixe o resto para o tempo que sobrar. Há um café no jardim, entre fragmentos de colunas antigas.",
   topicos=[dict(botao="O que ver", titulo="As peças principais, prédio por prédio", secoes=[
    ("Antes de entrar", "Os três prédios do complexo estavam abertos segundo as notícias mais recentes (setembro de 2026): o prédio principal, com a restauração concluída; o Museu do Antigo Oriente, reaberto em 6 de julho de 2026 depois de quatro anos fechado; e o Pavilhão de Azulejos. A entrada principal agora fica na Praça Gülhane. Vale confirmar na bilheteria se alguma sala fechou."),

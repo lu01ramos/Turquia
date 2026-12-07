@@ -78,7 +78,8 @@ DAYS = [
    dict(k="move", p=["Rua Hocapaşa → Museus Arqueológicos: aproximadamente 500–700 m, 10–15 minutos a pé, entrando pelo Parque Gülhane, com subida na chegada."]),
    dict(t="13h20–16h15", n="Museus Arqueológicos de Istambul", m="Istanbul Archaeological Museums",
     l=[("Turkish Museums", "https://www.turkishmuseums.com/museum/detail/2066-istanbul-arkeoloji-muzeleri/2066/4")], p=[
-    "Reservar cerca de 3 horas. Começar pelos sarcófagos da necrópole real de Sidon: o chamado Sarcófago de Alexandre, o das Mulheres Enlutadas e o de Tabnit. Depois, percorrer as demais coleções no seu ritmo. Confirmar quais alas estarão acessíveis, especialmente o Museu do Antigo Oriente e o Pavilhão Azulejado."]),
+    "Ingresso comprado na bilheteria, na hora, com cartão. Custa cerca de €15–17 por pessoa, e quase nunca há fila. Endereço: Osman Hamdi Bey Yokuşu Sk. No: 1, Gülhane, 34122 Fatih/İstanbul. A entrada principal agora fica na Praça Gülhane, no novo centro de recepção.",
+    "Reservar cerca de 3 horas. Começar pelos sarcófagos da necrópole real de Sidon: o chamado Sarcófago de Alexandre, o das Mulheres Enlutadas e o de Tabnit. Depois, percorrer as demais coleções no seu ritmo. Depois da restauração de 2026, os três prédios estão abertos: o principal, o Museu do Antigo Oriente (com o Tratado de Kadesh) e o Pavilhão Azulejado."]),
    dict(t="16h15–17h10", n="Bonde até Eminönü e Ponte de Gálata a pé", k="move", m="Galata Bridge, Istanbul", p=[
     "Caminhar até a parada Gülhane, ao lado da saída do parque, e tomar o T1 no sentido Kabataş até Eminönü (2 paradas, cerca de 5 minutos). De Eminönü, atravessar a Ponte de Gálata a pé: cerca de 500 m, 10 minutos, com os pescadores na parte de cima e a vista do Corno de Ouro e da Mesquita Nova. O pôr do sol é por volta das 16h45, bem na hora da travessia. Do lado de Karaköy, subir até a torre: aproximadamente 600–800 m, 15–20 minutos em ladeira. Total: 50–55 minutos. Não há visita à Estação Sirkeci."]),
    dict(t="17h10–18h10", n="Torre de Gálata", m="Galata Tower, Istanbul", l=[("Site oficial", "https://galatakulesi.gov.tr/ziyaret")], p=[
@@ -244,7 +245,7 @@ RESERVAR = [
  ("4/1", "Voos de 4/1 saindo de Izmir.", "dia8"),
 ]
 CONFIRMAR = [
- ("29/12", "Horário de inverno dos Museus Arqueológicos e situação do Museu do Antigo Oriente.", "dia2"),
+ ("29/12", "Horário de inverno dos Museus Arqueológicos (ingresso na bilheteria, no dia).", "dia2"),
  ("28/12", "Cisterna da Basílica: ingresso na bilheteria no dia 29/12. Na chegada, olhar a fila e se a sessão noturna (19h30–22h) está funcionando.", "dia2"),
  ("1/1", "Troia aberta em 1/1.", "dia5"),
  ("2/1", "Teleférico de Pérgamo funcionando.", "dia6"),
