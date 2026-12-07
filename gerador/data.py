@@ -122,7 +122,13 @@ DAYS = [
     "Seguir pelas ruas comerciais até o Bazar das Especiarias: aproximadamente 900 m–1,1 km, 20 minutos a pé, predominantemente em descida. Com piso molhado, caminhar com cuidado e prever alguns minutos extras."]),
    dict(t="17h–18h45", n="Bazar das Especiarias e ruas de Eminönü", m="Spice Bazaar, Istanbul", p=[
     "Tempo para compras, ruas comerciais e uma pausa para café. Confirmar o fechamento do bazar para a data; se houver atraso na mesquita, usar parte deste bloco para absorvê-lo."]),
-   dict(t="19h–20h15", n="Jantar no Hamdi de Eminönü", m="Hamdi Restaurant Eminönü, Istanbul", p=[
+   dict(t="19h–20h15", n="Jantar no Hamdi de Eminönü", m="Hamdi Restaurant Eminönü, Istanbul",
+    l=[("Reservar no OpenTable", "https://opentable.co.uk/r/hamdi-restaurant-istanbul"),
+       ("WhatsApp do Hamdi (mensagem pronta)", "https://wa.me/905336588011?text=Hello%21%20I%20would%20like%20to%20book%20a%20table%20for%207%20people%20on%20Wednesday%2C%20December%2030%2C%202026%2C%20at%207%20pm%2C%20at%20the%20Emin%C3%B6n%C3%BC%20restaurant.%20If%20possible%2C%20a%20table%20with%20a%20view%20of%20the%20Golden%20Horn.%20Name%3A%20Luciane.%20Thank%20you%21"),
+       ("Ligar: +90 212 528 03 90", "tel:+902125280390"),
+       ("Site do Hamdi", "https://hamdi.com.tr/en")], p=[
+    "Restaurante tradicional de cozinha do sudeste da Turquia, com kebabs na brasa, lahmacun e baklava, e vista para o Corno de Ouro nos andares de cima. Endereço: Tahmis Cad., Kalçın Sokak No: 11, Eminönü. Abre todos os dias, das 12h às 23h.",
+    "Reserva: pelo OpenTable, pelo telefone fixo +90 212 528 03 90 ou pelo celular da unidade, +90 533 658 80 11 (tentar WhatsApp). O Hamdi não divulga e-mail. Os botões abaixo abrem cada opção; o do WhatsApp já leva a mensagem em inglês para 7 pessoas, 30/12 às 19h.",
     "Reservar a unidade ao lado do bazar e pedir mesa com vista. Caminhada de aproximadamente 100–200 m, 3–5 minutos. Se já houver reserva às 19h30, mantê-la e prolongar a pausa para café."]),
    dict(t="20h15–20h40", n="Volta ao hotel de bonde", k="move", m="Eminönü tram station, Istanbul", p=[
     "Bonde T1 da parada Eminönü, em frente ao Bazar das Especiarias, no sentido Bağcılar, até Sultanahmet: 3 paradas, cerca de 10 minutos, e mais 3 minutos a pé até o hotel."]),
@@ -236,7 +242,8 @@ DAYS = [
 
 RESERVAR = [
  ("28/12", "Van do hotel Sura Luxury Milion para buscar no aeroporto em 28/12 (pedir por e-mail ao hotel, com número do voo e quantidade de malas).", "dia1"),
- ("30/12", "Jantar no Hamdi em 30/12, às 19h (ou manter 19h30 se já reservado). A Torre de Gálata não precisa de reserva: ingresso no local.", "dia2"),
+ ("30/12", "Jantar no Hamdi em 30/12, às 19h, para 7 pessoas, com mesa com vista: OpenTable, telefone +90 212 528 03 90 ou WhatsApp +90 533 658 80 11.", "dia3-jantar-no-hamdi-de-eminonu"),
+ ("29/12", "A Torre de Gálata não precisa de reserva: ingresso no local.", "dia2"),
  ("31/12", "Ingressos de Dolmabahçe (Selamlık, Harém e Museu de Pintura) no site millisaraylar.gov.tr, cerca de €36 por pessoa. O e-ticket vale por 90 dias.", "dia4"),
  ("31/12", "Barco privado em 31/12, das 16h15 às 17h30, de Beşiktaş a Karaköy.", "dia4"),
  ("31/12", "Jantar de réveillon.", "dia4"),
