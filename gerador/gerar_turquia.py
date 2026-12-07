@@ -33,6 +33,8 @@ if os.path.isdir(out):
 for d_ in ("fonts", "icons"): os.makedirs(os.path.join(out, d_), exist_ok=True)
 for f in os.listdir(os.path.join(roma, "docs", "fonts")):
     shutil.copy(os.path.join(roma, "docs", "fonts", f), os.path.join(out, "fonts", f))
+FOTOS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fotos")
+if os.path.isdir(FOTOS): shutil.copytree(FOTOS, os.path.join(out, "fotos"))
 
 PAGES = []
 def page(pid, body, title, cls=""):
@@ -188,6 +190,8 @@ for i, d in enumerate(DAYS):
             b += f'<li class="it">{ext(maps(it["m"]), core + "<span class=legin>Mapa ›</span>", "row")}</li>'
         else:
             b += f'<li class="it"><div class="row">{core}</div></li>'
+        if it.get("foto"):
+            b = b[:-5] + f'<figure style="margin:8px 0 4px"><img class="hero" src="fotos/{it["foto"]}" alt="{e(it["n"])}" loading="lazy"></figure></li>'
     b += "</ol>"
     if d.get("walk"): b += f'<p class="small muted" style="margin-top:14px"><i>{e(d["walk"])}</i></p>'
     prev = DAYS[i - 1] if i else None
