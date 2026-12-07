@@ -63,7 +63,7 @@ home = f'''
   <div class="amore">Istambul e o Egeu</div>
   <div class="orn"></div>
   <div class="sub">28 de dezembro a 4 de janeiro</div>
-  <div class="grp">2026 · 2027 · 6 pessoas</div>
+  <div class="grp">2026 · 2027 · 7 pessoas</div>
 </div>
 <a id="hoje" class="btn gold big" href="#" hidden></a>
 <div class="wrap">
