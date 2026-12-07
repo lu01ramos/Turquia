@@ -60,13 +60,13 @@ LOCAIS = {
    ("Pavilhão de Azulejos (Çinili Köşk)", "O prédio mais antigo do conjunto, de 1472, um pavilhão de Mehmed II com fachada de azulejos. As galerias renovadas mostram a cerâmica de Iznik, a mesma dos azulejos da Mesquita Azul que vocês terão visto de manhã."),
   ])]),
  "torre-galata": dict(
-  nome="Torre de Gálata", mapa="Galata Tower, Istanbul",
+  nome="Torre de Gálata", mapa="Galata Tower, Istanbul", foto="torre-galata.jpg",
   sobre="Os genoveses, que tinham uma colônia comercial em Gálata, ergueram a torre em 1348 com o nome de Torre de Cristo, como ponto mais alto das muralhas do seu bairro. Com os otomanos, serviu de prisão, observatório e posto de vigia de incêndios. Segundo uma lenda do século XVII, Hezârfen Ahmed Çelebi teria saltado dali com asas artificiais e planado até Üsküdar, do outro lado do Bósforo.",
   destaques="O balcão circular no alto, a cerca de 52 metros, dá a melhor vista da península histórica: Santa Sofia, a Mesquita Azul, Süleymaniye, o Corno de Ouro e o Bósforo. No fim da tarde de inverno, a cidade acende as luzes enquanto ainda há claridade no céu.",
   alerta="O balcão é estreito e fica cheio. Com vento e chuva, a visita pode ser limitada.",
   endereco="Bereketzade, Galata Kulesi, Beyoğlu, Istambul",
-  horario="O horário divulgado inclui visitas à noite. Confirmar o horário de 29/12 em galatakulesi.gov.tr.",
-  ingresso="Pago; incluído no Museum Pass Istanbul. " + CONF,
+  horario="Aberta até as 22h, com última entrada às 21h.",
+  ingresso="Comprado na bilheteria, no próprio local: €30 por pessoa (€210 para as 7). Não precisa reservar.",
   dica="Suba pelo elevador e desça pela escada, olhando as exposições sobre a história do bairro."),
  "istiklal": dict(
   nome="Galip Dede e Rua İstiklal", mapa="Galip Dede Caddesi, Istanbul",

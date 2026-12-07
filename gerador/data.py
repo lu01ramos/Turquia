@@ -81,7 +81,7 @@ DAYS = [
    dict(t="16h15–17h", n="Deslocamento para Gálata", k="move", m="Karaköy tram station, Istanbul", p=[
     "Bonde T1: caminhar até a parada Gülhane, ao lado da saída do parque, tomar o T1 no sentido Kabataş e descer em Karaköy (3 paradas, cerca de 10 minutos). De lá, subir a pé até a torre: aproximadamente 600–800 m, 15–20 minutos em ladeira. Reservar 40–45 minutos para o conjunto, incluindo espera. Para poupar a subida, usar transporte até uma rua acessível próxima à torre; o tempo dependerá do trânsito. Não há visita à Estação Sirkeci."]),
    dict(t="17h–18h", n="Torre de Gálata", m="Galata Tower, Istanbul", l=[("Site oficial", "https://galatakulesi.gov.tr/ziyaret")], p=[
-    "Subir à torre para observar o Corno de Ouro, a península histórica e o Bósforo na transição para a noite. O bloco inclui uma margem inicial de fila; se a espera aumentar, reduzir o passeio seguinte. A vista depende do clima. O horário atualmente divulgado permite visita noturna, mas deve ser reconfirmado para 29/12."]),
+    "Subir à torre para observar o Corno de Ouro, a península histórica e o Bósforo na transição para a noite. O bloco inclui uma margem inicial de fila; se a espera aumentar, reduzir o passeio seguinte. A vista depende do clima. Ingressos comprados no local, a €30 por pessoa (€210 para as 7). A torre fica aberta até as 22h, com última entrada às 21h, então há folga se o dia atrasar."]),
    dict(t="18h15–19h15", n="Café, Galip Dede e Rua İstiklal", m="Galip Dede Caddesi, Istanbul", p=[
     "Subir pela Galip Dede Caddesi em direção a Tünel e ao início da İstiklal: aproximadamente 500–700 m, 10–15 minutos, sem contar paradas. Tempo para café e lojas; a caminhada pode chegar a 1–1,5 km conforme o trecho de İstiklal escolhido. As compras previstas na chegada passam para este momento."]),
    dict(t="19h30–20h30", n="Jantar em Beyoğlu", m="restaurantes Tünel Beyoğlu Istanbul", p=[
@@ -232,7 +232,7 @@ DAYS = [
 RESERVAR = [
  ("28/12", "Van do hotel Sura Luxury Milion para buscar no aeroporto em 28/12 (pedir por e-mail ao hotel, com número do voo e quantidade de malas).", "dia1"),
  ("29–30/12", "Ingressos da Cisterna da Basílica e do Topkapı com Harém (Santa Sofia já comprada pela GYG, com audioguia).", "dia2"),
- ("29–30/12", "Torre de Gálata em 29/12, por volta das 17h, e jantar no Hamdi em 30/12, às 19h (ou manter 19h30 se já reservado).", "dia2"),
+ ("30/12", "Jantar no Hamdi em 30/12, às 19h (ou manter 19h30 se já reservado). A Torre de Gálata não precisa de reserva: ingresso no local.", "dia2"),
  ("31/12", "Ingressos de Dolmabahçe (Selamlık e Harém) para 31/12, às 14h.", "dia4"),
  ("31/12", "Barco privado em 31/12, das 16h15 às 17h30, de Beşiktaş a Karaköy.", "dia4"),
  ("31/12", "Jantar de réveillon.", "dia4"),
@@ -243,7 +243,6 @@ RESERVAR = [
 ]
 CONFIRMAR = [
  ("29/12", "Horário de inverno dos Museus Arqueológicos e situação do Museu do Antigo Oriente.", "dia2"),
- ("29/12", "Horários, ingresso e condições de visita à Torre de Gálata em 29/12.", "dia2"),
  ("1/1", "Troia aberta em 1/1.", "dia5"),
  ("2/1", "Teleférico de Pérgamo funcionando.", "dia6"),
  ("3/1", "Obras em Éfeso.", "dia7"),
