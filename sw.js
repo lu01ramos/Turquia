@@ -1,5 +1,5 @@
 // Guarda o guia inteiro no celular para funcionar sem internet.
-var VERSAO = "turquia-804dcaccd9";
+var VERSAO = "turquia-d6e6d1dc8a";
 var ARQUIVOS = [
 "./",
 "app.css",

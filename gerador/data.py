@@ -187,28 +187,26 @@ DAYS = [
     "Para dormir, o Cunda Despot Evi, um casarão de pedra com vista para o mar, ou outro hotel de Cunda ou do centro de Ayvalık; perguntar sobre o aquecimento dos quartos."]),
   ]),
  dict(id="dia6", n=6, wd="Sábado", date="2/1", long="2 de janeiro", place="Ayvalık → Pérgamo → Selçuk",
-  title="Pérgamo", short="Pérgamo",
-  route=route(["Cunda Island, Ayvalık", "Pergamon Acropolis, Bergama", "Red Basilica, Bergama", "Asclepieion of Pergamon", "Bergama Archaeological Museum", "Selçuk, İzmir"], "driving"),
-  intro=["Pérgamo reúne arquitetura monumental, religião antiga e um grande santuário de cura. A cidade atual chama-se Bergama, e as visitas se distribuem por quatro lugares. Saindo de Cunda às 9h15, a cerca de 1h de estrada, dá para ver tudo antes de os sítios fecharem, por volta das 17h."],
+  title="Pérgamo e São João", short="Pérgamo e São João",
+  route=route(["Cunda Island, Ayvalık", "Red Basilica, Bergama", "Basilica of St. John, Selçuk", "Selçuk, İzmir"], "driving"),
+  intro=["Dia mais leve: em Pérgamo, só a Basílica Vermelha, uma das Sete Igrejas do Apocalipse; depois, estrada até Selçuk, almoço e a Basílica de São João, sobre o túmulo do apóstolo. A acrópole, o Asclepieion e o museu de Bergama ficaram fora para não correr. Com São João já visto hoje, o dia de Éfeso também fica mais folgado."],
   items=[
-   dict(t="9h15", n="Saída de Cunda (Ayvalık)", k="move", m="Pergamon Acropolis, Bergama", p=["De Cunda até a acrópole de Bergama: cerca de 75 km e 1h a 1h10 (Ayvalık–Bergama são 66 km e uns 50 minutos, mais a ponte de Cunda e a subida até a acrópole). Manhã sem pressa, com café da manhã em Cunda."]),
-   dict(t="10h30–12h45", n="A Acrópole", m="Pergamon Acropolis, Bergama", p=[
-    "A cidade antiga no alto da colina, com templos, palácios e espaços públicos em terraços. Os destaques são o teatro helenístico, com arquibancadas muito íngremes e uma vista impressionante; o Templo de Trajano, com parte das colunas de mármore reerguidas; os vestígios do santuário de Atena e da biblioteca, importante centro de conhecimento da Antiguidade; e as fundações do Grande Altar de Pérgamo, o Altar de Zeus, cuja reconstrução e relevos estão em Berlim.",
-    "Suba de teleférico se estiver funcionando; ele para com vento forte, e nesse caso a van sobe até o estacionamento do alto. No inverno venta muito lá em cima: casaco corta-vento e gorro."]),
-   dict(t="13h", n="Almoço em Bergama", m="restaurantes Bergama", p=[]),
-   dict(t="14h", n="Basílica Vermelha (Kızıl Avlu)", m="Red Basilica Kızıl Avlu, Bergama", p=[
-    "Um enorme edifício romano de tijolos vermelhos, originalmente um templo dedicado a divindades egípcias, conhecido como templo de Serápis. Depois, parte do conjunto foi transformada em igreja cristã, uma mudança de uso muito ligada ao seu interesse pelas transformações das religiões. Reserve uns quarenta minutos."]),
-   dict(t="14h45–16h15", n="O Asclepieion", m="Asclepieion of Pergamon, Bergama", p=[
-    "O santuário de Asclépio, deus da cura, que recebia pessoas em busca de tratamento. Entre os vestígios estão a via de acesso, os pórticos, um teatro e estruturas ligadas aos tratamentos. O interesse está em ver como culto religioso e práticas de cura conviviam no mundo antigo."]),
-   dict(t="16h20", n="Museu Arqueológico de Bergama", m="Bergama Archaeological Museum", p=[
-    "Reúne peças das escavações da acrópole, do Asclepieion e de outros sítios da região. Entre se ainda aceitar visitantes; é o primeiro item a sair se o dia atrasar."]),
-   dict(t="17h", n="Saída para Selçuk", k="move", m="Selçuk, İzmir", p=["Cerca de 190 km, com pedágios; chegada por volta das 19h15."]),
+   dict(t="9h30", n="Saída de Cunda (Ayvalık)", k="move", m="Red Basilica Kızıl Avlu, Bergama", p=["Até a Basílica Vermelha, no centro de Bergama: cerca de 70 km e 1h a 1h10. Manhã sem pressa, com café da manhã em Cunda."]),
+   dict(t="10h40–11h30", n="Basílica Vermelha (Kızıl Avlu)", m="Red Basilica Kızıl Avlu, Bergama", p=[
+    "Um enorme edifício romano de tijolos vermelhos, originalmente um templo dedicado a divindades egípcias, conhecido como templo de Serápis. Depois, parte do conjunto foi transformada em igreja cristã, uma mudança de uso muito ligada ao seu interesse pelas transformações das religiões.",
+    "Pérgamo é uma das Sete Igrejas do Apocalipse: a carta de Apocalipse 2,12–17 fala do lugar \"onde está o trono de Satanás\", muitas vezes associado ao Grande Altar de Zeus. Do pátio da basílica dá para ver a acrópole lá no alto. Uns quarenta e cinco minutos bastam."]),
+   dict(t="11h45", n="Saída para Selçuk", k="move", m="Selçuk, İzmir", p=["Cerca de 190 km pela rodovia, com pedágios; 2h15 a 2h30. Chegada a Selçuk por volta das 14h. Se preferir, um café rápido em Bergama antes de pegar a estrada."]),
+   dict(t="14h–15h", n="Almoço em Selçuk", m="restaurantes Selçuk İzmir", p=["Almoço tardio no centro de Selçuk, perto da colina de Ayasuluk. Se o hotel já permitir, deixar as malas antes."]),
+   dict(t="15h15–16h30", n="Basílica de São João", m="Basilica of St. John, Selçuk", p=[
+    "Na colina de Ayasuluk estão as ruínas da grande basílica do século VI, construída sob Justiniano sobre o local tradicionalmente identificado como o túmulo do apóstolo João. Mostra a transformação da região em centro de peregrinação cristã. Ao lado fica a Mesquita de İsa Bey, do século XIV, e no alto a fortaleza de Ayasuluk.",
+    "No inverno o sítio costuma fechar às 17h; entrar até 16h. Do alto, ao entardecer, vê-se a planície onde ficava o Templo de Ártemis."]),
+   dict(t="16h45", n="Hotel em Selçuk", k="move", m="Selçuk, İzmir", p=["Check-in e noite livre em Selçuk."]),
   ]),
  dict(id="dia7", n=7, wd="Domingo", date="3/1", long="3 de janeiro", place="Selçuk",
   title="Éfeso", short="Éfeso",
   route=route(["Selçuk, İzmir", "House of the Virgin Mary, Selçuk", "Ephesus Upper Gate", "Ephesus Lower Gate",
-               "Basilica of St. John, Selçuk", "Ephesus Archaeological Museum, Selçuk", "Şirince"], "driving"),
-  intro=["Manter quatro horas para Éfeso e 1h30 para o museu. Usar a van entre os pontos mais afastados; a visita termina em Şirince, sem parada no Templo de Ártemis."],
+               "Ephesus Archaeological Museum, Selçuk", "Şirince"], "driving"),
+  intro=["Manter quatro horas para Éfeso e 1h30 para o museu. Usar a van entre os pontos mais afastados; a visita termina em Şirince, sem parada no Templo de Ártemis. A Basílica de São João passou para a tarde de 2/1, o que deixa o dia mais folgado."],
   items=[
    dict(t="7h30–8h", n="Selçuk → Casa da Virgem Maria", k="move", p=[
     "Saída do hotel. Aproximadamente 8–10 km de estrada em subida, 20–30 minutos. Confirmar a abertura às 8h no inverno; se o acesso começar mais tarde, ajustar este primeiro bloco com o motorista e o guia."]),
@@ -219,22 +217,19 @@ DAYS = [
     "Dentro do sítio, a sequência é: a Ágora do Estado, o Odeon e o Prytaneion, a parte administrativa e política da cidade; a Rua dos Curetes, descendo entre fontes, monumentos e o Templo de Adriano; as Casas nos Terraços (Yamaç Evler), pelos mosaicos, pinturas e interiores das residências, com ingresso adicional e escadas; a Biblioteca de Celso, a fachada mais conhecida de Éfeso; a Ágora comercial, o Grande Teatro e a Via do Porto; e, por fim, a Igreja de Maria, associada ao Concílio de Éfeso de 431.",
     "Um guia particular com foco em arqueologia e história das religiões rende muito aqui. Há aviso de obras entre a Biblioteca de Celso e o teatro, e o percurso pode precisar de ajustes."]),
    dict(k="move", p=["Percurso interno: aproximadamente 3–4 km, incluindo desvios para as Casas nos Terraços e a Igreja de Maria. A van deixa o grupo no portão superior e busca no inferior. Portão inferior → centro de Selçuk: cerca de 3–4 km, 10–15 minutos de carro."]),
-   dict(t="13h20–14h20", n="Almoço em Selçuk", m="restaurantes Selçuk İzmir", p=[
-    "Uma hora de almoço no centro, já contando a saída do sítio e o encontro com a van no bloco anterior. Após a refeição, seguir para a Basílica de São João: aproximadamente 500 m–1 km, 10–15 minutos a pé, com subida, ou um trajeto curto de van."]),
-   dict(t="14h30–15h20", n="Basílica de São João", m="Basilica of St. John, Selçuk", p=[
-    "Na colina de Ayasuluk estão as ruínas da grande basílica do século VI, construída sob Justiniano sobre o local tradicionalmente identificado como o túmulo do apóstolo João. Mostra a transformação da região em centro de peregrinação cristã. Ao lado fica a Mesquita de İsa Bey, do século XIV. Reservar cerca de cinquenta minutos para a basílica; a mesquita próxima depende do tempo e do acesso."]),
-   dict(k="move", p=["Basílica → Museu Arqueológico de Éfeso: aproximadamente 600–800 m, 10–15 minutos a pé, em descida. A margem até 15h40 permite ingresso e uma breve pausa."]),
-   dict(t="15h40–17h10", n="Museu Arqueológico de Éfeso", m="Ephesus Archaeological Museum, Selçuk",
+   dict(t="13h20–14h30", n="Almoço em Selçuk", m="restaurantes Selçuk İzmir", p=[
+    "Almoço sem pressa no centro, já contando a saída do sítio e o encontro com a van no bloco anterior. A Basílica de São João foi vista na véspera. Depois, o museu fica a poucos minutos a pé."]),
+   dict(t="14h45–16h15", n="Museu Arqueológico de Éfeso", m="Ephesus Archaeological Museum, Selçuk",
     l=[("Ministério da Cultura", "https://muze.gov.tr/muze-detay?distid=efm&sectionid=efm01")], p=[
     "No centro de Selçuk, guarda os achados das escavações. As peças mais conhecidas são as duas estátuas de Ártemis de Éfeso, fundamentais para conhecer a representação da deusa cultuada na cidade. É diferente do Ephesus Experience Museum, dentro do sítio, que é uma experiência audiovisual."]),
-   dict(t="17h15–17h40", n="Selçuk → Şirince", k="move", p=[
-    "Aproximadamente 8 km, 20–25 minutos de van, por estrada sinuosa. A chegada será ao entardecer ou já escurecendo, conforme a luz e o horário efetivo de saída; não contar com um passeio longo à luz do dia."]),
-   dict(t="17h40–19h30", n="Passeio breve e jantar em Şirince", m="Şirince, Selçuk", p=[
-    "Caminhada curta pela vila e jantar por volta das 18h. Şirince é conhecida pelas casas tradicionais e pelos vinhos de frutas. Reservar restaurante aberto no inverno; a oferta de lojas pode ser reduzida à noite."]),
+   dict(t="16h30–16h55", n="Selçuk → Şirince", k="move", p=[
+    "Aproximadamente 8 km, 20–25 minutos de van, por estrada sinuosa. Chegando antes das 17h, ainda dá para ver a vila com luz (o sol se põe por volta das 17h40)."]),
+   dict(t="17h–19h30", n="Passeio e jantar em Şirince", m="Şirince, Selçuk", p=[
+    "Caminhada pela vila ainda com luz e jantar por volta das 18h30. Şirince é conhecida pelas casas tradicionais e pelos vinhos de frutas. Reservar restaurante aberto no inverno; a oferta de lojas pode ser reduzida à noite."]),
    dict(t="19h30–20h", n="Retorno ao hotel em Selçuk", k="move", p=[
     "Cerca de 8 km, 20–25 minutos de van."]),
   ],
-  walk="Caminhada estimada do dia: 5–7 km, considerando Éfeso, basílica, museu e um trecho curto em Şirince."),
+  walk="Caminhada estimada do dia: 5–7 km, considerando Éfeso, museu e um passeio em Şirince."),
  dict(id="dia8", n=8, wd="Segunda", date="4/1", long="4 de janeiro", place="Selçuk → Izmir",
   title="Voos de volta", short="Volta por Izmir",
   route=route(["Selçuk, İzmir", "Izmir Adnan Menderes Airport"], "driving"),
@@ -264,7 +259,7 @@ CONFIRMAR = [
  ("29/12", "Horário de inverno dos Museus Arqueológicos (ingresso na bilheteria, no dia).", "dia2"),
  ("28/12", "Cisterna da Basílica: ingresso na bilheteria no dia 29/12. Na chegada, olhar a fila e se a sessão noturna (19h30–22h) está funcionando.", "dia2"),
  ("1/1", "Almoço em Troia: perguntar ao Hisarlık Restaurant (info@troyhisarlik.com) se abre em 1/1; senão, levar sanduíches.", "dia5"),
- ("2/1", "Teleférico de Pérgamo funcionando.", "dia6"),
+ ("2/1", "Horário de inverno da Basílica de São João (costuma fechar às 17h).", "dia6"),
  ("3/1", "Obras em Éfeso.", "dia7"),
  ("3/1", "Abertura da Casa da Virgem Maria às 8h, horário de inverno do Museu de Éfeso e restaurante em Şirince para 3/1.", "dia7"),
  ("—", "Museum Pass Türkiye: o que cobre e o preço atual.", None),
