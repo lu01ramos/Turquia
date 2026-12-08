@@ -275,9 +275,9 @@ LOCAIS = {
   topicos=[dict(botao="Paulo, João e Maria em Éfeso", titulo="Éfeso cristã: Paulo, João, Maria e o Concílio", secoes=[
    ("Paulo e a revolta dos ourives", "Os Atos dos Apóstolos contam (capítulo 19) que a pregação de Paulo prejudicou o comércio de estatuetas de Ártemis. O ourives Demétrio reuniu a multidão no teatro, que gritou por duas horas: \"Grande é a Ártemis dos efésios!\". O teatro que vocês vão ver é esse mesmo, ampliado depois pelos romanos."),
    ("As cartas", "Paulo escreveu de Éfeso a Primeira Carta aos Coríntios. A Carta aos Efésios, no Novo Testamento, é endereçada à comunidade da cidade, e o Apocalipse abre a série das sete cartas com a de Éfeso, que \"abandonou o primeiro amor\"."),
-   ("João", "A tradição antiga, registrada por Ireneu de Lyon no século II, diz que o apóstolo João viveu em Éfeso até idade avançada e ali morreu. Seu túmulo seria o lugar onde Justiniano ergueu a Basílica de São João, que vocês terão visto na véspera."),
+   ("João", "A tradição antiga, registrada por Ireneu de Lyon no século II, diz que o apóstolo João viveu em Éfeso até idade avançada e ali morreu. Seu túmulo seria o lugar onde Justiniano ergueu a Basílica de São João, que vocês verão à tarde."),
    ("O Concílio de 431", "Nestório, patriarca de Constantinopla, preferia chamar Maria de Christotókos, mãe de Cristo. Cirilo de Alexandria defendia Theotókos, mãe de Deus. O concílio, reunido na Igreja de Maria, deu razão a Cirilo, e a decisão impulsionou o culto mariano em todo o mundo cristão. A igreja, aliás, ocupa uma antiga basílica romana, um edifício comercial reaproveitado."),
-   ("Ártemis de Éfeso", "A deusa venerada em Éfeso não era exatamente a caçadora grega, mas uma antiga deusa-mãe da Anatólia, com o peito coberto de formas ovais que já foram lidas como seios, ovos ou testículos de touro. Vocês verão suas estátuas no museu de Selçuk, à tarde."),
+   ("Ártemis de Éfeso", "A deusa venerada em Éfeso não era exatamente a caçadora grega, mas uma antiga deusa-mãe da Anatólia, com o peito coberto de formas ovais que já foram lidas como seios, ovos ou testículos de touro. Suas estátuas estão no Museu de Éfeso, no centro de Selçuk, que ficou fora do roteiro; se sobrar tempo depois da Basílica de São João, ele fica a 10 minutos a pé."),
   ])]),
  "basilica-sao-joao": dict(
   nome="Basílica de São João", mapa="Basilica of St. John, Selçuk",
@@ -334,7 +334,7 @@ ITEM_LOCAL = {
  ("dia6", "Museu Arqueológico de Bergama"): "museu-bergama",
  ("dia7", "Casa da Virgem Maria"): "casa-virgem",
  ("dia7", "Éfeso"): "efeso",
- ("dia6", "Basílica de São João"): "basilica-sao-joao",
+ ("dia7", "Basílica de São João"): "basilica-sao-joao",
  ("dia7", "Museu Arqueológico de Éfeso"): "museu-efeso",
  ("dia7", "Passeio breve e jantar em Şirince"): "sirince",
 }
