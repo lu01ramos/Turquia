@@ -189,9 +189,9 @@ DAYS = [
  dict(id="dia6", n=6, wd="Sábado", date="2/1", long="2 de janeiro", place="Ayvalık → Pérgamo → Selçuk",
   title="Pérgamo", short="Pérgamo",
   route=route(["Cunda Island, Ayvalık", "Pergamon Acropolis, Bergama", "Red Basilica, Bergama", "Asclepieion of Pergamon", "Bergama Archaeological Museum", "Selçuk, İzmir"], "driving"),
-  intro=["Pérgamo reúne arquitetura monumental, religião antiga e um grande santuário de cura. A cidade atual chama-se Bergama, e as visitas se distribuem por quatro lugares. Saindo de Ayvalık às 9h30, a menos de uma hora, dá para ver tudo antes de os sítios fecharem, por volta das 17h."],
+  intro=["Pérgamo reúne arquitetura monumental, religião antiga e um grande santuário de cura. A cidade atual chama-se Bergama, e as visitas se distribuem por quatro lugares. Saindo de Cunda às 9h15, a cerca de 1h de estrada, dá para ver tudo antes de os sítios fecharem, por volta das 17h."],
   items=[
-   dict(t="9h30", n="Saída de Ayvalık", k="move", m="Pergamon Acropolis, Bergama", p=["Cerca de 55 km, uns 50 minutos até a acrópole de Bergama. Manhã sem pressa, com café da manhã em Cunda."]),
+   dict(t="9h15", n="Saída de Cunda (Ayvalık)", k="move", m="Pergamon Acropolis, Bergama", p=["De Cunda até a acrópole de Bergama: cerca de 75 km e 1h a 1h10 (Ayvalık–Bergama são 66 km e uns 50 minutos, mais a ponte de Cunda e a subida até a acrópole). Manhã sem pressa, com café da manhã em Cunda."]),
    dict(t="10h30–12h45", n="A Acrópole", m="Pergamon Acropolis, Bergama", p=[
     "A cidade antiga no alto da colina, com templos, palácios e espaços públicos em terraços. Os destaques são o teatro helenístico, com arquibancadas muito íngremes e uma vista impressionante; o Templo de Trajano, com parte das colunas de mármore reerguidas; os vestígios do santuário de Atena e da biblioteca, importante centro de conhecimento da Antiguidade; e as fundações do Grande Altar de Pérgamo, o Altar de Zeus, cuja reconstrução e relevos estão em Berlim.",
     "Suba de teleférico se estiver funcionando; ele para com vento forte, e nesse caso a van sobe até o estacionamento do alto. No inverno venta muito lá em cima: casaco corta-vento e gorro."]),
