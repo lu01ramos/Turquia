@@ -189,7 +189,7 @@ DAYS = [
  dict(id="dia6", n=6, wd="Sábado", date="2/1", long="2 de janeiro", place="Ayvalık → Pérgamo → Izmir",
   title="Pérgamo", short="Pérgamo",
   route=route(["Cunda Island, Ayvalık", "Pergamon Acropolis, Bergama", "Red Basilica, Bergama", "İzmir"], "driving"),
-  intro=["Em Pérgamo, a acrópole e a Basílica Vermelha, uma das Sete Igrejas do Apocalipse. O Asclepieion e o museu de Bergama ficaram fora, para seguir cedo e dormir em Izmir, que fica a 1h de Éfeso e a uns 20 minutos do aeroporto."],
+  intro=["Em Pérgamo, a acrópole e a Basílica Vermelha, uma das Sete Igrejas do Apocalipse. O Asclepieion e o museu de Bergama ficaram fora, para seguir cedo e dormir em Izmir, que fica a 1h de Éfeso e a uns 20 minutos do aeroporto. Em Izmir, só uma caminhada leve à beira-mar e um bom jantar."],
   items=[
    dict(t="9h15", n="Saída de Cunda (Ayvalık)", k="move", m="Pergamon Acropolis, Bergama", p=["De Cunda até a acrópole de Bergama: cerca de 75 km e 1h a 1h10 (Ayvalık–Bergama são 66 km e uns 50 minutos, mais a ponte de Cunda e a subida até a acrópole). Manhã sem pressa, com café da manhã em Cunda."]),
    dict(t="10h30–12h30", n="A Acrópole", m="Pergamon Acropolis, Bergama", p=[
@@ -199,8 +199,16 @@ DAYS = [
    dict(t="13h45–14h30", n="Basílica Vermelha (Kızıl Avlu)", m="Red Basilica Kızıl Avlu, Bergama", p=[
     "Um enorme edifício romano de tijolos vermelhos, originalmente um templo dedicado a divindades egípcias, conhecido como templo de Serápis. Depois, parte do conjunto foi transformada em igreja cristã, uma mudança de uso muito ligada ao seu interesse pelas transformações das religiões.",
     "Pérgamo é uma das Sete Igrejas do Apocalipse: a carta de Apocalipse 2,12–17 fala do lugar \"onde está o trono de Satanás\", muitas vezes associado ao Grande Altar de Zeus, que vocês terão visto de manhã na acrópole."]),
-   dict(t="14h30", n="Saída para Izmir", k="move", m="İzmir", p=["Cerca de 105 km pela rodovia, 1h20 a 1h30. Chegada a Izmir por volta das 16h, ainda de dia, com tempo para o check-in e um passeio ao fim da tarde pelo Kordon, a orla de Alsancak, ou pela Torre do Relógio de Konak."]),
-   dict(t="Noite", n="Jantar e noite em Izmir", m="Alsancak, İzmir", p=["Hotel em Izmir para as noites de 2 e 3/1, de preferência com estacionamento para a van e perto da saída para o sul (Éfeso e aeroporto ficam nessa direção)."]),
+   dict(t="14h30", n="Saída para Izmir", k="move", m="İzmir", p=["Cerca de 105 km pela rodovia, 1h20 a 1h30. Chegada a Izmir por volta das 16h, ainda de dia."]),
+   dict(t="16h–17h", n="Chegada, estacionamento e check-in", m="Alsancak, İzmir", p=["Hotel em Izmir para as noites de 2 e 3/1, de preferência em Alsancak, perto do Kordon, e com estacionamento próprio ou um estacionamento pago (otopark) ao lado. Deixar as malas, descansar um pouco e sair a pé, sem a van."]),
+   dict(t="17h–18h30", n="Caminhada no Kordon ao pôr do sol", m="Kordon Alsancak İzmir", p=[
+    "O Kordon é o calçadão à beira da baía de Izmir, plano e largo, com gramados e cafés. Caminhar em direção à Praça Cumhuriyet, com a estátua de Atatürk, e ver o sol se pôr sobre o mar, por volta das 17h40. Ida e volta tranquila de 2 a 3 km.",
+    "Para um chá ou café antes do jantar, as ruas internas de Alsancak, como a Kıbrıs Şehitleri, são cheias de cafés e confeitarias."]),
+   dict(t="19h30", n="Jantar no Kordon", m="Deniz Restaurant İzmir Palas Kordon", p=[
+    "Três boas opções de peixe e mezes, todas no próprio Kordon e a poucos minutos a pé umas das outras. Reservar mesa para 7.",
+    "Deniz Restaurant: um clássico desde 1981, no térreo do hotel İzmir Palas, tocado por três irmãos. Peixe simples e bem feito, sardinhas recheadas, börek de frutos do mar e mezes da região. Atatürk Cad. 188/B. Telefone +90 232 464 44 99.",
+    "Birinci Kordon Balık: peixaria citada no Guia Michelin da Turquia, aberta todos os dias das 12h às 23h. Atatürk Cad. 196/A. Telefone +90 232 422 40 01.",
+    "Sakız: mais descontraído, com mezes do Egeu escolhidos na vitrine e peixe fresco. Atatürk Cad. 158/A."]),
   ]),
  dict(id="dia7", n=7, wd="Domingo", date="3/1", long="3 de janeiro", place="Izmir → Éfeso → Izmir",
   title="Éfeso", short="Éfeso",
@@ -255,6 +263,7 @@ RESERVAR = [
  ("31/12–4/1", "Van retirada no aeroporto de Istambul em 31/12 à tarde, por volta das 15h45, e devolvida em Izmir em 4/1: confirmar com a locadora o aeroporto e o horário de retirada e a taxa de devolução em Izmir.", "dia4"),
  ("1/1", "Hotel em Cunda ou Ayvalık para a noite de 1/1 (perguntar sobre aquecimento) e jantar para 7 (Bay Nihat, Cunda Luna ou Taş Kahve).", "dia5"),
  ("2–3/1", "Hotel em Izmir para as noites de 2 e 3/1, com estacionamento para a van.", "dia6"),
+ ("2/1", "Jantar para 7 no Kordon de Izmir: Deniz, Birinci Kordon Balık ou Sakız.", "dia6"),
  ("3/1", "Guia para Éfeso (Santa Sofia já tem audioguia).", "dia7"),
  ("4/1", "Voos de 4/1 saindo de Izmir.", "dia8"),
 ]
