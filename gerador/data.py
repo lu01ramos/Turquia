@@ -213,15 +213,15 @@ DAYS = [
  dict(id="dia7", n=7, wd="Domingo", date="3/1", long="3 de janeiro", place="Izmir → Éfeso → Izmir",
   title="Éfeso, Maria e São João", short="Éfeso",
   route=route(["İzmir", "House of the Virgin Mary, Selçuk", "Ephesus Upper Gate", "Ephesus Lower Gate",
-               "Basilica of St. John, Selçuk", "Ephesus Archaeological Museum, Selçuk", "Şirince", "İzmir"], "driving"),
-  intro=["O dia segue a ordem do terreno: primeiro a Casa da Virgem Maria, no alto da montanha; depois Éfeso, descendo do portão superior ao inferior; à tarde, o túmulo de São João na colina de Selçuk. O museu e o jantar em Şirince ficam no fim, se houver fôlego.",
-         "Ingressos na bilheteria de cada lugar, com cartão ou em dinheiro. Por pessoa: Casa da Virgem 700 liras (uns €13), Éfeso €40, Casas nos Terraços €15, São João €6 e museu €10, cerca de €85 no total. O Museum Pass Aegean (€95) não compensa só para este dia."],
+               "Basilica of St. John, Selçuk", "Şirince", "İzmir"], "driving"),
+  intro=["O dia segue a ordem do terreno: primeiro a Casa da Virgem Maria, no alto da montanha; depois Éfeso, descendo do portão superior ao inferior; à tarde, o túmulo de São João na colina de Selçuk. No fim, jantar em Şirince, se houver fôlego.",
+         "Ingressos na bilheteria de cada lugar, com cartão ou em dinheiro. Por pessoa: Casa da Virgem 700 liras (uns €13), Éfeso €40, Casas nos Terraços €15, São João €6, cerca de €75 no total. O Museum Pass Aegean (€95) não compensa só para este dia."],
   items=[
    dict(t="7h15–8h30", n="Izmir → Casa da Virgem Maria", k="move", m="House of the Virgin Mary Meryem Ana Evi, Selçuk", p=[
     "Saída do hotel às 7h15. Cerca de 80 km, 1h a 1h15 pela rodovia; os últimos 8 km depois de Selçuk são de estrada de montanha, em subida. A Casa abre às 8h30. Estacionamento pago na entrada."]),
    dict(t="8h30–9h15", n="Casa da Virgem Maria", m="House of the Virgin Mary Meryem Ana Evi, Selçuk", p=[
     "Uma pequena capela de pedra no monte Koressos, entre pinheiros. A tradição diz que João trouxe Maria para Éfeso e que ela viveu aqui seus últimos anos; o lugar foi identificado no século XIX a partir das visões da mística alemã Anna Katharina Emmerick. As fundações são antigas, mas não há prova histórica de que Maria tenha estado aqui; a Igreja não se pronuncia sobre a autenticidade, mas três papas a visitaram. É venerada também por muçulmanos, que honram Maria (Meryem Ana).",
-    "Depois da capela, descendo, ficam as fontes de água e o muro dos desejos, onde os peregrinos amarram papéis com pedidos. Como é domingo, pode haver missa; vale perguntar na entrada."]),
+    "Depois da capela, descendo, ficam as fontes de água e o muro dos desejos, onde os peregrinos amarram papéis com pedidos. Aos domingos há terço às 10h e missa em inglês às 10h30."]),
    dict(t="9h15–9h30", n="Casa da Virgem → portão superior de Éfeso", k="move", m="Ephesus Upper Gate, Selçuk", p=["Cerca de 6 km, 10 a 15 minutos de van. A van deixa o grupo no portão superior e vai esperar no portão inferior."]),
    dict(t="9h30–13h30", n="Éfeso", m="Ephesus Upper Gate, Selçuk", p=[
     "Dentro do sítio, a sequência é: a Ágora do Estado, o Odeon e o Prytaneion, a parte administrativa e política da cidade; a Rua dos Curetes, descendo entre fontes, monumentos e o Templo de Adriano; as Casas nos Terraços (Yamaç Evler), pelos mosaicos, pinturas e interiores das residências, com ingresso adicional e escadas; a Biblioteca de Celso, a fachada mais conhecida de Éfeso; a Ágora comercial, o Grande Teatro e a Via do Porto; e, por fim, a Igreja de Maria, associada ao Concílio de Éfeso de 431.",
@@ -232,16 +232,13 @@ DAYS = [
    dict(t="15h–16h", n="Basílica de São João", m="Basilica of St. John, Selçuk", p=[
     "Na colina de Ayasuluk estão as ruínas da grande basílica do século VI, construída sob Justiniano sobre o local tradicionalmente identificado como o túmulo do apóstolo João. O túmulo fica no centro da nave, marcado por quatro colunas. Ao lado fica o batistério, e lá embaixo a Mesquita de İsa Bey, do século XIV.",
     "Do alto se vê a planície e a única coluna que resta do Templo de Ártemis, uma das Sete Maravilhas. Aberto no inverno até as 18h (venda até 17h30)."]),
-   dict(k="move", p=["Basílica → Museu Arqueológico de Éfeso: 600 a 800 m, 10 minutos a pé, em descida."]),
-   dict(t="16h10–17h10", n="Museu Arqueológico de Éfeso", m="Ephesus Archaeological Museum, Selçuk",
-    l=[("Ministério da Cultura", "https://muze.gov.tr/muze-detay?distid=efm&sectionid=efm01")], p=[
-    "No centro de Selçuk, guarda os achados das escavações. As peças mais conhecidas são as duas estátuas de Ártemis de Éfeso, fundamentais para conhecer a representação da deusa cultuada na cidade. É diferente do Ephesus Experience Museum, dentro do sítio, que é uma experiência audiovisual."]),
-   dict(t="17h15–17h40", n="Selçuk → Şirince", k="move", m="Şirince, Selçuk", p=[
+   dict(t="16h–17h", n="Tempo livre em Selçuk", m="Selçuk, İzmir", p=["Um café no centro ou uma olhada na Mesquita de İsa Bey, logo abaixo da basílica, antes de subir para Şirince. O Museu de Éfeso ficou fora do roteiro."]),
+   dict(t="17h–17h25", n="Selçuk → Şirince", k="move", m="Şirince, Selçuk", p=[
     "Cerca de 8 km, 20 a 25 minutos de van, por estrada sinuosa. Chegada ao entardecer."]),
-   dict(t="17h40–19h30", n="Passeio breve e jantar em Şirince", m="Şirince, Selçuk", p=[
+   dict(t="17h25–19h30", n="Passeio breve e jantar em Şirince", m="Şirince, Selçuk", p=[
     "Caminhada curta pela vila e jantar. Şirince, antiga aldeia grega, é conhecida pelas casas tradicionais e pelos vinhos de frutas. Reservar restaurante aberto no inverno; a oferta de lojas pode ser reduzida à noite."]),
    dict(t="19h30–20h45", n="Retorno ao hotel em Izmir", k="move", m="İzmir", p=[
-    "Cerca de 85 km, 1h a 1h15 de van, à noite. Se o grupo estiver cansado, pular o museu e Şirince e voltar a Izmir às 16h, para jantar lá."]),
+    "Cerca de 85 km, 1h a 1h15 de van, à noite. Se o grupo estiver cansado, pular Şirince e voltar a Izmir às 16h, para jantar lá."]),
   ],
   walk="Caminhada estimada do dia: 5–7 km, quase toda em Éfeso, em descida."),
  dict(id="dia8", n=8, wd="Segunda", date="4/1", long="4 de janeiro", place="Izmir",
@@ -276,7 +273,7 @@ CONFIRMAR = [
  ("1/1", "Almoço em Troia: perguntar ao Hisarlık Restaurant (info@troyhisarlik.com) se abre em 1/1; senão, levar sanduíches.", "dia5"),
  ("2/1", "Teleférico de Pérgamo funcionando.", "dia6"),
  ("3/1", "Obras em Éfeso.", "dia7"),
- ("3/1", "Horário da Casa da Virgem Maria (8h30?) e se há missa no domingo; restaurante aberto em Şirince.", "dia7"),
+ ("3/1", "Horário da Casa da Virgem Maria e missa de domingo às 10h30 (em inglês); restaurante aberto em Şirince.", "dia7"),
  ("—", "Museum Pass Türkiye: o que cobre e o preço atual.", None),
 ]
 PERGUNTAR_HOTEL = [

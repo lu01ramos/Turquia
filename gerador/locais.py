@@ -294,7 +294,7 @@ LOCAIS = {
    ("As cartas", "Paulo escreveu de Éfeso a Primeira Carta aos Coríntios. A Carta aos Efésios, no Novo Testamento, é endereçada à comunidade da cidade, e o Apocalipse abre a série das sete cartas com a de Éfeso, que \"abandonou o primeiro amor\"."),
    ("João", "A tradição antiga, registrada por Ireneu de Lyon no século II, diz que o apóstolo João viveu em Éfeso até idade avançada e ali morreu. Seu túmulo seria o lugar onde Justiniano ergueu a Basílica de São João, que vocês verão à tarde."),
    ("O Concílio de 431", "Nestório, patriarca de Constantinopla, preferia chamar Maria de Christotókos, mãe de Cristo. Cirilo de Alexandria defendia Theotókos, mãe de Deus. O concílio, reunido na Igreja de Maria, deu razão a Cirilo, e a decisão impulsionou o culto mariano em todo o mundo cristão. A igreja, aliás, ocupa uma antiga basílica romana, um edifício comercial reaproveitado."),
-   ("Ártemis de Éfeso", "A deusa venerada em Éfeso não era exatamente a caçadora grega, mas uma antiga deusa-mãe da Anatólia, com o peito coberto de formas ovais que já foram lidas como seios, ovos ou testículos de touro. Vocês verão suas estátuas no museu de Selçuk, à tarde."),
+   ("Ártemis de Éfeso", "A deusa venerada em Éfeso não era exatamente a caçadora grega, mas uma antiga deusa-mãe da Anatólia, com o peito coberto de formas ovais que já foram lidas como seios, ovos ou testículos de touro. As duas estátuas mais famosas estão no Museu de Éfeso, em Selçuk."),
   ])]),
  "basilica-sao-joao": dict(
   nome="Basílica de São João", mapa="Basilica of St. John, Selçuk",
